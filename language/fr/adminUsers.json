@@ -29,6 +29,7 @@
   "buttons": {
     "createUser": "Créer un utilisateur",
     "addUsers": "Ajouter des utilisateurs",
+    "addNew": "Ajouter nouveau",
     "cancel": "Annuler",
     "creating": "Création...",
     "addAdmin": "Ajouter administrateur",

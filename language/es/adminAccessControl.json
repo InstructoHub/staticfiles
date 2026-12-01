@@ -268,11 +268,21 @@
       "noreplyDisplayNameMaxLength": "El nombre no debe exceder 255 caracteres"
     }
   },
+  "selfRegistration": {
+    "toasts": {
+      "failedToLoad": "Failed to load self-registration status",
+      "enabledSuccess": "Self registration enabled successfully",
+      "disabledSuccess": "Self registration disabled successfully",
+      "updateFailed": "Failed to update self-registration"
+    }
+  },
   "accessControlDisplay": {
     "emailSetupTitle": "Configuración de correo",
     "emailSetupDescription": "Configura plantillas de correo y configuración de notificaciones",
     "smtpConfigurationTitle": "Configuración SMTP",
     "smtpConfigurationDescription": "Configura credenciales y configuración del servidor SMTP",
+    "selfRegistrationTitle": "Self Registration",
+    "selfRegistrationDescription": "Enable or disable email-based signup for new users",
     "dashboardManagementTitle": "Gestión de panel",
     "dashboardManagementDescription": "Gestiona roles y permisos para módulos del panel",
     "roleArchitectureManagementTitle": "Gestión de arquitectura de rol",

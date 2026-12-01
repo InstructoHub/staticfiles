@@ -309,11 +309,21 @@
       "noreplyDisplayNameMaxLength": "নো-রিপ্লাই ডিসপ্লে নাম 255 অক্ষরের বেশি হতে পারবে না"
     }
   },
+  "selfRegistration": {
+    "toasts": {
+      "failedToLoad": "সেল্ফ-রেজিস্ট্রেশন স্ট্যাটাস লোড করতে ব্যর্থ",
+      "enabledSuccess": "সেল্ফ রেজিস্ট্রেশন সফলভাবে চালু হয়েছে",
+      "disabledSuccess": "সেল্ফ রেজিস্ট্রেশন সফলভাবে বন্ধ হয়েছে",
+      "updateFailed": "সেল্ফ-রেজিস্ট্রেশন আপডেট করতে ব্যর্থ"
+    }
+  },
   "accessControlDisplay": {
     "emailSetupTitle": "ইমেইল সেটআপ",
     "emailSetupDescription": "ইমেইল টেমপ্লেট এবং নোটিফিকেশন সেটিংস কনফিগার করুন",
     "smtpConfigurationTitle": "SMTP কনফিগারেশন",
     "smtpConfigurationDescription": "এসএমটিপি সার্ভারের ক্রেডেনশিয়াল এবং সেটিংস কনফিগার ও পরিচালনা করুন",
+    "selfRegistrationTitle": "সেল্ফ রেজিস্ট্রেশন",
+    "selfRegistrationDescription": "নতুন ইউজারদের জন্য ইমেইল-ভিত্তিক সাইনআপ চালু বা বন্ধ করুন",
     "dashboardManagementTitle": "ড্যাশবোর্ড ব্যবস্থাপনা",
     "dashboardManagementDescription": "ড্যাশবোর্ড মডিউলের জন্য ভূমিকা এবং অনুমতি পরিচালনা করুন",
     "roleArchitectureManagementTitle": "ভূমিকা স্থাপত্য ব্যবস্থাপনা",

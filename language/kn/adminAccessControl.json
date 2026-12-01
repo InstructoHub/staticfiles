@@ -309,9 +309,19 @@
     "noreplyDisplayNameHelpText": "ಕಳುಹಿಸುವವರಂತೆ ತೋರಿಸುವ ಹೆಸರು",
     "saveConfigurationButton": "ಕೋಷ್ಟಕವನ್ನು ಉಳಿಸಿ"
   },
+  "selfRegistration": {
+    "toasts": {
+      "failedToLoad": "ಸ್ವಯಂ ನೋಂದಣಿ ಸ್ಥಿತಿಯನ್ನು ಲೋಡ್ ಮಾಡಲು ವಿಫಲವಾಗಿದೆ",
+      "enabledSuccess": "ಸ್ವಯಂ ನೋಂದಣಿ ಯಶಸ್ವಿಯಾಗಿ ಸಕ್ರಿಯಗೊಂಡಿದೆ",
+      "disabledSuccess": "ಸ್ವಯಂ ನೋಂದಣಿ ಯಶಸ್ವಿಯಾಗಿ ನಿಷ್ಕ್ರಿಯಗೊಂಡಿದೆ",
+      "updateFailed": "ಸ್ವಯಂ ನೋಂದಣಿಯನ್ನು ಅಪ್ಡೇಟ್ ಮಾಡಲು ವಿಫಲವಾಗಿದೆ"
+    }
+  },
   "accessControlDisplay": {
     "smtpConfigurationTitle": "ಎಸ್‌ಎಂಟಿಪಿ ಸಂರಚನೆ",
     "smtpConfigurationDescription": "SMTP ಸರ್ವರ್ ರುಜುವಾತುಗಳು ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ",
+    "selfRegistrationTitle": "ಸ್ವಯಂ ನೋಂದಣಿ",
+    "selfRegistrationDescription": "ಹೊಸ ಬಳಕೆದಾರರಿಗಾಗಿ ಇಮೇಲ್ ಆಧಾರಿತ ಸೈನ್‌ಅಪ್ ಅನ್ನು ಸಕ್ರಿಯ ಅಥವಾ ನಿಷ್ಕ್ರಿಯ ಮಾಡಿ",
     "emailSetupTitle": "ಇಮೇಲ್ ಸೆಟಪ್",
     "emailSetupDescription": "ಇಮೇಲ್ ಟೆಂಪ್ಲೇಟುಗಳು ಮತ್ತು ಸೂಚನೆ ಸೆಟಿಂಗ್‌ಗಳನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ",
     "dashboardManagementTitle": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ನಿರ್ವಹಣೆ",

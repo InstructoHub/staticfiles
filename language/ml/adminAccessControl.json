@@ -228,11 +228,21 @@
     "noreplyDisplayNamePlaceholder": "ഉദാഹരണം: ഇൻസ്ട്രക്ടോഹബ് അറിയിപ്പുകൾ",
     "noreplyDisplayNameHelpText": "അയച്ചവനായി കാണിക്കുന്ന പ്രദർശന നാമം"
   },
+  "selfRegistration": {
+    "toasts": {
+      "failedToLoad": "സ്വയം രജിസ്ട്രേഷൻ നില ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല",
+      "enabledSuccess": "സ്വയം രജിസ്ട്രേഷൻ വിജയകരമായി പ്രവർത്തനക്ഷമമാക്കി",
+      "disabledSuccess": "സ്വയം രജിസ്ട്രേഷൻ വിജയകരമായി പ്രവർത്തനരഹിതമാക്കി",
+      "updateFailed": "സ്വയം രജിസ്ട്രേഷൻ അപ്‌ഡേറ്റ് ചെയ്യാൻ കഴിഞ്ഞില്ല"
+    }
+  },
   "accessControlDisplay": {
     "emailSetupTitle": "ഇമെയിൽ സെറ്റআപ്പ്",
     "emailSetupDescription": "ഇമെയിൽ ടെംപ്ലേറ്റുകൾ ഒപ്പം നോട്ടിഫിക്കേഷൻ സെറ്റിംഗ്സ് കോൺഫിഗർ ചെയ്യുക",
     "smtpConfigurationTitle": "SMTP കോൺഫിഗറേഷൻ",
     "smtpConfigurationDescription": "SMTP സെർവർ ക്രെഡെൻഷ്യൽസ് ഒപ്പം സെറ്റിംഗ്സ് കോൺഫിഗർ ചെയ്യുക",
+    "selfRegistrationTitle": "സ്വയം രജിസ്ട്രേഷൻ",
+    "selfRegistrationDescription": "പുതിയ ഉപയോക്താക്കൾക്കായി ഇമെയിൽ അടിസ്ഥാനത്തിലുള്ള സൈൻഅപ്പ് പ്രവർത്തനക്ഷമമാക്കുക അല്ലെങ്കിൽ പ്രവർത്തനരഹിതമാക്കുക",
     "dashboardManagementTitle": "ഡാഷ്‌ബോർഡ് മാനേജ്‌മെന്റ്",
     "dashboardManagementDescription": "ഡാഷ്‌ബോർഡ് മോഡ്യൂളുകൾക്കായി റോളുകൾ ഒപ്പം പർമിഷനുകൾ മേനേജ് ചെയ്യുക",
     "roleArchitectureManagementTitle": "റോൾ ആർക്കിടെക്ചർ മാനേജ്‌മെന്റ്",

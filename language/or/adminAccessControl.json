@@ -309,11 +309,21 @@
       "noreplyDisplayNameMaxLength": "ନୋ-ରିପ୍ଲାଇ ଡିସ୍ପ୍ଲେ ନାମ 255 ଚରିତ୍ରରୁ ଅଧିକ ହେବା ଉଚିତ୍ ନୁହେଁ"
     }
   },
+  "selfRegistration": {
+    "toasts": {
+      "failedToLoad": "ସ୍ୱୟଂ-ରେଜିଷ୍ଟ୍ରେସନ୍ ସ୍ଥିତି ଲୋଡ୍ କରିବାରେ ବିଫଳ",
+      "enabledSuccess": "ସ୍ୱୟଂ ରେଜିଷ୍ଟ୍ରେସନ୍ ସଫଳତାର ସହ ଚାଲୁ ହେଲା",
+      "disabledSuccess": "ସ୍ୱୟଂ ରେଜିଷ୍ଟ୍ରେସନ୍ ସଫଳତାର ସହ ବନ୍ଦ ହେଲା",
+      "updateFailed": "ସ୍ୱୟଂ-ରେଜିଷ୍ଟ୍ରେସନ୍ ଅପଡେଟ୍ କରିବାରେ ବିଫଳ"
+    }
+  },
   "accessControlDisplay": {
     "emailSetupTitle": "ଇମେଲ୍ ସେଟଅପ୍",
     "emailSetupDescription": "ଇମେଲ୍ ଟେମ୍ପଲେଟ୍ ଏବଂ ସୂଚନା ସେଟିଂସ୍ କନଫିଗର୍ କରନ୍ତୁ",
     "smtpConfigurationTitle": "SMTP ସଂରଚନା",
     "smtpConfigurationDescription": "SMTP ସର୍ଭର୍ କ୍ରେଡେନ୍ସିଆଲ୍ ଏବଂ ସେଟିଂସ୍ କନଫିଗର୍ କରନ୍ତୁ",
+    "selfRegistrationTitle": "ସ୍ୱୟଂ ରେଜିଷ୍ଟ୍ରେସନ୍",
+    "selfRegistrationDescription": "ନୂଆ ୟୁଜର୍ମାନଙ୍କ ପାଇଁ ଇମେଲ୍ ଆଧାରିତ ସାଇନ୍‌ଅପ୍ ଚାଲୁ କିମ୍ବା ବନ୍ଦ କରନ୍ତୁ",
     "dashboardManagementTitle": "ଡ୍ୟାସ୍ବୋର୍ଡ୍ ପରିଚାଳନା",
     "dashboardManagementDescription": "ଡ୍ୟାସ୍ବୋର୍ଡ୍ ମଡ୍ୟୁଲ୍ ପାଇଁ ଭୂମିକା ଏବଂ ଅଧିକାର ପରିଚାଳନା କରନ୍ତୁ",
     "roleArchitectureManagementTitle": "ଭୂମିକା ଆର୍କିଟେକ୍ଚର ପରିଚାଳନା",

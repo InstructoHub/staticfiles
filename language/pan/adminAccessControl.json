@@ -309,11 +309,21 @@
       "noreplyDisplayNameMaxLength": "ਡਿਸਪਲੇ ਨੇਮ 255 ਅੱਖਰਾਂ ਤੋਂ ਵੱਧ ਨਹੀਂ ਹੋਣਾ ਚਾਹੀਦਾ"
     }
   },
+  "selfRegistration": {
+    "toasts": {
+      "failedToLoad": "ਸੈਲਫ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਸਟੇਟਸ ਲੋਡ ਕਰਨ ਵਿੱਚ ਅਸਫਲ",
+      "enabledSuccess": "ਸੈਲਫ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਸਫਲਤਾਪੂਰਵਕ ਐਨੇਬਲ ਹੋ ਗਿਆ",
+      "disabledSuccess": "ਸੈਲਫ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਸਫਲਤਾਪੂਰਵਕ ਡਿਸਏਬਲ ਹੋ ਗਿਆ",
+      "updateFailed": "ਸੈਲਫ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਅਪਡੇਟ ਕਰਨ ਵਿੱਚ ਅਸਫਲ"
+    }
+  },
   "accessControlDisplay": {
     "emailSetupTitle": "ਈਮੇਲ ਸੈੱਟਅਪ",
     "emailSetupDescription": "ਈਮੇਲ ਟੈਂਪਲੇਟ ਅਤੇ ਨੋਟੀਫਿਕੇਸ਼ਨ ਸੈਟਿੰਗਾਂ ਨੂੰ ਕੰਫੀਗਰ ਕਰੋ",
     "smtpConfigurationTitle": "SMTP ਕੰਫੀਗਰੇਸ਼ਨ",
     "smtpConfigurationDescription": "SMTP ਸਰਵਰ ਅਤੇ ਸੈਟਿੰਗਾਂ ਨੂੰ ਕੰਫੀਗਰ ਕਰੋ",
+    "selfRegistrationTitle": "ਸੈਲਫ ਰਜਿਸਟ੍ਰੇਸ਼ਨ",
+    "selfRegistrationDescription": "ਨਵੇਂ ਯੂਜ਼ਰਾਂ ਲਈ ਈਮੇਲ-ਅਧਾਰਿਤ ਸਾਈਨਅਪ ਐਨੇਬਲ ਜਾਂ ਡਿਸਏਬਲ ਕਰੋ",
     "dashboardManagementTitle": "ਡੈਸ਼ਬੋਰਡ ਮੈਨੇਜਮੈਂਟ",
     "dashboardManagementDescription": "ਡੈਸ਼ਬੋਰਡ ਮੋਡੀਊਲਾਂ ਲਈ ਰੋਲ ਅਤੇ ਪਰਮਿਸ਼ਨਸ ਮੈਨੇਜ ਕਰੋ",
     "roleArchitectureManagementTitle": "ਰੋਲ ਆਰਕੀਟੈਕਚਰ ਮੈਨੇਜਮੈਂਟ",

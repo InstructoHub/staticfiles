@@ -309,11 +309,21 @@
       "noreplyDisplayNameMaxLength": "नो-रिप्लाई डिस्प्ले नाम 255 कैरेक्टर्स से ज़्यादा नहीं होना चाहिए"
     }
   },
+  "selfRegistration": {
+    "toasts": {
+      "failedToLoad": "सेल्फ-रजिस्ट्रेशन स्टेटस लोड करने में विफल",
+      "enabledSuccess": "सेल्फ रजिस्ट्रेशन सफलतापूर्वक ऑन हो गया",
+      "disabledSuccess": "सेल्फ रजिस्ट्रेशन सफलतापूर्वक ऑफ हो गया",
+      "updateFailed": "सेल्फ-रजिस्ट्रेशन अपडेट करने में विफल"
+    }
+  },
   "accessControlDisplay": {
     "emailSetupTitle": "ईमेल का सेटअप",
     "emailSetupDescription": "ईमेल टेम्पलेट्स और नोटिफिकेशन सेटिंग्स कॉन्फ़िगर करें",
     "smtpConfigurationTitle": "एसएमटीपी का कॉन्फ़िगरेशन",
     "smtpConfigurationDescription": "एसएमटीपी सर्वर क्रेडेंशियल्स और सेटिंग्स कॉन्फ़िगर करें",
+    "selfRegistrationTitle": "सेल्फ रजिस्ट्रेशन",
+    "selfRegistrationDescription": "नए यूज़र्स के लिए ईमेल-बेस्ड साइनअप ऑन या ऑफ करें",
     "dashboardManagementTitle": "डैशबोर्ड का मेनेजमेंट",
     "dashboardManagementDescription": "डैशबोर्ड मॉड्यूल्स के लिए रोल्स और परमिशन्स मेनेज करें",
     "roleArchitectureManagementTitle": "रोल आर्किटेक्चर का मेनेजमेंट",

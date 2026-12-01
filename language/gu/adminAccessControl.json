@@ -309,11 +309,21 @@
     "securityNone": "કોઈ નથી",
     "noreplyDisplayNameHelpText": "સેન્ડર તરીકે દર્શાવાતું નામ"
   },
+  "selfRegistration": {
+    "toasts": {
+      "failedToLoad": "સેલ્ફ-રજિસ્ટ્રેશન સ્ટેટસ લોડ કરવામાં નિષ્ફળ",
+      "enabledSuccess": "સેલ્ફ રજિસ્ટ્રેશન સફળતાપૂર્વક ચાલુ થયું",
+      "disabledSuccess": "સેલ્ફ રજિસ્ટ્રેશન સફળતાપૂર્વક બંધ થયું",
+      "updateFailed": "સેલ્ફ-રજિસ્ટ્રેશન અપડેટ કરવામાં નિષ્ફળ"
+    }
+  },
   "accessControlDisplay": {
     "emailSetupTitle": "ઈમેલ સેટઅપ",
     "emailSetupDescription": "ઈમેલ ટેમ્પલેટ અને નોટિફિકેશન સેટિંગ્સ કૉન્ફિગર કરો",
     "smtpConfigurationTitle": "SMTP કૉન્ફિગરેશન",
     "smtpConfigurationDescription": "SMTP સર્વર ક્રેડેન્શિયલ્સ અને સેટિંગ્સ કૉન્ફિગર કરો",
+    "selfRegistrationTitle": "સેલ્ફ રજિસ્ટ્રેશન",
+    "selfRegistrationDescription": "નવા યુઝર્સ માટે ઇમેલ-બેઝ્ડ સાઇનઅપ ચાલુ કે બંધ કરો",
     "dashboardManagementTitle": "ડેશબોર્ડ મેનેજમેન્ટ",
     "dashboardManagementDescription": "ડેશબોર્ડ મોડ્યુલ્સ માટે રોલ્સ અને પર્મિશનસ મેનેજ કરો",
     "roleArchitectureManagementTitle": "રોલ આર્કિટેક્ચર મેનેજમેન્ટ",

@@ -309,11 +309,21 @@
       "noreplyDisplayNameMaxLength": "कोणतीही उत्तरे प्रदर्शन नाव 255 अक्षरांपेक्षा जास्त असू शकत नाही"
     }
   },
+  "selfRegistration": {
+    "toasts": {
+      "failedToLoad": "सेल्फ-रजिस्ट्रेशन स्टेटस लोड करण्यात अयशस्वी",
+      "enabledSuccess": "सेल्फ रजिस्ट्रेशन यशस्वीपणे सुरू केले",
+      "disabledSuccess": "सेल्फ रजिस्ट्रेशन यशस्वीपणे बंद केले",
+      "updateFailed": "सेल्फ-रजिस्ट्रेशन अपडेट करण्यात अयशस्वी"
+    }
+  },
   "accessControlDisplay": {
     "emailSetupTitle": "ईमेल सेटअप",
     "emailSetupDescription": "ईमेल टेम्पलेट्स आणि सूचना सेटिंग्ज कॉन्फिगर करा",
     "smtpConfigurationTitle": "SMTP कॉन्फिगरेशन",
     "smtpConfigurationDescription": "SMTP सर्व क्रेडेंशियल आणि सेटिंग्ज कॉन्फिगर करा",
+    "selfRegistrationTitle": "सेल्फ रजिस्ट्रेशन",
+    "selfRegistrationDescription": "नवीन युजर्ससाठी ईमेल-आधारित साइनअप सुरू किंवा बंद करा",
     "dashboardManagementTitle": "डॅशबोर्ड व्यवस्थापन",
     "dashboardManagementDescription": "डॅशबोर्ड मॉड्यूल्सांसाठी भूमिका आणि अनुमती व्यवस्थापित करा",
     "roleArchitectureManagementTitle": "भूमिका आर्किटेक्चर व्यवस्थापन",
