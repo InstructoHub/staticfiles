@@ -65,7 +65,8 @@
     "teacher": "শিক্ষক",
     "student": "ছাত্র",
     "closeNavigationMenu": "নেভিগেশন মেনু বন্ধ করুন",
-    "mainMenu": "প্রধান মেনু"
+    "mainMenu": "প্রধান মেনু",
+    "badges": "ব্যাজ"
   },
   "status": {
     "loading": "লোড হচ্ছে...",

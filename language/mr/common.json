@@ -65,7 +65,8 @@
     "teacher": "शिक्षक",
     "student": "विद्यार्थी",
     "closeNavigationMenu": "नेव्हिगेशन मेनू बंद करा",
-    "mainMenu": "मुख्य मेनू"
+    "mainMenu": "मुख्य मेनू",
+    "badges": "बॅजेस"
   },
   "status": {
     "loading": "लोड करत आहे...",

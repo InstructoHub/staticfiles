@@ -65,7 +65,8 @@
     "switchRole": "Switch Role",
     "teacher": "Teacher",
     "student": "Student",
-    "closeNavigationMenu": "Close navigation menu"
+    "closeNavigationMenu": "Close navigation menu",
+    "badges": "Badges"
   },
   "fileUploader": {
     "title": "Upload Files",
