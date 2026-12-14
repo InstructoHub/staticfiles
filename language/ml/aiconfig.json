@@ -138,9 +138,9 @@
     "not_configured": "സജ്ജമാക്കിയിട്ടില്ല",
     "not_configured_hint": "'മോഡൽ സജ്ജമാക്കുക' ക്ലിക്ക് ചെയ്ത് ഒരു പ്രൊവൈഡർ നിയോഗിക്കുക.",
     "last_updated": "അവസാന അപ്ഡേറ്റ്:",
-    "cancel": "Cancel",
+    "cancel": "റദ്ദാക്കുക",
     "save": "Save",
-    "close": "Close",
+    "close": "അടയ്ക്കുക",
     "reset": "റീസെറ്റ്",
     "resetting": "റീസെറ്റ് ചെയ്യുന്നു...",
     "reset_success": "AI കോൺഫിഗറേഷനുകൾ വിജയകരമായി റീസെറ്റ് ചെയ്തു.",
@@ -149,9 +149,9 @@
     "reset_confirm_message": "ഇത് AI മോഡൽ സജ്ജീകരണങ്ങൾ ഡീഫോൾട്ടിലേക്ക് തിരികെ കൊണ്ടുവരും. ശേഷം വീണ്ടും കോൺഫിഗർ ചെയ്യാം."
   },
   "extracted": {
-    "close": "Close",
+    "close": "അടയ്ക്കുക",
     "openai": "OpenAI",
-    "openai_compatible": "OpenAI Compatible",
+    "openai_compatible": "OpenAI അനുയോജ്യം",
     "anthropic": "Anthropic",
     "google": "Google",
     "deepseek": "DeepSeek",

@@ -167,7 +167,12 @@
       "headerSiteNameItalic": "সাইট নাম ইটালিক",
       "headerSubtitleFontSize": "সাবটাইটেল ফন্ট সাইজ",
       "headerSubtitleBold": "সাবটাইটেল বোল্ড",
-      "headerSubtitleItalic": "সাবটাইটেল ইটালিক"
+      "headerSubtitleItalic": "সাবটাইটেল ইটালিক",
+      "CourseItemHeaderBackground": "কোর্স আইটেম হেডার ব্যাকগ্রাউন্ড",
+      "LanguageIconColor": "ল্যাঙ্গুয়েজ আইকন কালার",
+      "LanguageIconHoverColor": "ল্যাঙ্গুয়েজ আইকন হোভার কালার",
+      "ThemeToggleIconColor": "থিম টগল আইকন কালার",
+      "ThemeToggleIconHoverColor": "থিম টগল আইকন হোভার কালার"
     },
     "groups": {
       "Brand Identity": "ব্র্যান্ড পরিচয়",
@@ -281,7 +286,7 @@
     "ai_theme_creator": "এআই থিম ক্রিয়েটর",
     "search_colors_by_name": "নাম দিয়ে কালার খুঁজুন...",
     "back": "পেছনে",
-    "save_apply": "Save & Apply",
+    "save_apply": "Save ও Apply",
     "select_your_color_palette": "আপনার কালার প্যালেট বাছুন",
     "add_another_color": "আরও একটি রং যোগ করুন",
     "light": "হালকা",

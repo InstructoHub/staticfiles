@@ -167,7 +167,12 @@
       "headerSiteNameItalic": "సైట్ పేరు ఇటాలిక్",
       "headerSubtitleFontSize": "సబ్‌టైటిల్ ఫాంట్ సైజ్",
       "headerSubtitleBold": "సబ్‌టైటిల్ బోల్డ్",
-      "headerSubtitleItalic": "సబ్‌టైటిల్ ఇటాలిక్"
+      "headerSubtitleItalic": "సబ్‌టైటిల్ ఇటాలిక్",
+      "CourseItemHeaderBackground": "కోర్స్ అంశం హెడ్డర్ బ్యాక్‌గ్రౌండ్",
+      "LanguageIconColor": "భాష ఐకాన్ రంగు",
+      "LanguageIconHoverColor": "భాష ఐకాన్ హోవర్ రంగు",
+      "ThemeToggleIconColor": "థీమ్ టోగుల్ ఐకాన్ రంగు",
+      "ThemeToggleIconHoverColor": "థీమ్ టోగుల్ ఐకాన్ హోవర్ రంగు"
     },
     "groups": {
       "Brand Identity": "బ్రాండ్ ఐడెంటిటీ",

@@ -140,7 +140,7 @@
     "last_updated": "ಕೊನೆಯ ನವೀಕರಣ:",
     "cancel": "ರದ್ದುಮಾಡಿ",
     "save": "Save",
-    "close": "Close",
+    "close": "ಮುಚ್ಚಿ",
     "reset": "ಮರುಹೊಂದಿಸಿ",
     "resetting": "ಮರುಹೊಂದಿಸಲಾಗುತ್ತಿದೆ...",
     "reset_success": "AI ಸಂರಚನೆಗಳು ಯಶಸ್ವಿಯಾಗಿ ಮರುಹೊಂದಿಸಲ್ಪಟ್ಟಿವೆ.",
@@ -149,7 +149,7 @@
     "reset_confirm_message": "ಇದರಿಂದ AI ಮಾಡೆಲ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಪೂರ್ವನಿಯೋಜಿತಗಳಿಗೆ ಮರಳುತ್ತವೆ. ನಂತರ ನೀವು ಅವನ್ನು ಮತ್ತೆ ಸಂರಚಿಸಬಹುದು."
   },
   "extracted": {
-    "close": "Close",
+    "close": "ಮುಚ್ಚಿ",
     "openai": "OpenAI",
     "openai_compatible": "OpenAI ಹೊಂದಾಣಿಕೆಯ",
     "anthropic": "Anthropic",

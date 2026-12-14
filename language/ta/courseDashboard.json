@@ -1258,7 +1258,7 @@
     "choose_a_student_from_the_list_to_view_t": "பட்டியலிலிருந்து ஒரு மாணவரை தேர்ந்தெடுத்து அவர்களின் சமர்ப்பித்த வேலை பார்க்கவும்",
     "close_settings": "அமைப்புகள் மூடு",
     "settings": "அமைப்புகள்",
-    "picture_in_picture": "Picture-in-Picture",
+    "picture_in_picture": "பிக்சர்-இன்-பிக்சர்",
     "close": "மூடு",
     "playback_speed": "ப்ளேபேக் வேகம்",
     "video_quality": "வீடியோ தரம்",
@@ -1336,8 +1336,8 @@
     "failed_to_load_ecml_content": "ECML உள்ளடக்கத்தை லோடு செய்ய முடியவில்லை",
     "no_questions_found_in_ecml": "ECML-இல் கேள்விகள் எதுவும் கிடைக்கவில்லை",
     "search_nptel_courses_e_g_aerospace_progr": "NPTEL கோர்ஸ்களைத் தேடவும் (எ.கா. Aerospace, Programming...)",
-    "grid": "Grid",
-    "list": "List",
+    "grid": "கிரிட்",
+    "list": "லிஸ்ட்",
     "clear_search": "தேடலை கிளியர் செய்யவும்",
     "no_courses_found_try_a_different_search_": "கோர்ஸ்கள் கிடைக்கவில்லை. வேறொரு தேடல் சொல்லை முயற்சிக்கவும்.",
     "enter_a_search_term_and_click_search_to_": "ஒரு தேடல் சொல்லை உள்ளிட்டு Search-ஐ கிளிக் செய்து NPTEL கோர்ஸ்களை கண்டுபிடிக்கவும்.",
@@ -1349,7 +1349,7 @@
     "search_nptel_content": "NPTEL content-ஐ தேடவும்...",
     "no_content_found": "உள்ளடக்கம் எதுவும் கிடைக்கவில்லை",
     "magicmarks": "magicmarks",
-    "download": "Download",
+    "download": "டவுன்லோட்",
     "no_activity": "செயல்பாடு இல்லை..."
   }
 }

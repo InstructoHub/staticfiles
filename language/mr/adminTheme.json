@@ -163,7 +163,12 @@
       "headerSiteNameItalic": "साइट नाव इटॅलिक",
       "headerSubtitleFontSize": "सबटायटल फॉन्ट आकार",
       "headerSubtitleBold": "सबटायटल बोल्ड",
-      "headerSubtitleItalic": "सबटायटल इटॅलिक"
+      "headerSubtitleItalic": "सबटायटल इटॅलिक",
+      "CourseItemHeaderBackground": "कोर्स आयटम हेडर बॅकग्राउंड",
+      "LanguageIconColor": "भाषा आयकॉन रंग",
+      "LanguageIconHoverColor": "भाषा आयकॉन होवर रंग",
+      "ThemeToggleIconColor": "थीम टॉगल आयकॉन रंग",
+      "ThemeToggleIconHoverColor": "थीम टॉगल आयकॉन होवर रंग"
     },
     "groups": {
       "Brand Identity": "ब्र्‍यांड ओळख",

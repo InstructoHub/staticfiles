@@ -151,7 +151,12 @@
       "headerSiteNameItalic": "ସାଇଟ୍ ନାମ ଇଟାଲିକ୍",
       "headerSubtitleFontSize": "ସବ୍ଟାଇଟଲ୍ ଫଣ୍ଟ ସାଇଜ୍",
       "headerSubtitleBold": "ସବ୍ଟାଇଟଲ୍ ବୋଲ୍ଡ",
-      "headerSubtitleItalic": "ସବ୍ଟାଇଟଲ୍ ଇଟାଲିକ୍"
+      "headerSubtitleItalic": "ସବ୍ଟାଇଟଲ୍ ଇଟାଲିକ୍",
+      "CourseItemHeaderBackground": "କୋର୍ସ ଆଇଟମ୍ ହେଡର୍ ବ୍ୟାକଗ୍ରାଉଣ୍ଡ",
+      "LanguageIconColor": "ଭାଷା ଆଇକନ୍ ରଙ୍ଗ",
+      "LanguageIconHoverColor": "ଭାଷା ଆଇକନ୍ ହୋଭର୍ ରଙ୍ଗ",
+      "ThemeToggleIconColor": "ଥିମ୍ ଟୋଗଲ୍ ଆଇକନ୍ ରଙ୍ଗ",
+      "ThemeToggleIconHoverColor": "ଥିମ୍ ଟୋଗଲ୍ ଆଇକନ୍ ହୋଭର୍ ରଙ୍ଗ"
     },
     "groups": {
       "Brand Identity": "ବ୍ରାଣ୍ଡ ଆଇଡେଣ୍ଟିଟି",

@@ -177,7 +177,12 @@
       "headerSubtitleBold": "Subtitle Bold",
       "headerSubtitleItalic": "Subtitle Italic",
       "DeleteButtonColor": "Delete Button Color",
-      "DeleteButtonHoverColor": "Delete Button Hover Color"
+      "DeleteButtonHoverColor": "Delete Button Hover Color",
+      "CourseItemHeaderBackground": "Course Item Header Background",
+      "LanguageIconColor": "Language Icon Color",
+      "LanguageIconHoverColor": "Language Icon Hover Color",
+      "ThemeToggleIconColor": "Theme Toggle Icon Color",
+      "ThemeToggleIconHoverColor": "Theme Toggle Icon Hover Color"
     },
     "groups": {
       "Brand Identity": "Brand Identity",

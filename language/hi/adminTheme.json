@@ -163,7 +163,12 @@
       "headerSiteNameItalic": "साइट नाम इटैलिक",
       "headerSubtitleFontSize": "सबटाइटल फ़ॉन्ट साइज",
       "headerSubtitleBold": "सबटाइटल बोल्ड",
-      "headerSubtitleItalic": "सबटाइटल इटैलिक"
+      "headerSubtitleItalic": "सबटाइटल इटैलिक",
+      "CourseItemHeaderBackground": "कोर्स आइटम हेडर बैकग्राउंड",
+      "LanguageIconColor": "लैंग्वेज आइकन कलर",
+      "LanguageIconHoverColor": "लैंग्वेज आइकन होवर कलर",
+      "ThemeToggleIconColor": "थीम टॉगल आइकन कलर",
+      "ThemeToggleIconHoverColor": "थीम टॉगल आइकन होवर कलर"
     },
     "groups": {
       "Brand Identity": "ब्रांड आइडेंटिटी",
@@ -291,7 +296,7 @@
     "try_adjusting_your_filters_or_search_que": "अपने फ़िल्टर्स या सर्च क्वेरी को थोड़ा बदलकर देखें",
     "back_to_themes_gallery": "थीम्स गैलरी पर वापस जाएं",
     "site_name": "साइट नाम",
-    "px": "px",
+    "px": "पीएक्स",
     "close": "क्लोज",
     "inspect_colors_on_hover": "हॉवर पर कलर्स इंस्पेक्ट करें",
     "element_colors": "एलीमेंट कलर्स",

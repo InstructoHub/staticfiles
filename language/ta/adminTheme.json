@@ -167,7 +167,12 @@
       "headerSiteNameItalic": "தளப்பெயர் இட்டாலிக்",
       "headerSubtitleFontSize": "உபதலைப்பு எழுத்து அளவு",
       "headerSubtitleBold": "உபதலைப்பு போல்ட்",
-      "headerSubtitleItalic": "உபதலைப்பு இட்டாலிக்"
+      "headerSubtitleItalic": "உபதலைப்பு இட்டாலிக்",
+      "CourseItemHeaderBackground": "பாடம் உருப்படி தலைப்பு பின்னணி",
+      "LanguageIconColor": "மொழி ஐகான் நிறம்",
+      "LanguageIconHoverColor": "மொழி ஐகான் மீது சென்ற நிறம்",
+      "ThemeToggleIconColor": "தீம் மாற்று ஐகான் நிறம்",
+      "ThemeToggleIconHoverColor": "தீம் மாற்று ஐகான் மீது சென்ற நிறம்"
     },
     "groups": {
       "Brand Identity": "பிராண்ட் அடையாளம்",
@@ -291,7 +296,7 @@
     "try_adjusting_your_filters_or_search_que": "உங்கள் வடிகட்டிகள் அல்லது தேடலை மாற்றிப் பாருங்கள்",
     "back_to_themes_gallery": "தீம்கள் தொகுப்புக்கு மீண்டும்",
     "site_name": "தளப் பெயர்",
-    "px": "px",
+    "px": "பிக்சல்",
     "close": "மூடு",
     "inspect_colors_on_hover": "மேல் வைக்கும்போது நிறங்களைப் பார்",
     "element_colors": "உருப்படி நிறங்கள்",

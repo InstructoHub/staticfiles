@@ -151,7 +151,12 @@
       "headerSiteNameItalic": "ਸਾਈਟ ਨਾਮ ਇਟਾਲਿਕ",
       "headerSubtitleFontSize": "ਸਬਟਾਈਟਲ ਫੋਂਟ ਆਕਾਰ",
       "headerSubtitleBold": "ਸਬਟਾਈਟਲ ਬੋਲਡ",
-      "headerSubtitleItalic": "ਸਬਟਾਈਟਲ ਇਟਾਲਿਕ"
+      "headerSubtitleItalic": "ਸਬਟਾਈਟਲ ਇਟਾਲਿਕ",
+      "CourseItemHeaderBackground": "ਕੋਰਸ ਆਈਟਮ ਹੈਡਰ ਬੈਕਗ੍ਰਾਊਂਡ",
+      "LanguageIconColor": "ਭਾਸ਼ਾ ਆਈਕਨ ਰੰਗ",
+      "LanguageIconHoverColor": "ਭਾਸ਼ਾ ਆਈਕਨ ਹੋਵਰ ਰੰਗ",
+      "ThemeToggleIconColor": "ਥੀਮ ਟੋਗਲ ਆਈਕਨ ਰੰਗ",
+      "ThemeToggleIconHoverColor": "ਥੀਮ ਟੋਗਲ ਆਈਕਨ ਹੋਵਰ ਰੰਗ"
     },
     "groups": {
       "Brand Identity": "ਬ੍ਰਾਂਡ ਆਈਡੈਂਟੀਟੀ",

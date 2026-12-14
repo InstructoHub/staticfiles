@@ -448,8 +448,8 @@
   },
   "extracted": {
     "instructohub": "InstructoHub",
-    "icon": "icon",
-    "magicmarks": "magicmarks",
+    "icon": "આઇકોન",
+    "magicmarks": "મેજિકમાર્ક્સ",
     "search_books_by_title_grade_subject_or_l": "શીર્ષક, ગ્રેડ, વિષય, અથવા ભાષા દ્વારા પુસ્તકો શોધો...",
     "grade_level": "ગ્રેડ લેવલ",
     "subject": "વિષય",

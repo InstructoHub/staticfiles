@@ -167,7 +167,12 @@
       "headerSiteNameItalic": "ಸೈಟ್ ಹೆಸರು ಇಟಾಲಿಕ್",
       "headerSubtitleFontSize": "ಉપಶೀರ್ಷಿಕೆ ಫಾಂಟ್ ಗಾತ್ರ",
       "headerSubtitleBold": "ಉಪಶೀರ್ಷಿಕೆ ಬೋಲ್ಡ್",
-      "headerSubtitleItalic": "ಉಪಶೀರ್ಷಿಕೆ ಇಟಾಲಿಕ್"
+      "headerSubtitleItalic": "ಉಪಶೀರ್ಷಿಕೆ ಇಟಾಲಿಕ್",
+      "CourseItemHeaderBackground": "ಪಾಠದ ಐಟಂ ಶೀರ್ಷಿಕೆ ಹಿನ್ನೆಲೆ",
+      "LanguageIconColor": "ಭಾಷಾ ಚಿಹ್ನೆ ಬಣ್ಣ",
+      "LanguageIconHoverColor": "ಭಾಷಾ ಚಿಹ್ನೆ ಹೋವರ್ ಬಣ್ಣ",
+      "ThemeToggleIconColor": "ಥೀಮ್ ಟಾಗಲ್ ಚಿಹ್ನೆ ಬಣ್ಣ",
+      "ThemeToggleIconHoverColor": "ಥೀಮ್ ಟಾಗಲ್ ಚಿಹ್ನೆ ಹೋವರ್ ಬಣ್ಣ"
     },
     "groups": {
       "Brand Identity": "ಬ್ರಾಂಡ್ ಐಡೆಂಟಿಟಿ",

@@ -1336,8 +1336,8 @@
     "failed_to_load_ecml_content": "ECML कंटेंट लोड करने में फेल हुआ",
     "no_questions_found_in_ecml": "ECML में कोई सवाल नहीं मिला",
     "search_nptel_courses_e_g_aerospace_progr": "NPTEL कोर्स सर्च करें (जैसे Aerospace, Programming...)",
-    "grid": "Grid",
-    "list": "List",
+    "grid": "ग्रिड",
+    "list": "लिस्ट",
     "clear_search": "सर्च क्लियर करें",
     "no_courses_found_try_a_different_search_": "कोई कोर्स नहीं मिला। कोई और सर्च टर्म ट्राय करें।",
     "enter_a_search_term_and_click_search_to_": "सर्च टर्म डालें और Search पर क्लिक करके NPTEL कोर्स ढूंढें।",
@@ -1349,7 +1349,7 @@
     "search_nptel_content": "NPTEL कंटेंट सर्च करें...",
     "no_content_found": "कोई कंटेंट नहीं मिला",
     "magicmarks": "magicmarks",
-    "download": "Download",
+    "download": "डाउनलोड",
     "no_activity": "कोई एक्टिविटी नहीं..."
   }
 }

@@ -156,7 +156,12 @@
       "headerSiteNameItalic": "સાઇટ નામ ઇટાલિક",
       "headerSubtitleFontSize": "સબટાઇટલનું ફોન્ટ કદ",
       "headerSubtitleBold": "સબટાઇટલ બોલ્ડ",
-      "headerSubtitleItalic": "સબટાઇટલ ઇટાલિક"
+      "headerSubtitleItalic": "સબટાઇટલ ઇટાલિક",
+      "CourseItemHeaderBackground": "કોર્સ આઇટમ હેડર બેકગ્રાઉન્ડ",
+      "LanguageIconColor": "લૅન્ગ્વેજ આઇકન કલર",
+      "LanguageIconHoverColor": "લૅન્ગ્વેજ આઇકન હોવર કલર",
+      "ThemeToggleIconColor": "થીમ ટૉગલ આઇકન કલર",
+      "ThemeToggleIconHoverColor": "થીમ ટૉગલ આઇકન હોવર કલર"
     },
     "groups": {
       "Brand Identity": "બ્રાન્ડ આઈડેન્ટિટી",
