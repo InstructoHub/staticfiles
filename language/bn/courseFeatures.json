@@ -325,5 +325,9 @@
     "viewFlatGrid": "ফ্ল্যাট গ্রিড",
     "viewGroupedBySection": "সেকশন অনুযায়ী গ্রুপ করুন",
     "loadingActivities": "কোর্স অ্যাক্টিভিটি লোড হচ্ছে..."
+  },
+  "extracted": {
+    "close": "বন্ধ",
+    "certificate": "সার্টিফিকেট"
   }
 }

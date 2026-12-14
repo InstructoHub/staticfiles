@@ -224,5 +224,18 @@
     "due": "തീയതി",
     "na": "നിലവിലില്ല",
     "of": "യുടെ"
+  },
+  "extracted": {
+    "gradebook": "ഗ്രേഡ്‌ബുക്ക്",
+    "view_assignment_reports": "അസൈൻമെന്റ് റിപ്പോർട്ടുകൾ കാണുക",
+    "view_quiz_reports": "ക്വിസ് റിപ്പോർട്ടുകൾ കാണുക",
+    "view_rubric_report": "റൂബ്രിക് റിപ്പോർട്ട് കാണുക",
+    "this_assignment_has_a_rubric_added": "ഈ അസൈൻമെന്റിൽ ഒരു റൂബ്രിക് ചേർത്തിട്ടുണ്ട്",
+    "quizzes_are_auto_graded": "ക്വിസുകൾ സ്വയം ഗ്രേഡ് ചെയ്യപ്പെടുന്നു",
+    "edit_grade": "ഗ്രേഡ് തിരുത്തുക",
+    "rubric": "റൂബ്രിക്",
+    "auto_graded": "സ്വയം ഗ്രേഡ് ചെയ്തത്",
+    "search_results": "തിരയൽ ഫലങ്ങൾ",
+    "no_students_found": "സ്റ്റുഡന്റുകൾ ഒന്നും കണ്ടെത്തിയില്ല."
   }
 }

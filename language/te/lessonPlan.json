@@ -45,5 +45,29 @@
   "templateT1": {
     "error": "ఎర్రర్",
     "templateNotFound": "టెంప్లేట్ \"{{templateId}}\" కనపడలేదు."
+  },
+  "extracted": {
+    "introduction_motivation": "Introduction / Motivation",
+    "preview_template": "టెంప్లేట్ ప్రీవ్యూ",
+    "close_and_refresh": "మూసి రిఫ్రెష్ చేయండి",
+    "e_g_45_mins": "e.g., 45 mins",
+    "teacher_s_name": "టీచర్ పేరు",
+    "topic": "టాపిక్",
+    "class": "క్లాస్",
+    "subject": "సబ్జెక్ట్",
+    "date": "తేదీ",
+    "duration": "డ్యూరేషన్",
+    "concept_identified": "కాన్సెప్ట్ గుర్తించబడింది",
+    "teaching_points": "టీచింగ్ పాయింట్స్",
+    "subject_skills": "సబ్జెక్ట్ స్కిల్స్",
+    "life_skills": "లైఫ్ స్కిల్స్",
+    "board_values": "బోర్డ్ విల్యూస్",
+    "integration": "ఇంటిగ్రేషన్",
+    "no_content_added": "కంటెంట్ జోడించలేదు",
+    "procedure_methods": "ప్రొసీజర్ మెథడ్స్",
+    "check_previous_knowledge": "మునుపటి జ్ఞానం తనిఖీ చేయండి",
+    "content": "కంటెంట్",
+    "actions": "యాక్షన్స్",
+    "template_preview": "టెంప్లేట్ ప్రీవ్యూ"
   }
 }

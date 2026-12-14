@@ -225,5 +225,13 @@
   "pageActions": {
     "save": "સાચવો",
     "saveAndContinue": "સાચવો અને આગળ વધો"
+  },
+  "extracted": {
+    "title_must_be_at_least_6_characters": "શીર્ષક ઓછામાં ઓછું 6 અક્ષરોનું હોવું જોઈએ.",
+    "learning_objectives": "લર્નિંગ ઉદ્દેશ્યો",
+    "content_must_be_at_least_6_characters": "સામગ્રી ઓછામાં ઓછી 6 અક્ષરોની હોવી જોઈએ.",
+    "please_add_at_least_one_learning_object_": "કૃપા કરીને આ મોડ્યુલમાં ઓછામાં ઓછું એક લર્નિંગ ઑબ્જેક્ટ ઉમેરો.",
+    "learning_object": "લર્નિંગ ઑબ્જેક્ટ",
+    "module": "મોડ્યુલ"
   }
 }

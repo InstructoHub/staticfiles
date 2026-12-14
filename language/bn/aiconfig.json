@@ -130,6 +130,36 @@
     "view_usage": "ব্যবহার দেখুন",
     "tasks": "টাস্ক",
     "no_tasks": "কোন টাস্ক নেই",
-    "usage_modal_title": "মডেল ব্যবহার"
+    "usage_modal_title": "মডেল ব্যবহার",
+    "edit_model": "মডেল সম্পাদনা করুন",
+    "set_up_model": "মডেল সেট আপ করুন",
+    "status": "স্টেটাস:",
+    "configured": "কনফিগার করা",
+    "not_configured": "কনফিগার করা নেই",
+    "not_configured_hint": "প্রোভাইডার অ্যাসাইন করতে 'মডেল সেট আপ করুন' এ ক্লিক করুন।",
+    "last_updated": "সর্বশেষ আপডেট:",
+    "cancel": "বাতিল",
+    "save": "সেভ",
+    "close": "বন্ধ",
+    "reset": "রিসেট",
+    "resetting": "রিসেট হচ্ছে...",
+    "reset_success": "এআই কনফিগ সফলভাবে রিসেট হয়েছে।",
+    "reset_error": "এআই কনফিগারেশন রিসেট করা যায়নি",
+    "reset_confirm_title": "এআই কনফিগারেশন রিসেট করবেন?",
+    "reset_confirm_message": "এতে এআই মডেল সেটিংস ডিফল্টে ফিরে যাবে। পরে আপনি এগুলো আবার কনফিগ করতে পারবেন।"
+  },
+  "extracted": {
+    "close": "বন্ধ",
+    "openai": "OpenAI",
+    "openai_compatible": "OpenAI সামঞ্জস্যপূর্ণ",
+    "anthropic": "অ্যানথ্রপিক",
+    "google": "গুগল",
+    "deepseek": "ডিপসিক",
+    "qwen": "কিউওয়েন",
+    "daily_usage": "দৈনিক ব্যবহার",
+    "monthly_usage": "মাসিক ব্যবহার",
+    "yearly_usage": "বার্ষিক ব্যবহার",
+    "user_activity": "ব্যবহারকারীর কার্যকলাপ",
+    "all_roles": "সব ভূমিকা"
   }
 }

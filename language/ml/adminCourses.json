@@ -249,5 +249,32 @@
     "noStudentData": "വിദ്യാർത്ഥികളുടെ എൻറോൾമെന്റ് ഡാറ്റ ലഭ്യമല്ല.",
     "noEnrollmentMethods": "എൻറോൾമെന്റ് രീതികൾ ക്രമീകരിച്ചിട്ടില്ല.",
     "unknownMethod": "അപരിചിത രീതി"
+  },
+  "extracted": {
+    "pdf": "PDF",
+    "download_course_summary_report_pdf": "കോര്സ് സമറി റിപ്പോര്ട്ട് PDF ഡൗൺലോഡ് ചെയ്യുക",
+    "total_enrolled": "ആകെ എൻറോൾ ചെയ്തവർ",
+    "active_students": "സജീവ വിദ്യാർത്ഥികൾ",
+    "completed_students": "പൂർത്തിയാക്കിയ വിദ്യാർത്ഥികൾ",
+    "average_progress": "ശരാശരി പ്രോഗ്രസ്",
+    "progress_distribution": "പ്രോഗ്രസ് വിഭജനം",
+    "student_status_breakdown": "വിദ്യാർത്ഥി സ്റ്റാറ്റസ് വിഭജനം",
+    "completed_course": "പൂർത്തിയാക്കിയ കോര്സ്",
+    "in_progress": "നടന്നുകൊണ്ടിരിക്കുന്നു",
+    "not_started_yet": "ഇതുവരെ തുടങ്ങിയിട്ടില്ല",
+    "unable_to_load_course_summary": "കോര്സ് സമറി ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല",
+    "course_summary_report": "കോര്സ് സമറി റിപ്പോര്ട്ട്",
+    "comprehensive_performance_progress_distr": "നിങ്ങളുടെ കോര്സിനുള്ള സമഗ്ര പെർഫോമൻസ്, പ്രോഗ്രസ് വിഭജനം, എൻറോൾമെന്റ് മെട്രിക്സ്.",
+    "loading_courses": "കോര്സുകൾ ലോഡ് ചെയ്യുന്നു...",
+    "no_courses_available": "കോര്സുകൾ ലഭ്യമല്ല",
+    "generating_pdf": "PDF സൃഷ്ടിക്കുന്നു...",
+    "download_pdf": "PDF ഡൗൺലോഡ് ചെയ്യുക",
+    "visible": "ദൃശ്യമാകും",
+    "hidden": "മറച്ചത്",
+    "course_name": "കോര്സ് പേര്",
+    "description": "വിവരണം",
+    "no_enrolled_students_yet": "ഇതുവരെ എൻറോൾ ചെയ്ത വിദ്യാർത്ഥികളില്ല",
+    "finished": "പൂർത്തിയായി",
+    "learner_count_comparison": "പഠിതാക്കളുടെ എണ്ണം താരതമ്യം"
   }
 }

@@ -77,5 +77,9 @@
         "cli": "सिस्टम"
       }
     }
+  },
+  "extracted": {
+    "tenant_management": "टेनेन्ट मैनेजमेंट",
+    "drag_and_drop_your_image_here_or_click_t": "अपनी इमेज यहाँ ड्रैग और ड्रॉप करें या ब्राउज़ करने के लिए क्लिक करें"
   }
 }

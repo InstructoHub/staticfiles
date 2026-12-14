@@ -225,5 +225,13 @@
   },
   "contentPreference": {
     "uploadingText": "അപ്‌ലോഡ് ചെയ്യുന്നു..."
+  },
+  "extracted": {
+    "title_must_be_at_least_6_characters": "ശീർഷകം കുറഞ്ഞത് 6 അക്ഷരങ്ങളെങ്കിലും വേണം.",
+    "learning_objectives": "പഠന ലക്ഷ്യങ്ങൾ",
+    "content_must_be_at_least_6_characters": "ഉള്ളടക്കം കുറഞ്ഞത് 6 അക്ഷരങ്ങളെങ്കിലും വേണം.",
+    "please_add_at_least_one_learning_object_": "ദയവായി ഈ മോഡൂളിൽ കുറഞ്ഞത് ഒരു പഠന ഒബ്ജക്റ്റ് എങ്കിലും ചേർക്കുക.",
+    "learning_object": "പഠന ഒബ്ജക്റ്റ്",
+    "module": "മോഡ്യൂൾ"
   }
 }

@@ -287,7 +287,8 @@
       "checkBackLater": "Check back after this date to start the quiz",
       "bestScoreTooltip": "This is the best score you earned so far across all your attempts",
       "cannotStartQuiz": "Unable to start this quiz.",
-      "noAttemptId": "No attempt ID was returned. Please try again."
+      "noAttemptId": "No attempt ID was returned. Please try again.",
+      "continueAttempt": "Continue Attempt"
     },
     "timer": {
       "timeRemaining": "Time Remaining",
@@ -834,5 +835,15 @@
     "mustPassGrade": "Must pass grade",
     "mustView": "View to complete",
     "mustSubmit": "Submit to complete"
+  },
+  "folders": {
+    "activityNotAccessible": "Activity is not accessible",
+    "markedComplete": "Marked as complete",
+    "failedToMarkComplete": "Failed to mark as complete",
+    "redirecting": "Redirecting..."
+  },
+  "extracted": {
+    "get_ai_suggestions": "Get AI Suggestions",
+    "folder_html_content": "Folder HTML Content"
   }
 }

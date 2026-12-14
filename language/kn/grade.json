@@ -224,5 +224,18 @@
     "due": "ಕಾಲಾವಧಿ",
     "na": "ಅಸ್ತಿತ್ವದಲ್ಲಿಲ್ಲ",
     "of": "ನಿಂದ"
+  },
+  "extracted": {
+    "gradebook": "ಗ್ರೇಡ್‌ಬುಕ್",
+    "view_assignment_reports": "ಅಸೈನ್‌ಮೆಂಟ್ ವರದಿಗಳನ್ನು ನೋಡಿ",
+    "view_quiz_reports": "ಕ್ವಿಜ್ ವರದಿಗಳನ್ನು ನೋಡಿ",
+    "view_rubric_report": "ರೂಬ್ರಿಕ್ ವರದಿ ನೋಡಿ",
+    "this_assignment_has_a_rubric_added": "ಈ ಅಸೈನ್‌ಮೆಂಟ್‌ಗೆ ರೂಬ್ರಿಕ್ ಸೇರಿಸಲಾಗಿದೆ",
+    "quizzes_are_auto_graded": "ಕ್ವಿಜ್‌ಗಳು ಸ್ವಯಂ ಗ್ರೇಡ್ ಆಗುತ್ತವೆ",
+    "edit_grade": "ಗ್ರೇಡ್ ಸಂಪಾದಿಸಿ",
+    "rubric": "ರೂಬ್ರಿಕ್",
+    "auto_graded": "ಸ್ವಯಂ ಗ್ರೇಡ್",
+    "search_results": "ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳು",
+    "no_students_found": "ಯಾವುದೇ ಸ್ಟುಡೆಂಟ್ಸ್ ಕಂಡುಬಂದಿಲ್ಲ."
   }
 }

@@ -325,5 +325,9 @@
     "viewFlatGrid": "ഫ്ലാറ്റ് ഗ്രിഡ്",
     "viewGroupedBySection": "വിഭാഗം അനുസരിച്ച് ഗ്രൂപ്പ് ചെയ്യുക",
     "loadingActivities": "കോഴ്സ് പ്രവർത്തനങ്ങൾ ലോഡ് ചെയ്യുന്നു..."
+  },
+  "extracted": {
+    "close": "ക്ലോസ്",
+    "certificate": "സർട്ടിഫിക്കറ്റ്"
   }
 }

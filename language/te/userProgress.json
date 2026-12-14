@@ -94,5 +94,27 @@
     "activeDaysLabel": "సక్రియ రోజులు",
     "lastActivityTypeLabel": "రకం",
     "activeDays": "సక్రియ రోజులు"
+  },
+  "extracted": {
+    "assignment": "అసైన్‌మెంట్",
+    "quiz": "క్విజ్",
+    "passed": "పాస్ అయింది",
+    "attempted": "ప్రయత్నించారు",
+    "pending": "పెండింగ్",
+    "not_graded": "గ్రేడ్ చేయలేదు",
+    "course_progress": "కోర్స్ ప్రోగ్రెస్",
+    "time_on_course": "కోర్స్‌లో సమయం",
+    "active_days": "యాక్టివ్ రోజులు",
+    "activity_completion": "యాక్టివిటీ పూర్తి",
+    "avg_quiz_score": "సగటు క్విజ్ స్కోర్",
+    "forum_posts": "ఫోరం పోస్టులు",
+    "avg_session": "సగటు సెషన్",
+    "graded_assignments": "గ్రేడ్ చేసిన అసైన్‌మెంట్లు",
+    "page_2_of_2": "పేజీ 2 ఆఫ్ 2",
+    "activity": "యాక్టివిటీ",
+    "type": "రకం",
+    "score": "స్కోర్",
+    "status": "స్టేటస్",
+    "no_gradable_activities_found": "గ్రేడ్ చేయదగిన యాక్టివిటీలు దొరకలేదు."
   }
 }

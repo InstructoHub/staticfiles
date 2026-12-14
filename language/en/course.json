@@ -107,6 +107,13 @@
       "createSuccess": "Message group created successfully.",
       "createFailed": "Failed to create message group.",
       "loadFailed": "Failed to load participants."
+    },
+    "Search by name, email, or username": {
+      "": {
+        "": {
+          "": "Search by name, email, or username..."
+        }
+      }
     }
   },
   "buttons": {

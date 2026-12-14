@@ -94,5 +94,27 @@
     "activeDaysLabel": "ಸಕ್ರಿಯ ದಿನಗಳು",
     "lastActivityTypeLabel": "ತರುಂ",
     "activeDays": "ಸಕ್ರಿಯ ದಿನಗಳು"
+  },
+  "extracted": {
+    "assignment": "ಅಸೈನ್‌ಮೆಂಟ್",
+    "quiz": "ಕ್ವಿಜ್",
+    "passed": "ಪಾಸ್ ಆಗಿದೆ",
+    "attempted": "ಪ್ರಯತ್ನಿಸಲಾಗಿದೆ",
+    "pending": "ಬಾಕಿ",
+    "not_graded": "ಮೌಲ್ಯಮಾಪನವಾಗಿಲ್ಲ",
+    "course_progress": "ಕೋರ್ಸ್ ಪ್ರಗತಿ",
+    "time_on_course": "ಕೋರ್ಸ್‌ನಲ್ಲಿ ಸಮಯ",
+    "active_days": "ಸಕ್ರಿಯ ದಿನಗಳು",
+    "activity_completion": "ಚಟುವಟಿಕೆ ಪೂರ್ಣತೆ",
+    "avg_quiz_score": "ಸರಾಸರಿ ಕ್ವಿಜ್ ಅಂಕ",
+    "forum_posts": "ಫೋರಂ ಪೋಸ್ಟ್‌ಗಳು",
+    "avg_session": "ಸರಾಸರಿ ಸೆಷನ್",
+    "graded_assignments": "ಮೌಲ್ಯಮಾಪಿತ ಅಸೈನ್‌ಮೆಂಟ್‌ಗಳು",
+    "page_2_of_2": "ಪುಟ 2 of 2",
+    "activity": "ಚಟುವಟಿಕೆ",
+    "type": "ಪ್ರಕಾರ",
+    "score": "ಅಂಕ",
+    "status": "ಸ್ಥಿತಿ",
+    "no_gradable_activities_found": "ಮೌಲ್ಯಮಾಪನಕ್ಕೆ ಯೋಗ್ಯ ಚಟುವಟಿಕೆಗಳು ಸಿಗಲಿಲ್ಲ."
   }
 }

@@ -253,5 +253,32 @@
     "noStudentData": "विद्यार्थ्यांच्या नोंदणीचा डेटा उपलब्ध नाही.",
     "noEnrollmentMethods": "कोणतीही नोंदणी पद्धत सेट केलेली नाही.",
     "unknownMethod": "अज्ञात पद्धत"
+  },
+  "extracted": {
+    "pdf": "PDF",
+    "download_course_summary_report_pdf": "अभ्यासक्रम सारांश अहवाल PDF डाउनलोड करा",
+    "total_enrolled": "एकूण नोंदणीकृत",
+    "active_students": "सक्रिय विद्यार्थी",
+    "completed_students": "पूर्ण झालेले विद्यार्थी",
+    "average_progress": "सरासरी प्रगती",
+    "progress_distribution": "प्रगती वितरण",
+    "student_status_breakdown": "विद्यार्थी स्थिती तपशील",
+    "completed_course": "पूर्ण केलेला अभ्यासक्रम",
+    "in_progress": "चालू आहे",
+    "not_started_yet": "अजून सुरू नाही",
+    "unable_to_load_course_summary": "अभ्यासक्रम सारांश लोड करू शकत नाही",
+    "course_summary_report": "अभ्यासक्रम सारांश अहवाल",
+    "comprehensive_performance_progress_distr": "तुमच्या अभ्यासक्रमासाठी सविस्तर कामगिरी, प्रगती वितरण, आणि नोंदणी मेट्रिक्स.",
+    "loading_courses": "अभ्यासक्रम लोड करत आहे...",
+    "no_courses_available": "कोणतेही अभ्यासक्रम उपलब्ध नाहीत",
+    "generating_pdf": "PDF तयार करत आहे...",
+    "download_pdf": "PDF डाउनलोड करा",
+    "visible": "दृश्यमान",
+    "hidden": "लपलेले",
+    "course_name": "अभ्यासक्रमाचे नाव",
+    "description": "वर्णन",
+    "no_enrolled_students_yet": "अजून नोंदणीकृत विद्यार्थी नाहीत",
+    "finished": "पूर्ण झाले",
+    "learner_count_comparison": "शिकणाऱ्यांची संख्या तुलना"
   }
 }

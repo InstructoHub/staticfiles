@@ -94,5 +94,27 @@
     "activeDaysLabel": "એક્ટિવ દિવસો",
     "lastActivityTypeLabel": "ટાઇપ",
     "activeDays": "એક્ટિવ દિવસો"
+  },
+  "extracted": {
+    "assignment": "એસાઇનમેન્ટ",
+    "quiz": "ક્વિઝ",
+    "passed": "પાસ",
+    "attempted": "ટ્રાય કર્યું",
+    "pending": "પેન્ડિંગ",
+    "not_graded": "ગ્રેડ નથી કર્યું",
+    "course_progress": "કોર્સ પ્રગતિ",
+    "time_on_course": "કોર્સ પર સમય",
+    "active_days": "એક્ટિવ દિવસો",
+    "activity_completion": "એક્ટિવિટી પૂર્ણતા",
+    "avg_quiz_score": "સરેરાશ ક્વિઝ સ્કોર",
+    "forum_posts": "ફોરમ પોસ્ટ્સ",
+    "avg_session": "સરેરાશ સેશન",
+    "graded_assignments": "ગ્રેડ કરેલા એસાઇનમેન્ટ",
+    "page_2_of_2": "પેજ 2 માંથી 2",
+    "activity": "એક્ટિવિટી",
+    "type": "ટાઈપ",
+    "score": "સ્કોર",
+    "status": "સ્ટેટસ",
+    "no_gradable_activities_found": "ગ્રેડ કરી શકાય એવી કોઈ એક્ટિવિટી મળી નથી."
   }
 }

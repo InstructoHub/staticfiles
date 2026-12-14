@@ -11,7 +11,6 @@
     "description": "Get started by creating first course.",
     "createButton": "Create Course"
   },
-
   "navigation": {
     "editCourse": "Edit Course",
     "createCourse": "Create New Course",
@@ -19,7 +18,6 @@
     "deleteCourses": "Delete Courses",
     "viewParticipants": "View participants"
   },
-
   "buttons": {
     "addCourse": "Add Course",
     "selectAll": "Select All",
@@ -40,7 +38,6 @@
     "show": "Show",
     "report": "Report"
   },
-
   "table": {
     "headers": {
       "courseName": "Course Name",
@@ -52,7 +49,10 @@
       "teachers": "Teachers",
       "students": "Students",
       "actions": "Actions",
-      "S.No": "S.No"
+      "S.No": "S.No",
+      "S": {
+        "No": "S.No"
+      }
     },
     "badges": {
       "hidden": "Hidden"
@@ -67,7 +67,6 @@
       "noStudents": "No Students"
     }
   },
-
   "form": {
     "labels": {
       "courseName": "Course Name",
@@ -139,7 +138,11 @@
       "removeNewImageTooltip": "Remove new image",
       "newImage": "New image",
       "zeroBytes": "0 Bytes",
-      "fileSizes": ["Bytes", "KB", "MB"]
+      "fileSizes": [
+        "Bytes",
+        "KB",
+        "MB"
+      ]
     },
     "visibility": {
       "visible": "Visible",
@@ -148,7 +151,6 @@
       "hiddenDescription": "Course is hidden from students until you make it visible"
     }
   },
-
   "modals": {
     "deleteMultiple": {
       "title": "Delete Multiple Courses",
@@ -175,7 +177,6 @@
       "students": "Students:"
     }
   },
-
   "messages": {
     "success": {
       "courseCreated": "Course created successfully",
@@ -213,7 +214,6 @@
       "removeImageConfirm": "Are you sure you want to remove the course image?"
     }
   },
-
   "enrollment": {
     "methods": {
       "self": "Self Enrollment",
@@ -230,7 +230,6 @@
       "disabled": "Disabled"
     }
   },
-
   "report": {
     "title": "Course Report",
     "loading": "Loading course report...",
@@ -245,7 +244,6 @@
     "noEnrollmentMethods": "No enrollment methods configured.",
     "unknownMethod": "Unknown Method"
   },
-
   "status": {
     "loading": "Loading...",
     "saving": "Saving...",
@@ -256,5 +254,32 @@
     "inactive": "Inactive",
     "draft": "Draft",
     "published": "Published"
+  },
+  "extracted": {
+    "download_course_summary_report_pdf": "Download Course Summary Report PDF",
+    "total_enrolled": "Total Enrolled",
+    "active_students": "Active Students",
+    "completed_students": "Completed Students",
+    "average_progress": "Average Progress",
+    "progress_distribution": "Progress Distribution",
+    "student_status_breakdown": "Student Status Breakdown",
+    "completed_course": "Completed Course",
+    "in_progress": "In Progress",
+    "not_started_yet": "Not Started Yet",
+    "unable_to_load_course_summary": "Unable to load course summary",
+    "course_summary_report": "Course Summary Report",
+    "comprehensive_performance_progress_distr": "Comprehensive performance, progress distribution, and enrollment metrics for your course.",
+    "loading_courses": "Loading courses...",
+    "no_courses_available": "No courses available",
+    "generating_pdf": "Generating PDF...",
+    "download_pdf": "Download PDF",
+    "visible": "Visible",
+    "hidden": "Hidden",
+    "course_name": "Course Name",
+    "description": "Description",
+    "no_enrolled_students_yet": "No enrolled students yet",
+    "finished": "Finished",
+    "learner_count_comparison": "Learner Count Comparison",
+    "pdf": "PDF"
   }
 }

@@ -287,7 +287,8 @@
       "checkBackLater": "ਇਸ ਤਾਰੀਖ ਤੋਂ ਬਾਅਦ ਦੁਬਾਰਾ ਆਓ",
       "bestScoreTooltip": "ਤੁਹਾਡੀਆਂ ਸਾਰੀਆਂ ਕੋਸ਼ਿਸ਼ਾਂ ਵਿੱਚੋਂ ਬੈਸਟ ਸਕੋਰ",
       "cannotStartQuiz": "ਇਸ ਕੁਇਜ਼ ਨੂੰ ਸ਼ੁਰੂ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ.",
-      "noAttemptId": "ਕੋਈ ਅਟੈਮਪਟ ਆਈਡੀ ਵਾਪਸ ਨਹੀਂ ਮਿਲੀ. ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ."
+      "noAttemptId": "ਕੋਈ ਅਟੈਮਪਟ ਆਈਡੀ ਵਾਪਸ ਨਹੀਂ ਮਿਲੀ. ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ.",
+      "continueAttempt": "ਅੱਗੇ ਵਧੋ"
     },
     "timer": {
       "timeRemaining": "ਬਾਕੀ ਸਮਾਂ",
@@ -834,5 +835,15 @@
     "mustPassGrade": "ਗਰੇਡ ਪਾਸ ਕਰਨਾ ਲਾਜ਼ਮੀ ਹੈ",
     "mustView": "ਪੂਰਾ ਕਰਨ ਲਈ ਵੇਖੋ",
     "mustSubmit": "ਪੂਰਾ ਕਰਨ ਲਈ ਸਬਮਿਟ ਕਰੋ"
+  },
+  "folders": {
+    "activityNotAccessible": "ਐਕਟਿਵਿਟੀ ਐਕਸੈਸ ਨਹੀਂ ਹੈ",
+    "markedComplete": "ਪੂਰਾ ਮਾਰਕ ਕੀਤਾ ਗਿਆ",
+    "failedToMarkComplete": "ਪੂਰਾ ਮਾਰਕ ਕਰਨ ਵਿੱਚ ਅਸਫਲ",
+    "redirecting": "ਰੀਡਾਇਰੈਕਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ..."
+  },
+  "extracted": {
+    "get_ai_suggestions": "AI ਸੁਝਾਅ ਲਵੋ",
+    "folder_html_content": "ਫੋਲਡਰ HTML ਕੰਟੈਂਟ"
   }
 }

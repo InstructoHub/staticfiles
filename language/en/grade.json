@@ -219,5 +219,18 @@
     "due": "Due",
     "na": "N/A",
     "of": "of"
+  },
+  "extracted": {
+    "gradebook": "Gradebook",
+    "view_assignment_reports": "View assignment reports",
+    "view_quiz_reports": "View quiz reports",
+    "view_rubric_report": "View rubric report",
+    "this_assignment_has_a_rubric_added": "This assignment has a rubric added",
+    "quizzes_are_auto_graded": "Quizzes are auto-graded",
+    "edit_grade": "Edit grade",
+    "rubric": "Rubric",
+    "auto_graded": "Auto-graded",
+    "search_results": "Search Results",
+    "no_students_found": "No students found."
   }
 }

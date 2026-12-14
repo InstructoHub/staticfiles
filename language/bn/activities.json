@@ -367,7 +367,8 @@
       "checkBackLater": "এই তারিখের পরে ফিরে আসুন কুইজ শুরু করতে",
       "bestScoreTooltip": "এটি আপনার সমস্ত প্রচেষ্টায় অর্জিত সেরা স্কোর",
       "cannotStartQuiz": "এই কুইজ শুরু করা যাচ্ছে না",
-      "noAttemptId": "কোনো অ্যাটেম্পট আইডি ফেরত হয়নি দয়া করে আবার চেষ্টা করুন"
+      "noAttemptId": "কোনো অ্যাটেম্পট আইডি ফেরত হয়নি দয়া করে আবার চেষ্টা করুন",
+      "continueAttempt": "চেষ্টা চালিয়ে যান"
     },
     "timer": {
       "timeRemaining": "বাকি সময়",
@@ -834,5 +835,15 @@
     "mustPassGrade": "গ্রেড পাস করতে হবে",
     "mustView": "সম্পূর্ণ করতে দেখুন",
     "mustSubmit": "সম্পূর্ণ করতে জমা দিন"
+  },
+  "folders": {
+    "activityNotAccessible": "কার্যকলাপটি অ্যাক্সেস করা যাচ্ছে না",
+    "markedComplete": "সম্পূর্ণ হিসেবে চিহ্নিত করা হয়েছে",
+    "failedToMarkComplete": "সম্পূর্ণ হিসেবে চিহ্নিত করা যায়নি",
+    "redirecting": "নির্দেশিত হচ্ছে..."
+  },
+  "extracted": {
+    "get_ai_suggestions": "AI পরামর্শ নিন",
+    "folder_html_content": "ফোল্ডারের HTML বিষয়বস্তু"
   }
 }

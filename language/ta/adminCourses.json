@@ -249,5 +249,32 @@
     "noStudentData": "மாணவர்களின் என்ரோல்மென்ட் தரவு கிடைக்கவில்லை.",
     "noEnrollmentMethods": "என்ரோல்மென்ட் முறைகள் அமைக்கப்படவில்லை.",
     "unknownMethod": "அறியப்படாத முறை"
+  },
+  "extracted": {
+    "pdf": "PDF",
+    "download_course_summary_report_pdf": "கோர்ஸ் சுருக்க அறிக்கை PDF ஐ பதிவிறக்கவும்",
+    "total_enrolled": "மொத்தம் பதிவு செய்தவர்கள்",
+    "active_students": "செயலில் உள்ள மாணவர்கள்",
+    "completed_students": "முடித்த மாணவர்கள்",
+    "average_progress": "சராசரி முன்னேற்றம்",
+    "progress_distribution": "முன்னேற்ற பகிர்வு",
+    "student_status_breakdown": "மாணவர் நிலை பிரிவு",
+    "completed_course": "முடித்த கோர்ஸ்",
+    "in_progress": "நடந்து கொண்டிருக்கிறது",
+    "not_started_yet": "இன்னும் தொடங்கவில்லை",
+    "unable_to_load_course_summary": "கோர்ஸ் சுருக்கத்தை லோட் செய்ய முடியவில்லை",
+    "course_summary_report": "கோர்ஸ் சுருக்க அறிக்கை",
+    "comprehensive_performance_progress_distr": "உங்கள் கோர்ஸுக்கான விரிவான செயல்திறன், முன்னேற்ற பகிர்வு, மற்றும் பதிவு அளவுகள்.",
+    "loading_courses": "கோர்ஸ்கள் லோட் ஆகிறது...",
+    "no_courses_available": "கோர்ஸ்கள் கிடைக்கவில்லை",
+    "generating_pdf": "PDF உருவாக்கப்படுகிறது...",
+    "download_pdf": "PDF பதிவிறக்கவும்",
+    "visible": "தெரியும்",
+    "hidden": "மறைக்கப்பட்டது",
+    "course_name": "கோர்ஸ் பெயர்",
+    "description": "விளக்கம்",
+    "no_enrolled_students_yet": "இன்னும் பதிவு செய்த மாணவர்கள் இல்லை",
+    "finished": "முடிந்தது",
+    "learner_count_comparison": "கற்றோர் எண்ணிக்கை ஒப்பீடு"
   }
 }

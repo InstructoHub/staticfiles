@@ -395,5 +395,35 @@
       "updateSuccess": "रोल कैपेबिलिटीज़ सक्सेसफुली अपडेट हो गईं",
       "updateFailed": "रोल कैपेबिलिटीज़ अपडेट करने में फेल"
     }
+  },
+  "extracted": {
+    "edit_module": "मॉड्यूल एडिट करें",
+    "delete_module": "मॉड्यूल डिलीट करें",
+    "confirm_deletion": "डिलीट करना कन्फर्म करें",
+    "this_action_cannot_be_undone": "यह एक्शन वापस नहीं लिया जा सकता।",
+    "cancel": "कैंसल",
+    "back_to_list": "लिस्ट पर वापस जाएं",
+    "edit_role_architecture": "रोल आर्किटेक्चर एडिट करें",
+    "delete_role_architecture": "रोल आर्किटेक्चर डिलीट करें",
+    "create_new_role_architecture": "नया रोल आर्किटेक्चर बनाएं",
+    "enter_role_architecture_name": "रोल आर्किटेक्चर का नाम डालें",
+    "enter_description_optional": "डिस्क्रिप्शन डालें (ऑप्शनल)",
+    "loading_role_architectures": "रोल आर्किटेक्चर्स लोड हो रहे हैं...",
+    "no_role_architectures_found": "कोई रोल आर्किटेक्चर नहीं मिला",
+    "role_architecture_name": "रोल आर्किटेक्चर का नाम",
+    "description": "डिस्क्रिप्शन",
+    "actions": "एक्शन्स",
+    "manage_capabilities": "कैपेबिलिटीज़ मैनेज करें",
+    "edit_role": "रोल एडिट करें",
+    "delete_role": "रोल डिलीट करें",
+    "create_new_role": "नया रोल बनाएं",
+    "enter_role_name": "रोल का नाम डालें",
+    "enter_role_description_optional": "रोल डिस्क्रिप्शन डालें (ऑप्शनल)",
+    "retry": "फिर से ट्राय करें",
+    "role_name": "रोल का नाम",
+    "role_architecture": "रोल आर्किटेक्चर",
+    "loading_architectures": "आर्किटेक्चर्स लोड हो रहे हैं...",
+    "select_a_role_architecture": "एक रोल आर्किटेक्चर चुनें",
+    "architecture_cannot_be_changed_after_rol": "रोल बनाने के बाद आर्किटेक्चर बदला नहीं जा सकता"
   }
 }

@@ -384,7 +384,8 @@
       "availabilityAfterDue": "সাবমিশন শুরু করার তারিখ ডিউ তারিখের আগে হতে হবে",
       "dueDateRequired": "দয়া করে একটি বৈধ ডিউ তারিখ দিন",
       "dueDateInPast": "ডিউ তারিখ অতীতে থাকতে পারে না",
-      "dueDateBeforeAllowFrom": "ডিউ তারিখটি সাবমিশন শুরু করার তারিখের পরে হতে হবে"
+      "dueDateBeforeAllowFrom": "ডিউ তারিখটি সাবমিশন শুরু করার তারিখের পরে হতে হবে",
+      "additionalFileTypeNotAllowed": "এই ফাইলের ধরন অনুমোদিত নয়"
     }
   },
   "rubric": {
@@ -927,5 +928,12 @@
     "graded": "মূল্যায়িত",
     "notGraded": "মূল্যায়িত নয়",
     "openGrading": "মূল্যায়ন খুলুন"
+  },
+  "status": {
+    "graded": "মূল্যায়িত",
+    "submitted": "জমা দেওয়া হয়েছে"
+  },
+  "extracted": {
+    "to": "থেকে"
   }
 }

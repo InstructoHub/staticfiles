@@ -196,7 +196,9 @@
     "contrastWarningPairsLabel": "తనిఖీ:",
     "invalidColor": "చెల్లుబాటు అయ్యే హెక్స్ రంగు నమోదు చేయండి (ఉదా: #1B3942)",
     "invalidColorShort": "చెల్లని రంగు విలువలు",
-    "invalidColorsApplyBlocked": "థీమ్‌ను అప్లై చేయడానికి ముందు చెల్లని లేదా ఖాళీ రంగు విలువలను సరి చేయండి."
+    "invalidColorsApplyBlocked": "థీమ్‌ను అప్లై చేయడానికి ముందు చెల్లని లేదా ఖాళీ రంగు విలువలను సరి చేయండి.",
+    "enterValidName": "దయచేసి సరైన థీమ్ పేరు ఇవ్వండి",
+    "errorLoadingTheme": "థీమ్ లోడ్ చేయడంలో లోపం"
   },
   "upload": {
     "dragDrop": "మీ చిత్రాన్ని ఇక్కడ డ్రాగ్ చేసి డ్రాప్ చేయండి లేదా బ్రౌజ్ చేయడానికి క్లిక్ చేయండి",
@@ -273,5 +275,26 @@
     "showBar": "ప్రీవ్యూ బార్ చూపించండి",
     "showBarAction": "చూపించు",
     "dragHandle": "తరలించడానికి లాగండి"
+  },
+  "extracted": {
+    "copy_color_code": "కలర్ కోడ్ కాపీ చేయండి",
+    "ai_theme_creator": "AI థీమ్ క్రియేటర్",
+    "search_colors_by_name": "పేరుతో కలర్స్ వెతకండి...",
+    "back": "తిరిగి",
+    "save_apply": "సేవ్ & అప్లై",
+    "select_your_color_palette": "మీ కలర్ ప్యాలెట్ ఎంచుకోండి",
+    "add_another_color": "మరో కలర్ జోడించండి",
+    "light": "లైట్",
+    "dark": "డార్క్",
+    "all_categories": "అన్ని కేటగిరీలు",
+    "no_colors_match_your_search": "మీ సెర్చ్‌కు సరిపడే కలర్స్ లేవు",
+    "try_adjusting_your_filters_or_search_que": "మీ ఫిల్టర్స్ లేదా సెర్చ్ క్వెరీని సర్దండి",
+    "back_to_themes_gallery": "థీమ్స్ గ్యాలరీకి తిరిగి",
+    "site_name": "సైట్ పేరు",
+    "px": "px",
+    "close": "క్లోజ్",
+    "inspect_colors_on_hover": "హోవర్‌లో కలర్స్ చూడు",
+    "element_colors": "ఎలిమెంట్ కలర్స్",
+    "stop_inspect": "ఇన్‌స్పెక్ట్ ఆపు"
   }
 }

@@ -395,5 +395,35 @@
       "updateSuccess": "రోల్ కెపబిలిటీలు సలంగా అప్‌డేట్ చేయబడ్డాయి",
       "updateFailed": "రోల్ కెపబిలిటీలను అప్‌డేట్ చేయడం విఫలమైంది"
     }
+  },
+  "extracted": {
+    "edit_module": "మాడ్యూల్ సవరించండి",
+    "delete_module": "మాడ్యూల్ తొలగించండి",
+    "confirm_deletion": "తొలగింపును నిర్ధారించండి",
+    "this_action_cannot_be_undone": "ఈ చర్యను తిరిగి మార్చలేరు.",
+    "cancel": "రద్దు",
+    "back_to_list": "జాబితాకు వెనుకకు",
+    "edit_role_architecture": "రోల్ ఆర్కిటెక్చర్ సవరించండి",
+    "delete_role_architecture": "రోల్ ఆర్కిటెక్చర్ తొలగించండి",
+    "create_new_role_architecture": "కొత్త రోల్ ఆర్కిటెక్చర్ సృష్టించండి",
+    "enter_role_architecture_name": "రోల్ ఆర్కిటెక్చర్ పేరు నమోదు చేయండి",
+    "enter_description_optional": "వివరణ నమోదు చేయండి (ఐచ్ఛికం)",
+    "loading_role_architectures": "రోల్ ఆర్కిటెక్చర్‌లు లోడ్ అవుతున్నాయి...",
+    "no_role_architectures_found": "రోల్ ఆర్కిటెక్చర్‌లు లభించలేదు",
+    "role_architecture_name": "రోల్ ఆర్కిటెక్చర్ పేరు",
+    "description": "వివరణ",
+    "actions": "చర్యలు",
+    "manage_capabilities": "సామర్థ్యాలను మేనేజ్ చేయండి",
+    "edit_role": "రోల్ సవరించండి",
+    "delete_role": "రోల్ తొలగించండి",
+    "create_new_role": "కొత్త రోల్ సృష్టించండి",
+    "enter_role_name": "రోల్ పేరు నమోదు చేయండి",
+    "enter_role_description_optional": "రోల్ వివరణ నమోదు చేయండి (ఐచ్ఛికం)",
+    "retry": "మళ్లీ ప్రయత్నించండి",
+    "role_name": "రోల్ పేరు",
+    "role_architecture": "రోల్ ఆర్కిటెక్చర్",
+    "loading_architectures": "ఆర్కిటెక్చర్‌లు లోడ్ అవుతున్నాయి...",
+    "select_a_role_architecture": "ఒక రోల్ ఆర్కిటెక్చర్ ఎంచుకోండి",
+    "architecture_cannot_be_changed_after_rol": "రోల్ సృష్టించిన తర్వాత ఆర్కిటెక్చర్ మార్చలేరు"
   }
 }

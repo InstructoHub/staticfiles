@@ -130,6 +130,36 @@
     "view_usage": "பயன்பாடு காண்க",
     "tasks": "பணிகள்",
     "no_tasks": "பணிகள் இல்லை",
-    "usage_modal_title": "மாடல் பயன்பாடு"
+    "usage_modal_title": "மாடல் பயன்பாடு",
+    "edit_model": "மாதிரியைத் திருத்து",
+    "set_up_model": "மாதிரியை அமை",
+    "status": "நிலை:",
+    "configured": "அமைக்கப்பட்டது",
+    "not_configured": "அமைக்கப்படவில்லை",
+    "not_configured_hint": "'மாதிரியை அமை' என்பதைத் தட்டி ஒரு வழங்குநரை ஒதுக்கவும்.",
+    "last_updated": "கடைசியாக புதுப்பித்தது:",
+    "cancel": "ரத்து",
+    "save": "Save",
+    "close": "மூடு",
+    "reset": "மீட்டமை",
+    "resetting": "மீட்டமைக்கிறது...",
+    "reset_success": "ஏஐ அமைப்புகள் வெற்றிகரமாக மீட்டமைக்கப்பட்டன.",
+    "reset_error": "ஏஐ அமைப்புகளை மீட்டமைக்க முடியவில்லை",
+    "reset_confirm_title": "ஏஐ அமைப்புகளை மீட்டமைக்கலாமா?",
+    "reset_confirm_message": "இது ஏஐ மாதிரி அமைப்புகளை இயல்புநிலைக்கு திருப்பும். பின்னர் அவற்றை மீண்டும் அமைக்கலாம்."
+  },
+  "extracted": {
+    "close": "மூடு",
+    "openai": "OpenAI",
+    "openai_compatible": "OpenAI இணக்கமானது",
+    "anthropic": "Anthropic",
+    "google": "Google",
+    "deepseek": "DeepSeek",
+    "qwen": "Qwen",
+    "daily_usage": "தினசரி பயன்பாடு",
+    "monthly_usage": "மாதாந்திர பயன்பாடு",
+    "yearly_usage": "ஆண்டு பயன்பாடு",
+    "user_activity": "பயனர் செயல்பாடு",
+    "all_roles": "அனைத்து பாத்திரங்கள்"
   }
 }

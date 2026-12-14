@@ -384,7 +384,8 @@
       "availabilityAfterDue": "ਸਮਰਪਣ ਸ਼ੁਰੂ ਕਰਨ ਦੀ ਤਾਰੀਖ ਮਿਆਦ ਤੋਂ ਪਹਿਲਾਂ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ",
       "dueDateRequired": "ਕਿਰਪਾ ਕਰਕੇ ਵੈਧ ਮਿਆਦ ਦੀ ਤਾਰੀਖ ਦਰਜ ਕਰੋ",
       "dueDateInPast": "ਮਿਆਦ ਪਿਛਲੇ ਸਮੇਂ ਦੀ ਨਹੀਂ ਹੋ ਸਕਦੀ",
-      "dueDateBeforeAllowFrom": "ਮਿਆਦ ਦੀ ਤਾਰੀਖ ਸਮਰਪਣ ਸ਼ੁਰੂ ਕਰਨ ਦੀ ਤਾਰੀਖ ਤੋਂ ਬਾਅਦ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ"
+      "dueDateBeforeAllowFrom": "ਮਿਆਦ ਦੀ ਤਾਰੀਖ ਸਮਰਪਣ ਸ਼ੁਰੂ ਕਰਨ ਦੀ ਤਾਰੀਖ ਤੋਂ ਬਾਅਦ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ",
+      "additionalFileTypeNotAllowed": "ਇਹ ਫ਼ਾਈਲ ਕਿਸਮ ਮਨਜ਼ੂਰ ਨਹੀਂ ਹੈ"
     }
   },
   "rubric": {
@@ -927,5 +928,12 @@
     "graded": "ਅੰਕਿਤ",
     "notGraded": "ਅੰਕਿਤ ਨਹੀਂ",
     "openGrading": "ਅੰਕਨ ਖੋਲ੍ਹੋ"
+  },
+  "status": {
+    "graded": "ਮੁਲਾਂਕਿਤ",
+    "submitted": "ਜਮ੍ਹਾਂ ਕੀਤਾ"
+  },
+  "extracted": {
+    "to": "ਤੋਂ"
   }
 }

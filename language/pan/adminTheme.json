@@ -196,7 +196,9 @@
     "contrastWarningPairsLabel": "ਚੈੱਕ ਕਰੋ:",
     "invalidColor": "ਇੱਕ ਵੈਧ ਹੈਕਸ ਰੰਗ ਦਾਖਲ ਕਰੋ (ਉਦਾਹਰਣ: #1B3942)",
     "invalidColorShort": "ਅਵੈਧ ਰੰਗ ਮੁੱਲ",
-    "invalidColorsApplyBlocked": "ਥੀਮ ਲਾਗੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਅਵੈਧ ਜਾਂ ਖਾਲੀ ਰੰਗ ਮੁੱਲ ਠੀਕ ਕਰੋ"
+    "invalidColorsApplyBlocked": "ਥੀਮ ਲਾਗੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਅਵੈਧ ਜਾਂ ਖਾਲੀ ਰੰਗ ਮੁੱਲ ਠੀਕ ਕਰੋ",
+    "enterValidName": "ਕਿਰਪਾ ਕਰਕੇ ਠੀਕ ਥੀਮ ਨਾਮ ਦਿਓ",
+    "errorLoadingTheme": "ਥੀਮ ਲੋਡ ਕਰਨ ਵਿੱਚ ਗਲਤੀ"
   },
   "upload": {
     "dragDrop": "ਆਪਣੀ ਤਸਵੀਰ ਇੱਥੇ ਖਿੱਚੋ ਅਤੇ ਛੱਡੋ ਜਾਂ ਬ੍ਰਾਊਜ਼ ਕਰਨ ਲਈ ਕਲਿਕ ਕਰੋ",
@@ -273,5 +275,26 @@
     "showBar": "ਪ੍ਰੀਵਿਊ ਬਾਰ ਦਿਖਾਓ",
     "showBarAction": "ਦਿਖਾਓ",
     "dragHandle": "ਹਿਲਾਉਣ ਲਈ ਡ੍ਰੈਗ ਕਰੋ"
+  },
+  "extracted": {
+    "copy_color_code": "ਕਲਰ ਕੋਡ ਕਾਪੀ ਕਰੋ",
+    "ai_theme_creator": "ਏਆਈ ਥੀਮ ਕਰੀਏਟਰ",
+    "search_colors_by_name": "ਨਾਂ ਨਾਲ ਕਲਰ ਲੱਭੋ...",
+    "back": "ਵਾਪਸ",
+    "save_apply": "ਸੇਵ ਅਤੇ ਲਾਗੂ ਕਰੋ",
+    "select_your_color_palette": "ਆਪਣਾ ਕਲਰ ਪੈਲੇਟ ਚੁਣੋ",
+    "add_another_color": "ਹੋਰ ਰੰਗ ਜੋੜੋ",
+    "light": "ਲਾਈਟ",
+    "dark": "ਡਾਰਕ",
+    "all_categories": "ਸਭ ਸ਼੍ਰੇਣੀਆਂ",
+    "no_colors_match_your_search": "ਕੋਈ ਰੰਗ ਤੁਹਾਡੀ ਖੋਜ ਨਾਲ ਨਹੀਂ ਮਿਲਦਾ",
+    "try_adjusting_your_filters_or_search_que": "ਆਪਣੇ ਫਿਲਟਰ ਜਾਂ ਖੋਜ ਕਵੈਰੀ ਨੂੰ ਠੀਕ ਕਰੋ",
+    "back_to_themes_gallery": "ਥੀਮ ਗੈਲਰੀ ਵਾਪਸ ਜਾਓ",
+    "site_name": "ਸਾਈਟ ਨਾਮ",
+    "px": "px",
+    "close": "ਬੰਦ ਕਰੋ",
+    "inspect_colors_on_hover": "ਹੋਵਰ 'ਤੇ ਰੰਗ ਚੈੱਕ ਕਰੋ",
+    "element_colors": "ਐਲੀਮੈਂਟ ਰੰਗ",
+    "stop_inspect": "ਇੰਸਪੈਕਟ ਬੰਦ ਕਰੋ"
   }
 }

@@ -196,7 +196,9 @@
       "Secondary Buttons": "Secondary Buttons",
       "Inactive Buttons": "Inactive Buttons",
       "Delete Buttons": "Delete Buttons"
-    }
+    },
+    "enterValidName": "Please enter a valid theme name",
+    "errorLoadingTheme": "Error loading theme"
   },
   "upload": {
     "dragDrop": "Drag and drop your image here or click to browse",
@@ -273,5 +275,26 @@
     "closeConfirmTitle": "Exit Preview Mode?",
     "closeConfirmMessage": "Are you sure you want to exit theme preview?",
     "closeConfirmContinue": "Exit Preview"
+  },
+  "extracted": {
+    "copy_color_code": "Copy color code",
+    "ai_theme_creator": "AI Theme Creator",
+    "search_colors_by_name": "Search colors by name...",
+    "back": "Back",
+    "save_apply": "Save & Apply",
+    "select_your_color_palette": "Select Your Color Palette",
+    "add_another_color": "Add Another Color",
+    "light": "Light",
+    "dark": "Dark",
+    "all_categories": "All Categories",
+    "no_colors_match_your_search": "No colors match your search",
+    "try_adjusting_your_filters_or_search_que": "Try adjusting your filters or search query",
+    "back_to_themes_gallery": "Back to themes gallery",
+    "site_name": "Site Name",
+    "px": "px",
+    "close": "Close",
+    "inspect_colors_on_hover": "Inspect Colors on Hover",
+    "element_colors": "Element Colors",
+    "stop_inspect": "Stop Inspect"
   }
 }

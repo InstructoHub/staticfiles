@@ -45,5 +45,29 @@
   "templateT1": {
     "error": "பிழை",
     "templateNotFound": "“{{templateId}}” என்ற டெம்ப்ளேட் கிடைக்கவில்லை."
+  },
+  "extracted": {
+    "introduction_motivation": "Introduction / Motivation",
+    "preview_template": "டெம்ப்ளேட் முன்னோட்டம்",
+    "close_and_refresh": "மூடி ரீஃப்ரெஷ் செய்",
+    "e_g_45_mins": "உதா., 45 நிமிடங்கள்",
+    "teacher_s_name": "ஆசிரியரின் பெயர்",
+    "topic": "தலைப்பு",
+    "class": "வகுப்பு",
+    "subject": "பாடம்",
+    "date": "தேதி",
+    "duration": "காலம்",
+    "concept_identified": "கண்டறிந்த கருத்து",
+    "teaching_points": "கற்பித்தல் புள்ளிகள்",
+    "subject_skills": "பாடத் திறன்கள்",
+    "life_skills": "வாழ்க்கைத் திறன்கள்",
+    "board_values": "போர்டு மதிப்புகள்",
+    "integration": "ஒருங்கிணைப்பு",
+    "no_content_added": "உள்ளடக்கம் சேர்க்கப்படவில்லை",
+    "procedure_methods": "செய்முறை முறைகள்",
+    "check_previous_knowledge": "முந்தைய அறிவை சரிபார்",
+    "content": "உள்ளடக்கம்",
+    "actions": "செயல்கள்",
+    "template_preview": "டெம்ப்ளேட் முன்னோட்டம்"
   }
 }

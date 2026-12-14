@@ -130,6 +130,36 @@
     "refresh": "ફરીથી લોડ કરો",
     "configure_heavy": "હેવી ટાસ્ક મોડેલ કન્ફિગર કરો",
     "configure_light": "લાઇટ ટાસ્ક મોડેલ કન્ફિગર કરો",
-    "configure_embedding": "એમ્બેડિંગ મોડેલ કન્ફિગર કરો"
+    "configure_embedding": "એમ્બેડિંગ મોડેલ કન્ફિગર કરો",
+    "edit_model": "મોડેલ એડિટ કરો",
+    "set_up_model": "મોડેલ સેટ કરો",
+    "status": "સ્થિતિ:",
+    "configured": "સેટ થઈ ગયું",
+    "not_configured": "સેટ નથી",
+    "not_configured_hint": "'મોડેલ સેટ કરો' પર ટૅપ કરીને પ્રોવાઈડર પસંદ કરો.",
+    "last_updated": "છેલ્લું અપડેટ:",
+    "cancel": "રદ કરો",
+    "save": "Save",
+    "close": "બંધ કરો",
+    "reset": "રીસેટ",
+    "resetting": "રીસેટ થઈ રહ્યું છે...",
+    "reset_success": "AI કન્ફિગ્યુરેશન સફળતાપૂર્વક રીસેટ થઈ ગઈ.",
+    "reset_error": "AI કન્ફિગ્યુરેશન રીસેટ કરવામાં નિષ્ફળ",
+    "reset_confirm_title": "AI કન્ફિગ્યુરેશન રીસેટ કરવી છે?",
+    "reset_confirm_message": "આથી AI મોડેલ સેટિંગ્સ ડિફૉલ્ટ પર આવી જશે. પછીથી તમે ફરીથી સેટ કરી શકો છો."
+  },
+  "extracted": {
+    "close": "બંધ કરો",
+    "openai": "OpenAI",
+    "openai_compatible": "OpenAI કમ્પેટિબલ",
+    "anthropic": "Anthropic",
+    "google": "Google",
+    "deepseek": "DeepSeek",
+    "qwen": "Qwen",
+    "daily_usage": "દૈનિક વપરાશ",
+    "monthly_usage": "માસિક વપરાશ",
+    "yearly_usage": "વાર્ષિક વપરાશ",
+    "user_activity": "વપરાશકર્તા પ્રવૃત્તિ",
+    "all_roles": "બધા રોલ"
   }
 }

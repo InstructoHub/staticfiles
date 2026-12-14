@@ -249,5 +249,32 @@
     "noStudentData": "విద్యార్థుల నమోదు డేటా అందుబాటులో లేదు.",
     "noEnrollmentMethods": "ఏ నమోదు పద్ధతులు ఏర్పాటు చేయబడలేదు.",
     "unknownMethod": "తెలియని పద్ధతి"
+  },
+  "extracted": {
+    "pdf": "PDF",
+    "download_course_summary_report_pdf": "కోర్సు సమరీ రిపోర్ట్ PDF డౌన్‌లోడ్ చేయండి",
+    "total_enrolled": "మొత్తం నమోదు",
+    "active_students": "యాక్టివ్ విద్యార్థులు",
+    "completed_students": "పూర్తి చేసిన విద్యార్థులు",
+    "average_progress": "సగటు ప్రోగ్రెస్",
+    "progress_distribution": "ప్రోగ్రెస్ పంపిణీ",
+    "student_status_breakdown": "విద్యార్థుల స్టేటస్ వివరాలు",
+    "completed_course": "పూర్తి చేసిన కోర్సు",
+    "in_progress": "పురోగతిలో ఉంది",
+    "not_started_yet": "ఇంకా మొదలుకాలేదు",
+    "unable_to_load_course_summary": "కోర్సు సమరీ లోడ్ చేయడం సాధ్యపడలేదు",
+    "course_summary_report": "కోర్సు సమరీ రిపోర్ట్",
+    "comprehensive_performance_progress_distr": "మీ కోర్సు కోసం సమగ్ర పనితీరు, ప్రోగ్రెస్ పంపిణీ, మరియు నమోదు మెట్రిక్స్.",
+    "loading_courses": "కోర్సులను లోడ్ చేస్తున్నాం...",
+    "no_courses_available": "కోర్సులు అందుబాటులో లేవు",
+    "generating_pdf": "PDF తయారవుతోంది...",
+    "download_pdf": "PDF డౌన్‌లోడ్ చేయండి",
+    "visible": "కనిపిస్తుంది",
+    "hidden": "దాచబడింది",
+    "course_name": "కోర్సు పేరు",
+    "description": "వివరణ",
+    "no_enrolled_students_yet": "ఇంకా నమోదు అయిన విద్యార్థులు లేరు",
+    "finished": "పూర్తైంది",
+    "learner_count_comparison": "లెర్నర్ కౌంట్ పోలిక"
   }
 }

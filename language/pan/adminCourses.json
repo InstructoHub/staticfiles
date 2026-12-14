@@ -253,5 +253,32 @@
     "noStudentData": "ਕੋਈ ਵਿਦਿਆਰਥੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਡੇਟਾ ਉਪਲਬਧ ਨਹੀਂ ਹੈ.",
     "noEnrollmentMethods": "ਕੋਈ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਤਰੀਕੇ ਸੈਟ ਨਹੀਂ ਕੀਤੇ ਗਏ.",
     "unknownMethod": "ਅਣਜਾਣ ਤਰੀਕਾ"
+  },
+  "extracted": {
+    "pdf": "PDF",
+    "download_course_summary_report_pdf": "ਕੋਰਸ ਸੰਖੇਪ ਰਿਪੋਰਟ PDF ਡਾਊਨਲੋਡ ਕਰੋ",
+    "total_enrolled": "ਕੁੱਲ ਦਰਜ",
+    "active_students": "ਸਕ੍ਰਿਯ ਵਿਦਿਆਰਥੀ",
+    "completed_students": "ਪੂਰੇ ਹੋਏ ਵਿਦਿਆਰਥੀ",
+    "average_progress": "ਔਸਤ ਤਰੱਕੀ",
+    "progress_distribution": "ਤਰੱਕੀ ਵੰਡ",
+    "student_status_breakdown": "ਵਿਦਿਆਰਥੀ ਸਥਿਤੀ ਵਿਸਤਾਰ",
+    "completed_course": "ਪੂਰਾ ਹੋਇਆ ਕੋਰਸ",
+    "in_progress": "ਚੱਲ ਰਿਹਾ ਹੈ",
+    "not_started_yet": "ਅਜੇ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋਇਆ",
+    "unable_to_load_course_summary": "ਕੋਰਸ ਸੰਖੇਪ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ",
+    "course_summary_report": "ਕੋਰਸ ਸੰਖੇਪ ਰਿਪੋਰਟ",
+    "loading_courses": "ਕੋਰਸ ਲੋਡ ਹੋ ਰਹੇ ਹਨ...",
+    "no_courses_available": "ਕੋਈ ਕੋਰਸ ਉਪਲਬਧ ਨਹੀਂ",
+    "generating_pdf": "PDF ਬਣਾਇਆ ਜਾ ਰਿਹਾ ਹੈ...",
+    "comprehensive_performance_progress_distr": "ਤੁਹਾਡੇ ਕੋਰਸ ਲਈ ਪਰਫਾਰਮੈਂਸ, ਪ੍ਰੋਗਰੈਸ ਡਿਸਟ੍ਰੀਬਿਊਸ਼ਨ, ਅਤੇ ਐਨਰੋਲਮੈਂਟ ਮੈਟ੍ਰਿਕਸ ਦਾ ਪੂਰਾ ਓਵਰਵਿਊ।",
+    "download_pdf": "PDF ਡਾਊਨਲੋਡ ਕਰੋ",
+    "visible": "ਦਿਖਾਈ ਦੇ ਰਿਹਾ",
+    "hidden": "ਲੁਕਿਆ ਹੋਇਆ",
+    "course_name": "ਕੋਰਸ ਦਾ ਨਾਮ",
+    "description": "ਵੇਰਵਾ",
+    "no_enrolled_students_yet": "ਹਾਲੇ ਕੋਈ ਦਾਖ਼ਲ ਵਿਦਿਆਰਥੀ ਨਹੀਂ",
+    "finished": "ਮੁਕੰਮਲ",
+    "learner_count_comparison": "ਸਿਖਿਆਰਥੀ ਗਿਣਤੀ ਤੁਲਨਾ"
   }
 }

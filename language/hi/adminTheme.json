@@ -196,7 +196,9 @@
     "contrastWarningPairsLabel": "जाँच करें:",
     "invalidColor": "एक वैध hex रंग दर्ज करें (उदा. #1B3942)",
     "invalidColorShort": "अमान्य रंग मान",
-    "invalidColorsApplyBlocked": "थीम लागू करने से पहले अमान्य या खाली रंग मान ठीक करें।"
+    "invalidColorsApplyBlocked": "थीम लागू करने से पहले अमान्य या खाली रंग मान ठीक करें।",
+    "enterValidName": "कृपया एक वैलिड थीम नाम दर्ज करें",
+    "errorLoadingTheme": "थीम लोड करने में एरर"
   },
   "upload": {
     "dragDrop": "अपनी इमेज यहाँ ड्रैग और ड्रॉप करें या ब्राउज़ करने के लिए क्लिक करें",
@@ -273,5 +275,26 @@
     "showBar": "प्रीव्यू बार दिखाएं",
     "showBarAction": "दिखाएं",
     "dragHandle": "मूव करने के लिए ड्रैग करें"
+  },
+  "extracted": {
+    "copy_color_code": "कलर कोड कॉपी करें",
+    "ai_theme_creator": "AI थीम क्रिएटर",
+    "search_colors_by_name": "नाम से कलर सर्च करें...",
+    "back": "बैक",
+    "save_apply": "सेव & अप्लाई",
+    "select_your_color_palette": "अपनी कलर पैलेट चुनें",
+    "add_another_color": "एक और कलर जोड़ें",
+    "light": "लाइट",
+    "dark": "डार्क",
+    "all_categories": "सभी कैटेगरी",
+    "no_colors_match_your_search": "आपकी सर्च से कोई कलर मैच नहीं हुआ",
+    "try_adjusting_your_filters_or_search_que": "अपने फ़िल्टर्स या सर्च क्वेरी को थोड़ा बदलकर देखें",
+    "back_to_themes_gallery": "थीम्स गैलरी पर वापस जाएं",
+    "site_name": "साइट नाम",
+    "px": "px",
+    "close": "क्लोज",
+    "inspect_colors_on_hover": "हॉवर पर कलर्स इंस्पेक्ट करें",
+    "element_colors": "एलीमेंट कलर्स",
+    "stop_inspect": "इंस्पेक्ट स्टॉप करें"
   }
 }

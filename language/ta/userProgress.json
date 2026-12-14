@@ -94,5 +94,27 @@
     "activeDaysLabel": "செயலில் இருந்த நாட்கள்",
     "lastActivityTypeLabel": "வகை",
     "activeDays": "செயலில் இருந்த நாட்கள்"
+  },
+  "extracted": {
+    "assignment": "அசைன்மெண்ட்",
+    "quiz": "வினாடிவினா",
+    "passed": "தேர்ச்சி",
+    "attempted": "முயற்சித்தது",
+    "pending": "நிலுவையில்",
+    "not_graded": "மதிப்பிடப்படவில்லை",
+    "course_progress": "பாடநெறி முன்னேற்றம்",
+    "time_on_course": "பாடநெறியில் செலவிட்ட நேரம்",
+    "active_days": "செயல்பட்ட நாட்கள்",
+    "activity_completion": "செயல்பாட்டு நிறைவு",
+    "avg_quiz_score": "சராசரி வினாடிவினா மதிப்பெண்",
+    "forum_posts": "மன்ற பதிவுகள்",
+    "avg_session": "சராசரி அமர்வு",
+    "graded_assignments": "மதிப்பிடப்பட்ட அசைன்மெண்ட்கள்",
+    "page_2_of_2": "பக்கம் 2 / 2",
+    "activity": "செயல்பாடு",
+    "type": "வகை",
+    "score": "மதிப்பெண்",
+    "status": "நிலை",
+    "no_gradable_activities_found": "மதிப்பிடக்கூடிய செயல்பாடுகள் எதுவும் கிடைக்கவில்லை."
   }
 }

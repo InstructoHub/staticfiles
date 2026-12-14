@@ -395,5 +395,35 @@
       "updateSuccess": "ভূমিকা সক্ষমতা সফলভাবে আপডেট করা হয়েছে",
       "updateFailed": "ভূমিকা সক্ষমতা আপডেট করতে ব্যর্থ হয়েছে"
     }
+  },
+  "extracted": {
+    "edit_module": "মডিউল এডিট করুন",
+    "delete_module": "মডিউল ডিলিট করুন",
+    "confirm_deletion": "ডিলিট নিশ্চিত করুন",
+    "back_to_list": "তালিকায় ফিরে যান",
+    "edit_role_architecture": "রোল আর্কিটেকচার এডিট করুন",
+    "delete_role_architecture": "রোল আর্কিটেকচার ডিলিট করুন",
+    "this_action_cannot_be_undone": "এই অ্যাকশন আবার নেওয়া যাবে না।",
+    "cancel": "বাতিল",
+    "create_new_role_architecture": "নতুন রোল আর্কিটেকচার তৈরি করুন",
+    "enter_role_architecture_name": "রোল আর্কিটেকচারের নাম লিখুন",
+    "enter_description_optional": "বিবরণ লিখুন (ঐচ্ছিক)",
+    "loading_role_architectures": "রোল আর্কিটেকচার লোড হচ্ছে...",
+    "no_role_architectures_found": "কোনো রোল আর্কিটেকচার পাওয়া যায়নি",
+    "role_architecture_name": "রোল আর্কিটেকচারের নাম",
+    "description": "বিবরণ",
+    "actions": "অ্যাকশন",
+    "manage_capabilities": "ক্যাপাবিলিটি ম্যানেজ করুন",
+    "edit_role": "রোল এডিট করুন",
+    "delete_role": "রোল ডিলিট করুন",
+    "create_new_role": "নতুন রোল তৈরি করুন",
+    "enter_role_name": "রোলের নাম লিখুন",
+    "enter_role_description_optional": "রোলের বর্ণনা লিখুন (ঐচ্ছিক)",
+    "retry": "আবার চেষ্টা করুন",
+    "role_name": "রোলের নাম",
+    "role_architecture": "রোল আর্কিটেকচার",
+    "loading_architectures": "আর্কিটেকচার লোড হচ্ছে...",
+    "select_a_role_architecture": "একটি রোল আর্কিটেকচার বেছে নিন",
+    "architecture_cannot_be_changed_after_rol": "রোল তৈরি হওয়ার পরে আর্কিটেকচার বদলানো যাবে না"
   }
 }

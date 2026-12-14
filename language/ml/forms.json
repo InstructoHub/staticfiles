@@ -391,11 +391,18 @@
       "nameMaxLength": "SCORM പേര് 200 അക്ഷരങ്ങൾ അല്ലെങ്കിൽ കുറവായിരിക്കണം",
       "fileRequired": "അപ്‌ലോഡ് ചെയ്യാൻ SCORM പാക്കേജ് ഫയൽ തിരഞ്ഞെടുക്കുക",
       "invalidFile": "ദയവായി ഒരു സാധുവായ SCORM പാക്കേജ് തിരഞ്ഞെടുക്കുക. SCORM ഉള്ളടക്കം അടങ്ങിയ ZIP ഫയലുകൾ മാത്രം പിന്തുണയ്ക്കുന്നു."
-    }
+    },
+    "title": "സ്കോം പാക്കേജ്"
   },
   "validation": {
     "availabilityAfterDue": "“Allow Submissions From” തീയതി “Due Date”-ന് മുൻപായിരിക്കണം",
     "dueDateBeforeAvailability": "“Due Date” എന്നത് “Allow Submissions From” തീയതിക്ക് ശേഷം ആയിരിക്കണം",
     "fillAllRequiredFields": "ദയവായി ആവശ്യമായ എല്ലാ ഫീൽഡുകളും പൂരിപ്പിക്കുക"
+  },
+  "extracted": {
+    "url": "URL"
+  },
+  "placeholders": {
+    "enterValue": "മൂല്യം നൽകുക"
   }
 }

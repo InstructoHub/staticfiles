@@ -196,7 +196,9 @@
     "contrastWarningPairsLabel": "तपासा:",
     "invalidColor": "वैध हेक्स रंग टाका (उदा. #1B3942)",
     "invalidColorShort": "अवैध रंग मूल्ये",
-    "invalidColorsApplyBlocked": "थीम लागू करण्यापूर्वी अवैध किंवा रिक्त रंग मूल्ये दुरुस्त करा."
+    "invalidColorsApplyBlocked": "थीम लागू करण्यापूर्वी अवैध किंवा रिक्त रंग मूल्ये दुरुस्त करा.",
+    "enterValidName": "कृपया वैध थीम नाव टाका",
+    "errorLoadingTheme": "थीम लोड करताना एरर आली"
   },
   "upload": {
     "dragDrop": "आपल्या प्रतिमा येथे ड्रॅग आणि ड्रॉप करा किंवा ब्राउज करण्यासाठी क्लिक करा",
@@ -273,5 +275,26 @@
     "showBar": "प्रिव्ह्यू बार दाखवा",
     "showBarAction": "दाखवा",
     "dragHandle": "हलवण्यासाठी ड्रॅग करा"
+  },
+  "extracted": {
+    "copy_color_code": "कलर कोड कॉपी करा",
+    "ai_theme_creator": "एआय थीम क्रिएटर",
+    "search_colors_by_name": "नावाने रंग शोधा...",
+    "back": "परत जा",
+    "save_apply": "सेव करा आणि लागू करा",
+    "select_your_color_palette": "तुमची कलर पॅलेट निवडा",
+    "add_another_color": "आणखी एक रंग जोडा",
+    "light": "लाईट",
+    "dark": "डार्क",
+    "all_categories": "सर्व कॅटेगरीज",
+    "no_colors_match_your_search": "तुमच्या सर्चशी कोणताही रंग जुळत नाही",
+    "try_adjusting_your_filters_or_search_que": "तुमचे फिल्टर्स किंवा सर्च क्वेरी बदलून पाहा",
+    "back_to_themes_gallery": "थीम्स गॅलरीकडे परत जा",
+    "site_name": "साइट नाव",
+    "px": "px",
+    "close": "बंद करा",
+    "inspect_colors_on_hover": "होवरवर रंग तपासा",
+    "element_colors": "एलिमेंट रंग",
+    "stop_inspect": "इन्स्पेक्ट थांबवा"
   }
 }

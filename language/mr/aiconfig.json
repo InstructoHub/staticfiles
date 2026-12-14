@@ -130,6 +130,36 @@
     "view_usage": "उपयोग पाहा",
     "tasks": "कार्य",
     "no_tasks": "कोणते कार्य नाहीत",
-    "usage_modal_title": "मॉडेल उपयोग"
+    "usage_modal_title": "मॉडेल उपयोग",
+    "edit_model": "मॉडेल एडिट करा",
+    "set_up_model": "मॉडेल सेट अप करा",
+    "status": "स्थिती:",
+    "configured": "कॉन्फिगर्ड",
+    "not_configured": "कॉन्फिगर्ड नाही",
+    "not_configured_hint": "'मॉडेल सेट अप करा' वर क्लिक करून प्रोव्हायडर द्या.",
+    "last_updated": "शेवटचे अपडेट:",
+    "cancel": "रद्द करा",
+    "save": "Save",
+    "close": "बंद करा",
+    "reset": "रीसेट",
+    "resetting": "रीसेट होत आहे...",
+    "reset_success": "एआय कॉन्फिगरेशन यशस्वीरित्या रीसेट झाले.",
+    "reset_error": "एआय कॉन्फिगरेशन रीसेट करता आले नाही",
+    "reset_confirm_title": "एआय कॉन्फिगरेशन रीसेट करायचे?",
+    "reset_confirm_message": "यामुळे एआय मॉडेल सेटिंग्ज डिफॉल्टवर परत जातील. नंतर तुम्ही पुन्हा कॉन्फिगर करू शकता."
+  },
+  "extracted": {
+    "close": "बंद करा",
+    "openai": "OpenAI",
+    "openai_compatible": "OpenAI कम्पॅटिबल",
+    "anthropic": "अँथ्रोपिक",
+    "google": "गूगल",
+    "deepseek": "डीपसीक",
+    "qwen": "क्वेन",
+    "daily_usage": "दैनिक वापर",
+    "monthly_usage": "मासिक वापर",
+    "yearly_usage": "वार्षिक वापर",
+    "user_activity": "युजर अॅक्टिव्हिटी",
+    "all_roles": "सर्व रोल्स"
   }
 }

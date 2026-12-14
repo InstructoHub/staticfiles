@@ -94,5 +94,27 @@
     "activeDaysLabel": "ਐਕਟਿਵ ਦਿਨ",
     "lastActivityTypeLabel": "ਟਾਈਪ",
     "activeDays": "ਐਕਟਿਵ ਦਿਨ"
+  },
+  "extracted": {
+    "assignment": "ਅਸਾਈਨਮੈਂਟ",
+    "quiz": "ਕਵਿਜ਼",
+    "passed": "ਪਾਸ",
+    "attempted": "ਕੋਸ਼ਿਸ਼ ਕੀਤੀ",
+    "pending": "ਬਾਕੀ",
+    "not_graded": "ਅੰਕ ਨਹੀਂ ਦਿੱਤੇ",
+    "course_progress": "ਕੋਰਸ ਪ੍ਰਗਤੀ",
+    "time_on_course": "ਕੋਰਸ 'ਤੇ ਸਮਾਂ",
+    "active_days": "ਸਰਗਰਮ ਦਿਨ",
+    "activity_completion": "ਗਤੀਵਿਧੀ ਪੂਰੀ ਹੋਣਾ",
+    "avg_quiz_score": "ਔਸਤ ਕਿਊਜ਼ ਸਕੋਰ",
+    "forum_posts": "ਫੋਰਮ ਪੋਸਟਾਂ",
+    "avg_session": "ਔਸਤ ਸੈਸ਼ਨ",
+    "graded_assignments": "ਅੰਕਿਤ ਅਸਾਈਨਮੈਂਟ",
+    "page_2_of_2": "ਪੰਨਾ 2 ਦਾ 2",
+    "activity": "ਗਤੀਵਿਧੀ",
+    "type": "ਟਾਈਪ",
+    "score": "ਅੰਕ",
+    "status": "ਸਥਿਤੀ",
+    "no_gradable_activities_found": "ਕੋਈ ਗ੍ਰੇਡ ਕਰਨ ਲਾਇਕ ਐਕਟਿਵਿਟੀ ਨਹੀਂ ਮਿਲੀ।"
   }
 }

@@ -130,6 +130,36 @@
     "view_usage": "ഉപയോഗം കാണുക",
     "tasks": "ജോലികൾ",
     "no_tasks": "ജോലികൾ ഇല്ല",
-    "usage_modal_title": "മോഡൽ ഉപയോഗം"
+    "usage_modal_title": "മോഡൽ ഉപയോഗം",
+    "edit_model": "മോഡൽ എഡിറ്റ് ചെയ്യുക",
+    "set_up_model": "മോഡൽ സജ്ജമാക്കുക",
+    "status": "സ്ഥിതി:",
+    "configured": "സജ്ജമായി",
+    "not_configured": "സജ്ജമാക്കിയിട്ടില്ല",
+    "not_configured_hint": "'മോഡൽ സജ്ജമാക്കുക' ക്ലിക്ക് ചെയ്ത് ഒരു പ്രൊവൈഡർ നിയോഗിക്കുക.",
+    "last_updated": "അവസാന അപ്ഡേറ്റ്:",
+    "cancel": "Cancel",
+    "save": "Save",
+    "close": "Close",
+    "reset": "റീസെറ്റ്",
+    "resetting": "റീസെറ്റ് ചെയ്യുന്നു...",
+    "reset_success": "AI കോൺഫിഗറേഷനുകൾ വിജയകരമായി റീസെറ്റ് ചെയ്തു.",
+    "reset_error": "AI കോൺഫിഗറേഷനുകൾ റീസെറ്റ് ചെയ്യാനായില്ല",
+    "reset_confirm_title": "AI കോൺഫിഗറേഷനുകൾ റീസെറ്റ് ചെയ്യണോ?",
+    "reset_confirm_message": "ഇത് AI മോഡൽ സജ്ജീകരണങ്ങൾ ഡീഫോൾട്ടിലേക്ക് തിരികെ കൊണ്ടുവരും. ശേഷം വീണ്ടും കോൺഫിഗർ ചെയ്യാം."
+  },
+  "extracted": {
+    "close": "Close",
+    "openai": "OpenAI",
+    "openai_compatible": "OpenAI Compatible",
+    "anthropic": "Anthropic",
+    "google": "Google",
+    "deepseek": "DeepSeek",
+    "qwen": "Qwen",
+    "daily_usage": "ദൈനംദിന ഉപയോഗം",
+    "monthly_usage": "മാസിക ഉപയോഗം",
+    "yearly_usage": "വാർഷിക ഉപയോഗം",
+    "user_activity": "ഉപയോക്തൃ പ്രവർത്തനം",
+    "all_roles": "എല്ലാ റോളുകളും"
   }
 }

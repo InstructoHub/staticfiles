@@ -224,5 +224,18 @@
     "due": "अंतिम",
     "na": "N/A",
     "of": "पैकी"
+  },
+  "extracted": {
+    "gradebook": "ग्रेडबुक",
+    "view_assignment_reports": "असाइनमेंट रिपोर्ट्स पहा",
+    "view_quiz_reports": "क्विझ रिपोर्ट्स पहा",
+    "view_rubric_report": "रुब्रिक रिपोर्ट पहा",
+    "this_assignment_has_a_rubric_added": "या असाइनमेंटला रुब्रिक जोडले आहे",
+    "quizzes_are_auto_graded": "क्विझेस ऑटो-ग्रेडेड आहेत",
+    "edit_grade": "ग्रेड एडिट करा",
+    "rubric": "रुब्रिक",
+    "auto_graded": "ऑटो-ग्रेडेड",
+    "search_results": "सर्च रिजल्ट्स",
+    "no_students_found": "कोणतेही विद्यार्थी सापडले नाहीत."
   }
 }

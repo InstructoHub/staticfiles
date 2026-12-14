@@ -367,7 +367,8 @@
       "checkBackLater": "క్విజ్ ప్రారంభించడానికి ఈ తేదీ తర్వాత తిరిగి తనిఖీ చేయండి",
       "bestScoreTooltip": "మీ అన్ని ప్రయత్నాలలో మీరు ఇప్పటివరకు సంపాదించిన ఉత్తమ స్కోర్ ఇది",
       "cannotStartQuiz": "ఈ క్విజ్ ప్రారంభించలేము.",
-      "noAttemptId": "ఏ ప్రయత్న ID తిరిగి రాలేదు. దయచేసి మళ్ళీ ప్రయత్నించండి."
+      "noAttemptId": "ఏ ప్రయత్న ID తిరిగి రాలేదు. దయచేసి మళ్ళీ ప్రయత్నించండి.",
+      "continueAttempt": "Attempt కొనసాగించండి"
     },
     "timer": {
       "timeRemaining": "మిగిలిన సమయం",
@@ -834,5 +835,15 @@
     "mustPassGrade": "గ్రేడ్ పాస్ చేయాలి",
     "mustView": "పూర్తి చేయడానికి వీక్షించండి",
     "mustSubmit": "పూర్తి చేయడానికి సమర్పించండి"
+  },
+  "folders": {
+    "activityNotAccessible": "Activity అందుబాటులో లేదు",
+    "markedComplete": "పూర్తయిందిగా గుర్తించబడింది",
+    "failedToMarkComplete": "పూర్తయిందిగా గుర్తించడం విఫలమైంది",
+    "redirecting": "Redirect అవుతోంది..."
+  },
+  "extracted": {
+    "get_ai_suggestions": "AI Suggestions పొందండి",
+    "folder_html_content": "Folder HTML Content"
   }
 }

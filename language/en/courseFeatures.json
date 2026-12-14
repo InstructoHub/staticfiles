@@ -325,5 +325,9 @@
     "viewFlatGrid": "Flat grid",
     "viewGroupedBySection": "Group by section",
     "loadingActivities": "Loading course activities..."
+  },
+  "extracted": {
+    "close": "Close",
+    "certificate": "Certificate"
   }
 }

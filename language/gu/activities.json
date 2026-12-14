@@ -287,7 +287,8 @@
       "checkBackLater": "ક્વિઝ શરૂ કરવા માટે આ તારીખ પછી ફરી તપાસો",
       "bestScoreTooltip": "આ તમારા તમામ પ્રયાસોમાંથી અત્યાર સુધીનો શ્રેષ્ઠ સ્કોર છે",
       "cannotStartQuiz": "આ ક્વિઝ શરૂ કરી શકાઈ નથી.",
-      "noAttemptId": "કોઈ પ્રયાસ્ટ આઈડી પાછો આવ્યો નથી. કૃપા કરીને ફરી પ્રયાસ કરો."
+      "noAttemptId": "કોઈ પ્રયાસ્ટ આઈડી પાછો આવ્યો નથી. કૃપા કરીને ફરી પ્રયાસ કરો.",
+      "continueAttempt": "પ્રયાસ ચાલુ રાખો"
     },
     "timer": {
       "timeRemaining": "બાકીનો સમય",
@@ -834,5 +835,15 @@
     "mustPassGrade": "ગ્રેડ પાસ કરવો જરૂરી છે",
     "mustView": "પૂર્ણ કરવા માટે જુઓ",
     "mustSubmit": "પૂર્ણ કરવા માટે સબમિટ કરો"
+  },
+  "folders": {
+    "activityNotAccessible": "પ્રવૃત્તિ ઉપલબ્ધ નથી",
+    "markedComplete": "પૂર્ણ તરીકે ચિહ્નિત",
+    "failedToMarkComplete": "પૂર્ણ તરીકે ચિહ્નિત કરવામાં નિષ્ફળ",
+    "redirecting": "રીડાયરેક્ટ થઈ રહ્યું છે..."
+  },
+  "extracted": {
+    "get_ai_suggestions": "AI સૂચનો મેળવો",
+    "folder_html_content": "ફોલ્ડર HTML સામગ્રી"
   }
 }

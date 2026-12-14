@@ -225,5 +225,13 @@
   },
   "contentPreference": {
     "uploadingText": "பதிவேற்றப்படுகிறது..."
+  },
+  "extracted": {
+    "title_must_be_at_least_6_characters": "தலைப்பு குறைந்தது 6 எழுத்துகள் இருக்க வேண்டும்.",
+    "learning_objectives": "கற்றல் இலக்குகள்",
+    "content_must_be_at_least_6_characters": "உள்ளடக்கம் குறைந்தது 6 எழுத்துகள் இருக்க வேண்டும்.",
+    "please_add_at_least_one_learning_object_": "இந்த மாட்யூலில் குறைந்தது ஒரு கற்றல் பொருளை சேர்க்கவும்.",
+    "learning_object": "கற்றல் பொருள்",
+    "module": "மாட்யூல்"
   }
 }

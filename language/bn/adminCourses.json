@@ -249,5 +249,32 @@
     "noStudentData": "কোনও শিক্ষার্থীর ভর্তির ডেটা নেই",
     "noEnrollmentMethods": "কোনও ভর্তি পদ্ধতি কনফিগার করা হয়নি",
     "unknownMethod": "অজানা পদ্ধতি"
+  },
+  "extracted": {
+    "pdf": "PDF",
+    "download_course_summary_report_pdf": "কোর্স সামারি রিপোর্ট PDF ডাউনলোড করুন",
+    "total_enrolled": "মোট এনরোল্ড",
+    "active_students": "অ্যাকটিভ ছাত্রছাত্রী",
+    "completed_students": "সম্পন্ন ছাত্রছাত্রী",
+    "average_progress": "গড় প্রগ্রেস",
+    "progress_distribution": "প্রগ্রেস ডিস্ট্রিবিউশন",
+    "student_status_breakdown": "ছাত্রছাত্রী স্টেটাস ব্রেকডাউন",
+    "completed_course": "সম্পন্ন কোর্স",
+    "in_progress": "চলছে",
+    "not_started_yet": "এখনও শুরু হয়নি",
+    "unable_to_load_course_summary": "কোর্স সারাংশ লোড করা যাচ্ছে না",
+    "course_summary_report": "কোর্স সারাংশ রিপোর্ট",
+    "loading_courses": "কোর্সগুলি লোড হচ্ছে...",
+    "no_courses_available": "কোনো কোর্স নেই",
+    "generating_pdf": "PDF তৈরি হচ্ছে...",
+    "comprehensive_performance_progress_distr": "আপনার কোর্সের জন্য পারফরম্যান্স, প্রোগ্রেস ডিস্ট্রিবিউশন, এবং এনরোলমেন্ট মেট্রিক্সের পূর্ণ ওভারভিউ।",
+    "download_pdf": "PDF ডাউনলোড করুন",
+    "visible": "দৃশ্যমান",
+    "hidden": "লুকানো",
+    "course_name": "কোর্সের নাম",
+    "description": "বিবরণ",
+    "no_enrolled_students_yet": "এখনও কোনো নাম নথিভুক্ত শিক্ষার্থী নেই",
+    "finished": "শেষ হয়েছে",
+    "learner_count_comparison": "শিক্ষার্থী সংখ্যার তুলনা"
   }
 }

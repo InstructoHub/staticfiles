@@ -196,7 +196,9 @@
     "contrastWarningPairsLabel": "சோதிக்கவும்:",
     "invalidColor": "சரியான ஹெக்ஸ் நிறத்தை உள்ளிடுங்கள் (எ.கா. #1B3942)",
     "invalidColorShort": "சரியில்லாத நிற மதிப்புகள்",
-    "invalidColorsApplyBlocked": "தீம் பயன்படுத்துவதற்கு முன் தவறான அல்லது காலியான நிற மதிப்புகளை திருத்தவும்."
+    "invalidColorsApplyBlocked": "தீம் பயன்படுத்துவதற்கு முன் தவறான அல்லது காலியான நிற மதிப்புகளை திருத்தவும்.",
+    "enterValidName": "சரியான தீம் பெயரை உள்ளிடவும்",
+    "errorLoadingTheme": "தீம் ஏற்றுவதில் பிழை"
   },
   "upload": {
     "dragDrop": "உங்கள் படத்தை இங்கே இழுத்து விடுங்கள் அல்லது உலாவுவதற்கு கிளிக் செய்யவும்",
@@ -273,5 +275,26 @@
     "showBar": "முன்னோட்ட பட்டையைக் காட்டு",
     "showBarAction": "காட்டு",
     "dragHandle": "நகர்த்த இழுக்கவும்"
+  },
+  "extracted": {
+    "copy_color_code": "நிற குறியீட்டை நகலெடுக்க",
+    "ai_theme_creator": "AI தீம் உருவாக்கி",
+    "search_colors_by_name": "பெயரால் நிறங்களைத் தேடு...",
+    "back": "மீண்டும்",
+    "save_apply": "சேமிக்க & பயன்படுத்த",
+    "select_your_color_palette": "உங்கள் நிறத் தொகுப்பைத் தேர்ந்தெடுக்க",
+    "add_another_color": "மற்றொரு நிறம் சேர்க்க",
+    "light": "ஒளி",
+    "dark": "இருள்",
+    "all_categories": "அனைத்து வகைகள்",
+    "no_colors_match_your_search": "உங்கள் தேடலுக்கு பொருந்தும் நிறங்கள் இல்லை",
+    "try_adjusting_your_filters_or_search_que": "உங்கள் வடிகட்டிகள் அல்லது தேடலை மாற்றிப் பாருங்கள்",
+    "back_to_themes_gallery": "தீம்கள் தொகுப்புக்கு மீண்டும்",
+    "site_name": "தளப் பெயர்",
+    "px": "px",
+    "close": "மூடு",
+    "inspect_colors_on_hover": "மேல் வைக்கும்போது நிறங்களைப் பார்",
+    "element_colors": "உருப்படி நிறங்கள்",
+    "stop_inspect": "சோதனையை நிறுத்து"
   }
 }

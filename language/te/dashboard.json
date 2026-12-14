@@ -384,7 +384,8 @@
       "availabilityAfterDue": "సమర్పణలు ప్రారంభించే తేదీ గడువు తేదీ కంటే ముందు ఉండాలి.",
       "dueDateRequired": "దయచేసి సరైన గడువు తేదీ నమోదు చేయండి.",
       "dueDateInPast": "గడువు తేదీ గతంలో ఉండకూడదు.",
-      "dueDateBeforeAllowFrom": "గడువు తేదీ సమర్పణలు ప్రారంభించే తేదీ తర్వాత ఉండాలి."
+      "dueDateBeforeAllowFrom": "గడువు తేదీ సమర్పణలు ప్రారంభించే తేదీ తర్వాత ఉండాలి.",
+      "additionalFileTypeNotAllowed": "ఈ ఫైల్ రకం అనుమతించబడదు"
     }
   },
   "rubric": {
@@ -927,5 +928,12 @@
     "graded": "మూల్యాంకనం జరిగింది",
     "notGraded": "మూల్యాంకనం కాలేదు",
     "openGrading": "మూల్యాంకనం తెరవండి"
+  },
+  "status": {
+    "graded": "మార్కులు ఇచ్చారు",
+    "submitted": "సమర్పించారు"
+  },
+  "extracted": {
+    "to": "కు"
   }
 }

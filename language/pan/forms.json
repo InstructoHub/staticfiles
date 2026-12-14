@@ -391,11 +391,18 @@
       "nameMaxLength": "SCORM ਨਾਮ 200 ਅੱਖਰਾਂ ਜਾਂ ਇਸ ਤੋਂ ਘੱਟ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ",
       "fileRequired": "ਕਿਰਪਾ ਕਰਕੇ ਅਪਲੋਡ ਕਰਨ ਲਈ ਇੱਕ SCORM ਪੈਕੇਜ ਫਾਈਲ ਚੁਣੋ",
       "invalidFile": "ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਵੈਧ SCORM ਪੈਕੇਜ ਚੁਣੋ ਸਿਰਫ਼ SCORM ਸਮੱਗਰੀ ਵਾਲੀਆਂ ZIP ਫਾਈਲਾਂ ਦਾ ਸਮਰਥਨ ਕੀਤਾ ਜਾਂਦਾ ਹੈ"
-    }
+    },
+    "title": "ਐਸਸੀਓਆਰਐਮ ਪੈਕੇਜ"
   },
   "validation": {
     "availabilityAfterDue": "ਜਮ੍ਹਾਂ ਕਰਨ ਦੀ ਸ਼ੁਰੂਆਤ ਵਾਲੀ ਤਾਰੀਖ਼ ਅੰਤਿਮ ਤਾਰੀਖ਼ ਤੋਂ ਪਹਿਲਾਂ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ",
     "dueDateBeforeAvailability": "ਅੰਤਿਮ ਤਾਰੀਖ਼ ਜਮ੍ਹਾਂ ਕਰਨ ਦੀ ਸ਼ੁਰੂਆਤ ਵਾਲੀ ਤਾਰੀਖ਼ ਤੋਂ ਬਾਅਦ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ",
     "fillAllRequiredFields": "ਕਿਰਪਾ ਕਰਕੇ ਸਾਰੇ ਲੋੜੀਂਦੇ ਫੀਲਡ ਭਰੋ"
+  },
+  "extracted": {
+    "url": "URL"
+  },
+  "placeholders": {
+    "enterValue": "ਮੁੱਲ ਦਰਜ ਕਰੋ"
   }
 }

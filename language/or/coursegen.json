@@ -225,5 +225,13 @@
   },
   "shared": {
     "moduleLabel": "ମଡ୍ୟୁଲ୍"
+  },
+  "extracted": {
+    "learning_objectives": "ଶିକ୍ଷା ଲକ୍ଷ୍ୟ",
+    "learning_object": "ଶିକ୍ଷା ଅବଜେକ୍ଟ",
+    "module": "ମଡ୍ୟୁଲ୍",
+    "title_must_be_at_least_6_characters": "ଶୀର୍ଷକ ଅତି କମରେ 6ଟି ଅକ୍ଷର ହେବା ଉଚିତ୍।",
+    "content_must_be_at_least_6_characters": "ବିଷୟବସ୍ତୁ ଅତି କମରେ 6ଟି ଅକ୍ଷର ହେବା ଉଚିତ୍।",
+    "please_add_at_least_one_learning_object_": "ଦୟାକରି ଏହି ମଡ୍ୟୁଲ୍‌ରେ ଅତି କମରେ ଗୋଟିଏ ଶିକ୍ଷାଗତ ବସ୍ତୁ ଯୋଡ଼ନ୍ତୁ।"
   }
 }

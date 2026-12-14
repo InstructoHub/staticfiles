@@ -130,6 +130,36 @@
     "view_usage": "ਵਰਤੋਂ ਵੇਖੋ",
     "tasks": "ਟਾਸਕਸ",
     "no_tasks": "ਕੋਈ ਟਾਸਕ ਨਹੀਂ",
-    "usage_modal_title": "ਮਾਡਲ ਦੀ ਵਰਤੋਂ"
+    "usage_modal_title": "ਮਾਡਲ ਦੀ ਵਰਤੋਂ",
+    "edit_model": "ਮਾਡਲ ਸੋਧੋ",
+    "set_up_model": "ਮਾਡਲ ਸੈਟ ਕਰੋ",
+    "status": "ਸਥਿਤੀ:",
+    "configured": "ਕੰਫੀਗਰਡ",
+    "not_configured": "ਕੰਫੀਗਰਡ ਨਹੀਂ",
+    "not_configured_hint": "'ਮਾਡਲ ਸੈਟ ਅੱਪ ਕਰੋ' 'ਤੇ ਕਲਿੱਕ ਕਰਕੇ ਪ੍ਰੋਵਾਈਡਰ ਅਸਾਈਨ ਕਰੋ।",
+    "last_updated": "ਆਖਰੀ ਅੱਪਡੇਟ:",
+    "cancel": "ਰੱਦ ਕਰੋ",
+    "save": "Save",
+    "close": "ਬੰਦ ਕਰੋ",
+    "reset": "ਰੀਸੈੱਟ",
+    "resetting": "ਰੀਸੈੱਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ...",
+    "reset_success": "ਏਆਈ ਕੰਫੀਗਰੇਸ਼ਨ ਸਫਲਤਾਪੂਰਵਕ ਰੀਸੈੱਟ ਹੋ ਗਏ ਹਨ।",
+    "reset_error": "ਏਆਈ ਕੌਨਫਿਗਰੇਸ਼ਨ ਰੀਸੈੱਟ ਕਰਨ ਵਿੱਚ ਅਸਫਲ",
+    "reset_confirm_title": "ਏਆਈ ਕੌਨਫਿਗਰੇਸ਼ਨ ਰੀਸੈੱਟ ਕਰਨੀ ਹੈ?",
+    "reset_confirm_message": "ਇਸ ਨਾਲ ਏਆਈ ਮਾਡਲ ਸੈਟਿੰਗਜ਼ ਡਿਫੌਲਟ 'ਤੇ ਵਾਪਸ ਆ ਜਾਣਗੀਆਂ। ਬਾਅਦ ਵਿੱਚ ਤੁਸੀਂ ਇਨ੍ਹਾਂ ਨੂੰ ਫਿਰ ਤੋਂ ਕੰਫੀਗਰ ਕਰ ਸਕਦੇ ਹੋ।"
+  },
+  "extracted": {
+    "close": "ਬੰਦ ਕਰੋ",
+    "openai": "OpenAI",
+    "openai_compatible": "OpenAI ਨਾਲ ਅਨੁਕੂਲ",
+    "anthropic": "Anthropic",
+    "google": "Google",
+    "deepseek": "DeepSeek",
+    "qwen": "Qwen",
+    "daily_usage": "ਰੋਜ਼ਾਨਾ ਵਰਤੋਂ",
+    "monthly_usage": "ਮਾਸਿਕ ਵਰਤੋਂ",
+    "yearly_usage": "ਸਾਲਾਨਾ ਵਰਤੋਂ",
+    "user_activity": "ਯੂਜ਼ਰ ਗਤੀਵਿਧੀ",
+    "all_roles": "ਸਾਰੇ ਰੋਲ"
   }
 }

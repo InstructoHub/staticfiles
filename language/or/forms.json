@@ -391,11 +391,18 @@
     },
     "browseFiles": "ଫାଇଲ୍ ବ୍ରାଉଜ୍ କର",
     "readyToUpload": "ଅପଲୋଡ୍ ପାଇଁ ପ୍ରସ୍ତୁତ",
-    "removeCurrentFile": "ନୂତନ ଫାଇଲ୍ ଅପଲୋଡ୍ କରିବା ପାଇଁ ବର୍ତ୍ତମାନ ଫାଇଲ୍ ମିଟା"
+    "removeCurrentFile": "ନୂତନ ଫାଇଲ୍ ଅପଲୋଡ୍ କରିବା ପାଇଁ ବର୍ତ୍ତମାନ ଫାଇଲ୍ ମିଟା",
+    "title": "SCORM ପ୍ୟାକେଜ୍"
   },
   "validation": {
     "availabilityAfterDue": "ସମର୍ପଣ ଆରମ୍ଭ ତାରିଖଟି ଶେଷ ତାରିଖ ପୂର୍ବରୁ ଥିବା ଦରକାର",
     "dueDateBeforeAvailability": "ଶେଷ ତାରିଖ ସମର୍ପଣ ଆରମ୍ଭ ତାରିଖ ପରେ ଥିବା ଦରକାର",
     "fillAllRequiredFields": "ଦୟାକରି ସମସ୍ତ ଆବଶ୍ୟକ ଫିଲ୍ଡ ପୂରଣ କରନ୍ତୁ"
+  },
+  "extracted": {
+    "url": "URL"
+  },
+  "placeholders": {
+    "enterValue": "ମୂଲ୍ୟ ଦିଅନ୍ତୁ"
   }
 }

@@ -287,7 +287,8 @@
       "checkBackLater": "ಕ್ವಿಜ್ ಪ್ರಾರಂಭಿಸಲು ಈ ದಿನಾಂಕದ ನಂತರ ಪರಿಶೀಲಿಸಿ",
       "bestScoreTooltip": "ಇದು ನಿಮ್ಮ ಎಲ್ಲಾ ಪ್ರಯತ್ನಗಳಲ್ಲಿ ನೀವು ಪಡೆದ ಉತ್ತಮ ಅಂಕಗಳು",
       "cannotStartQuiz": "ಈ ಕ್ವಿಜ್ ಪ್ರಾರಂಭಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ.",
-      "noAttemptId": "ಯಾವುದೇ ಪ್ರಯತ್ನದ ಐಡಿ ಸಿಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+      "noAttemptId": "ಯಾವುದೇ ಪ್ರಯತ್ನದ ಐಡಿ ಸಿಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+      "continueAttempt": "ಮುಂದುವರಿಸಿ"
     },
     "timer": {
       "timeRemaining": "ಉಳಿದ ಸಮಯ",
@@ -834,5 +835,15 @@
     "mustPassGrade": "ಗ್ರೇಡ್ ಪಾಸ್ ಮಾಡಬೇಕು",
     "mustView": "ಸಂಪೂರ್ಣ ಮಾಡಲು ವೀಕ್ಷಿಸಿ",
     "mustSubmit": "ಸಂಪೂರ್ಣ ಮಾಡಲು ಸಲ್ಲಿಸಿ"
+  },
+  "folders": {
+    "activityNotAccessible": "ಚಟುವಟಿಕೆ ಲಭ್ಯವಿಲ್ಲ",
+    "markedComplete": "ಪೂರ್ಣವಾಗಿದೆ ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ",
+    "failedToMarkComplete": "ಪೂರ್ಣವಾಗಿದೆ ಎಂದು ಗುರುತಿಸಲು ವಿಫಲವಾಯಿತು",
+    "redirecting": "ಮರುನಿರ್ದೇಶಿಸಲಾಗುತ್ತಿದೆ..."
+  },
+  "extracted": {
+    "get_ai_suggestions": "AI ಸಲಹೆಗಳು ಪಡೆಯಿರಿ",
+    "folder_html_content": "ಫೋಲ್ಡರ್ HTML ವಿಷಯ"
   }
 }

@@ -225,5 +225,13 @@
   },
   "contentPreference": {
     "uploadingText": "अपलोड हो रहा है..."
+  },
+  "extracted": {
+    "title_must_be_at_least_6_characters": "टाइटल कम से कम 6 कैरेक्टर्स का होना चाहिए।",
+    "learning_objectives": "लर्निंग ऑब्जेक्टिव्स",
+    "content_must_be_at_least_6_characters": "कंटेंट कम से कम 6 कैरेक्टर्स का होना चाहिए।",
+    "please_add_at_least_one_learning_object_": "कृपया इस मॉड्यूल में कम से कम एक लर्निंग ऑब्जेक्ट जोड़ें।",
+    "learning_object": "लर्निंग ऑब्जेक्ट",
+    "module": "मॉड्यूल"
   }
 }

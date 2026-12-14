@@ -388,7 +388,8 @@
       "availabilityAfterDue": "सबमिशन्स सुरू होण्याची तारीख देय तारीखच्या आधी असावी",
       "dueDateRequired": "कृपया योग्य देय तारीख भरा",
       "dueDateInPast": "देय तारीख भूतकाळात असू शकत नाही",
-      "dueDateBeforeAllowFrom": "देय तारीख सबमिशन्स सुरू होण्याच्या तारखेच्या नंतर असावी"
+      "dueDateBeforeAllowFrom": "देय तारीख सबमिशन्स सुरू होण्याच्या तारखेच्या नंतर असावी",
+      "additionalFileTypeNotAllowed": "या फाइलचा प्रकार परवानगी नाही"
     }
   },
   "rubric": {
@@ -931,5 +932,12 @@
     "graded": "मूल्यांकन झाले",
     "notGraded": "मूल्यांकन झाले नाही",
     "openGrading": "मूल्यांकन उघडा"
+  },
+  "status": {
+    "graded": "मूल्यांकन केलेले",
+    "submitted": "सबमिट केलेले"
+  },
+  "extracted": {
+    "to": "ते"
   }
 }

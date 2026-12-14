@@ -395,5 +395,35 @@
       "updateSuccess": "பங்கு திறன்கள் வெற்றிகரமாக புதுப்பிக்கப்பட்டது",
       "updateFailed": "பங்கு திறன்களை புதுப்பிக்க தோல்வி"
     }
+  },
+  "extracted": {
+    "edit_module": "மாட்யூலை திருத்தவும்",
+    "delete_module": "மாட்யூலை நீக்கவும்",
+    "confirm_deletion": "நீக்கத்தை உறுதிப்படுத்தவும்",
+    "this_action_cannot_be_undone": "இந்த செயலை மீட்க முடியாது.",
+    "cancel": "ரத்து",
+    "back_to_list": "பட்டியலுக்கு திரும்பவும்",
+    "edit_role_architecture": "ரோல் கட்டமைப்பை திருத்தவும்",
+    "delete_role_architecture": "ரோல் கட்டமைப்பை நீக்கவும்",
+    "create_new_role_architecture": "புதிய ரோல் கட்டமைப்பை உருவாக்கவும்",
+    "enter_role_architecture_name": "ரோல் கட்டமைப்பு பெயரை உள்ளிடவும்",
+    "enter_description_optional": "விளக்கத்தை உள்ளிடவும் (விருப்பம்)",
+    "loading_role_architectures": "ரோல் கட்டமைப்புகள் ஏற்றப்படுகிறது...",
+    "no_role_architectures_found": "ரோல் கட்டமைப்புகள் எதுவும் கிடைக்கவில்லை",
+    "role_architecture_name": "ரோல் கட்டமைப்பு பெயர்",
+    "description": "விளக்கம்",
+    "actions": "செயல்கள்",
+    "manage_capabilities": "திறன்களை நிர்வகிக்கவும்",
+    "edit_role": "ரோலை திருத்தவும்",
+    "delete_role": "ரோலை நீக்கவும்",
+    "create_new_role": "புதிய ரோலை உருவாக்கவும்",
+    "enter_role_name": "ரோல் பெயரை உள்ளிடவும்",
+    "enter_role_description_optional": "ரோல் விளக்கத்தை உள்ளிடவும் (விருப்பம்)",
+    "retry": "மீண்டும் முயற்சி",
+    "role_name": "ரோல் பெயர்",
+    "role_architecture": "ரோல் கட்டமைப்பு",
+    "loading_architectures": "கட்டமைப்புகள் ஏற்றப்படுகிறது...",
+    "select_a_role_architecture": "ஒரு ரோல் கட்டமைப்பை தேர்ந்தெடுக்கவும்",
+    "architecture_cannot_be_changed_after_rol": "ரோல் உருவாக்கிய பிறகு கட்டமைப்பை மாற்ற முடியாது"
   }
 }

@@ -384,7 +384,8 @@
       "availabilityAfterDue": "ସମର୍ପଣ ଆରମ୍ଭ ତାରିଖ ଜମା ତାରିଖ ପୂର୍ବରୁ ଥିବା ଦରକାର",
       "dueDateRequired": "ଦୟାକରି ଏକ ବୈଧ ଜମା ତାରିଖ ଦିଅନ୍ତୁ",
       "dueDateInPast": "ଜମା ତାରିଖ ଭୁତକାଳରେ ହେବ ନାହିଁ",
-      "dueDateBeforeAllowFrom": "ଜମା ତାରିଖ ସମର୍ପଣ ଆରମ୍ଭ ତାରିଖ ପରେ ଥିବା ଦରକାର"
+      "dueDateBeforeAllowFrom": "ଜମା ତାରିଖ ସମର୍ପଣ ଆରମ୍ଭ ତାରିଖ ପରେ ଥିବା ଦରକାର",
+      "additionalFileTypeNotAllowed": "ଏହି ଫାଇଲ୍ ପ୍ରକାର ଅନୁମତି ନାହିଁ"
     }
   },
   "rubric": {
@@ -927,5 +928,12 @@
     "graded": "ମୂଲ୍ୟାଙ୍କିତ",
     "notGraded": "ଅମୂଲ୍ୟାଙ୍କିତ",
     "openGrading": "ମୂଲ୍ୟାଙ୍କନ ଖୋଲନ୍ତୁ"
+  },
+  "status": {
+    "graded": "ମୂଲ୍ୟାଙ୍କିତ",
+    "submitted": "ଜମା ହୋଇଛି"
+  },
+  "extracted": {
+    "to": "ପର୍ଯ୍ୟନ୍ତ"
   }
 }

@@ -224,5 +224,18 @@
     "due": "ଦେୟ",
     "na": "ନାହିଁ",
     "of": "ର"
+  },
+  "extracted": {
+    "gradebook": "ଗ୍ରେଡ୍‌ବୁକ୍",
+    "view_assignment_reports": "ଆସାଇନ୍ମେଣ୍ଟ ରିପୋର୍ଟ୍‌ଗୁଡ଼ିକ ଦେଖନ୍ତୁ",
+    "view_quiz_reports": "କ୍ୱିଜ୍ ରିପୋର୍ଟ୍‌ଗୁଡ଼ିକ ଦେଖନ୍ତୁ",
+    "view_rubric_report": "ରୁବ୍ରିକ୍ ରିପୋର୍ଟ୍ ଦେଖନ୍ତୁ",
+    "this_assignment_has_a_rubric_added": "ଏହି ଆସାଇନ୍ମେଣ୍ଟରେ ରୁବ୍ରିକ୍ ଯୋଡ଼ାଯାଇଛି",
+    "quizzes_are_auto_graded": "କ୍ୱିଜ୍‌ଗୁଡ଼ିକ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଗ୍ରେଡ୍ ହୁଏ",
+    "edit_grade": "ଗ୍ରେଡ୍ ସମ୍ପାଦନ କରନ୍ତୁ",
+    "rubric": "ରୁବ୍ରିକ୍",
+    "search_results": "ସନ୍ଧାନ ଫଳାଫଳ",
+    "auto_graded": "ସ୍ୱୟଂଚାଳିତ ଭାବେ ମୂଲ୍ୟାଙ୍କନ ହୋଇଛି",
+    "no_students_found": "କୌଣସି ଛାତ୍ର ମିଳିଲା ନାହିଁ।"
   }
 }

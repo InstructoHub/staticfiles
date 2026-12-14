@@ -325,5 +325,9 @@
     "viewFlatGrid": "பிளாட் கிரிட்",
     "viewGroupedBySection": "பிரிவுப்படி குழுவாக்கவும்",
     "loadingActivities": "கோர்ஸ் ஆக்டிவிட்டிகளை ஏற்றுகிறது..."
+  },
+  "extracted": {
+    "close": "க்ளோஸ்",
+    "certificate": "சர்ட்டிபிகேட்"
   }
 }

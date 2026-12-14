@@ -94,5 +94,27 @@
       "ofForums": "of {{total}} forums",
       "course": "Course"
     }
+  },
+  "extracted": {
+    "assignment": "Assignment",
+    "quiz": "Quiz",
+    "passed": "Passed",
+    "attempted": "Attempted",
+    "pending": "Pending",
+    "not_graded": "Not graded",
+    "course_progress": "Course Progress",
+    "time_on_course": "Time on Course",
+    "active_days": "Active Days",
+    "activity_completion": "Activity Completion",
+    "avg_quiz_score": "Avg Quiz Score",
+    "forum_posts": "Forum Posts",
+    "avg_session": "Avg Session",
+    "graded_assignments": "Graded Assignments",
+    "page_2_of_2": "Page 2 of 2",
+    "activity": "Activity",
+    "type": "Type",
+    "score": "Score",
+    "status": "Status",
+    "no_gradable_activities_found": "No gradable activities found."
   }
 }

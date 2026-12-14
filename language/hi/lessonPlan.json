@@ -45,5 +45,29 @@
   "templateT1": {
     "error": "एरर",
     "templateNotFound": "Template \"{{templateId}}\" नहीं मिला।"
+  },
+  "extracted": {
+    "introduction_motivation": "Introduction / Motivation",
+    "preview_template": "टेम्पलेट प्रीव्यू",
+    "close_and_refresh": "बंद करें और रिफ्रेश करें",
+    "e_g_45_mins": "जैसे, 45 मिनट",
+    "teacher_s_name": "टीचर का नाम",
+    "topic": "टॉपिक",
+    "class": "क्लास",
+    "subject": "सब्जेक्ट",
+    "date": "तारीख",
+    "duration": "अवधि",
+    "concept_identified": "कॉनसेप्ट पहचाना गया",
+    "teaching_points": "टीचिंग पॉइंट्स",
+    "subject_skills": "सब्जेक्ट स्किल्स",
+    "life_skills": "लाइफ स्किल्स",
+    "board_values": "बोर्ड वैल्यूज",
+    "integration": "इंटीग्रेशन",
+    "no_content_added": "कोई कंटेंट नहीं जोड़ा गया",
+    "procedure_methods": "प्रोसीजर मेथड्स",
+    "check_previous_knowledge": "पिछला ज्ञान चेक करें",
+    "content": "कंटेंट",
+    "actions": "एक्शन्स",
+    "template_preview": "टेम्पलेट प्रीव्यू"
   }
 }

@@ -225,5 +225,13 @@
     },
     "uploadAria": "ਫਾਇਲਾਂ ਅੱਪਲੋਡ ਕਰੋ",
     "deleteFile": "ਫਾਇਲ ਮਿਟਾਓ"
+  },
+  "extracted": {
+    "learning_objectives": "ਸਿੱਖਣ ਦੇ ਉਦੇਸ਼",
+    "learning_object": "ਲਰਨਿੰਗ ਆਬਜੈਕਟ",
+    "module": "ਮੋਡੀਊਲ",
+    "title_must_be_at_least_6_characters": "ਸਿਰਲੇਖ ਘੱਟੋ-ਘੱਟ 6 ਅੱਖਰਾਂ ਦਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।",
+    "content_must_be_at_least_6_characters": "ਸਮੱਗਰੀ ਘੱਟੋ-ਘੱਟ 6 ਅੱਖਰਾਂ ਦੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।",
+    "please_add_at_least_one_learning_object_": "ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਮੋਡੀਊਲ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਸਿੱਖਣ ਵਾਲਾ ਆਬਜੈਕਟ ਜੋੜੋ।"
   }
 }

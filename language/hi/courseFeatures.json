@@ -325,5 +325,9 @@
     "viewFlatGrid": "फ्लैट ग्रिड",
     "viewGroupedBySection": "सेक्शन के हिसाब से ग्रुप करें",
     "loadingActivities": "कोर्स की एक्टिविटीज़ लोड हो रही हैं..."
+  },
+  "extracted": {
+    "close": "क्लोज़",
+    "certificate": "सर्टिफिकेट"
   }
 }

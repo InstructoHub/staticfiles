@@ -123,6 +123,22 @@
     "view_usage": "Ver uso",
     "tasks": "Tareas",
     "no_tasks": "Sin tareas",
-    "usage_modal_title": "Uso del modelo"
+    "usage_modal_title": "Uso del modelo",
+    "edit_model": "Edit Model",
+    "set_up_model": "Set Up Model",
+    "status": "Status:",
+    "configured": "Configured",
+    "not_configured": "Not Configured",
+    "not_configured_hint": "Click 'Set Up Model' to assign a provider.",
+    "last_updated": "Last updated:",
+    "cancel": "Cancel",
+    "save": "Save",
+    "close": "Close",
+    "reset": "Reset",
+    "resetting": "Resetting...",
+    "reset_success": "AI configurations reset successfully.",
+    "reset_error": "Failed to reset AI configurations",
+    "reset_confirm_title": "Reset AI configurations?",
+    "reset_confirm_message": "This will restore AI model settings to defaults. You can reconfigure them afterwards."
   }
 }

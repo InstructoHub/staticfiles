@@ -94,5 +94,27 @@
     "activeDaysLabel": "एक्टिव डेज",
     "lastActivityTypeLabel": "टाइप",
     "activeDays": "एक्टिव डेज"
+  },
+  "extracted": {
+    "assignment": "असाइनमेंट",
+    "quiz": "क्विज़",
+    "passed": "पास",
+    "attempted": "अटेम्प्टेड",
+    "pending": "पेंडिंग",
+    "not_graded": "ग्रेड नहीं किया गया",
+    "course_progress": "कोर्स प्रोग्रेस",
+    "time_on_course": "कोर्स पर समय",
+    "active_days": "एक्टिव दिन",
+    "activity_completion": "एक्टिविटी कंप्लीशन",
+    "avg_quiz_score": "औसत क्विज़ स्कोर",
+    "forum_posts": "फोरम पोस्ट्स",
+    "avg_session": "औसत सेशन",
+    "graded_assignments": "ग्रेडेड असाइनमेंट्स",
+    "page_2_of_2": "पेज 2 ऑफ 2",
+    "activity": "एक्टिविटी",
+    "type": "टाइप",
+    "score": "स्कोर",
+    "status": "स्टेटस",
+    "no_gradable_activities_found": "कोई ग्रेड करने लायक एक्टिविटी नहीं मिली।"
   }
 }

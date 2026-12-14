@@ -391,11 +391,18 @@
       "nameMaxLength": "SCORM పేరు 200 అక్షరాలు లేదా తక్కువ ఉండాలి",
       "fileRequired": "అప్‌లోడ్ చేయడానికి SCORM ప్యాకేజీ ఫైల్‌ను ఎంచుకోండి",
       "invalidFile": "దయచేసి చెల్లుబాటు అయ్యే SCORM ప్యాకేజీని ఎంచుకోండి. SCORM కంటెంట్ ఉన్న ZIP ఫైళ్లు మాత్రమే మద్దతు పొందుతాయి."
-    }
+    },
+    "title": "ఎస్‌సీఓఆర్‌ఎం ప్యాకేజ్"
   },
   "validation": {
     "availabilityAfterDue": "సమర్పణ ప్రారంభ తేదీ గడువు తేదీకి ముందు ఉండాలి",
     "dueDateBeforeAvailability": "గడువు తేదీ సమర్పణ ప్రారంభ తేదీకి తర్వాత ఉండాలి",
     "fillAllRequiredFields": "దయచేసి అవసరమైన అన్ని ఫీల్డ్స్ నింపండి"
+  },
+  "extracted": {
+    "url": "URL"
+  },
+  "placeholders": {
+    "enterValue": "విలువను నమోదు చేయండి"
   }
 }

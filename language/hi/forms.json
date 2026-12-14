@@ -391,11 +391,18 @@
       "nameMaxLength": "स्कॉर्म का नाम 200 कैरेक्टर्स या उससे कम होना चाहिए",
       "fileRequired": "प्लीज अपलोड करने के लिए एक स्कॉर्म पैकेज फाइल सिलेक्ट करें",
       "invalidFile": "प्लीज एक वैलिड स्कॉर्म पैकेज सिलेक्ट करें। सिर्फ स्कॉर्म कंटेंट वाली ZIP फाइल्स सपोर्टेड हैं।"
-    }
+    },
+    "title": "SCORM पैकेज"
   },
   "validation": {
     "availabilityAfterDue": "Allow Submissions From को Due Date से पहले होना चाहिए",
     "dueDateBeforeAvailability": "Due Date को Allow Submissions From तारीख़ के बाद होना चाहिए",
     "fillAllRequiredFields": "कृपया सभी जरूरी फील्ड्स भरें"
+  },
+  "extracted": {
+    "url": "URL"
+  },
+  "placeholders": {
+    "enterValue": "वैल्यू एंटर करें"
   }
 }

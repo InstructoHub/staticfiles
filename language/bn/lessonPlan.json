@@ -45,5 +45,29 @@
   "templateT1": {
     "error": "এরর",
     "templateNotFound": "টেমপ্লেট \"{{templateId}}\" পাওয়া যায়নি"
+  },
+  "extracted": {
+    "introduction_motivation": "Introduction / Motivation",
+    "preview_template": "টেমপ্লেটের প্রিভিউ",
+    "close_and_refresh": "বন্ধ করে রিফ্রেশ করুন",
+    "e_g_45_mins": "যেমন, ৪৫ মিনিট",
+    "teacher_s_name": "শিক্ষকের নাম",
+    "topic": "বিষয়",
+    "class": "ক্লাস",
+    "subject": "বিষয়",
+    "date": "তারিখ",
+    "duration": "সময়কাল",
+    "concept_identified": "ধারণা চিহ্নিত",
+    "teaching_points": "পড়ানোর পয়েন্ট",
+    "subject_skills": "বিষয় দক্ষতা",
+    "life_skills": "জীবন দক্ষতা",
+    "board_values": "বোর্ডের মান",
+    "integration": "একীভূতকরণ",
+    "no_content_added": "কোনো বিষয়বস্তু যোগ করা হয়নি",
+    "procedure_methods": "পদ্ধতির ধরন",
+    "check_previous_knowledge": "আগের জ্ঞান দেখে নিন",
+    "content": "বিষয়বস্তু",
+    "actions": "কাজ",
+    "template_preview": "টেমপ্লেট প্রিভিউ"
   }
 }

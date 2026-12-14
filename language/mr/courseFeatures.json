@@ -325,5 +325,9 @@
     "viewFlatGrid": "सपाट ग्रिड",
     "viewGroupedBySection": "सेक्शननुसार ग्रुप करा",
     "loadingActivities": "कोर्स क्रियाकलाप लोड होत आहेत..."
+  },
+  "extracted": {
+    "close": "बंद करा",
+    "certificate": "प्रमाणपत्र"
   }
 }

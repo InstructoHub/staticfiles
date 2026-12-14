@@ -196,7 +196,9 @@
     "contrastWarningPairsLabel": "ಪರಿಶೀಲಿಸಿ:",
     "invalidColor": "ಮಾನ್ಯ ಹೆಕ್ಸ್ ಬಣ್ಣ ನಮೂದಿಸಿ (ಉದಾ. #1B3942)",
     "invalidColorShort": "ಅಮಾನ್ಯ ಬಣ್ಣ ಮೌಲ್ಯಗಳು",
-    "invalidColorsApplyBlocked": "ಥೀಮ್ ಅನ್ವಯಿಸುವ ಮೊದಲು ಅಮಾನ್ಯ ಅಥವಾ ಖಾಲಿ ಬಣ್ಣ ಮೌಲ್ಯಗಳನ್ನು ಸರಿಪಡಿಸಿ."
+    "invalidColorsApplyBlocked": "ಥೀಮ್ ಅನ್ವಯಿಸುವ ಮೊದಲು ಅಮಾನ್ಯ ಅಥವಾ ಖಾಲಿ ಬಣ್ಣ ಮೌಲ್ಯಗಳನ್ನು ಸರಿಪಡಿಸಿ.",
+    "enterValidName": "ದಯವಿಟ್ಟು ಸರಿಯಾದ ಥೀಮ್ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
+    "errorLoadingTheme": "ಥೀಮ್ ಲೋಡ್ ಮಾಡುವಲ್ಲಿ ದೋಷ"
   },
   "upload": {
     "dragDrop": "ನಿಮ್ಮ ಚಿತ್ರವನ್ನು ಇಲ್ಲಿ ಎಳೆಯಿರಿ ಮತ್ತು ಬಿಟ್ಟಿಡಿ ಅಥವಾ ಬ್ರೌಸ್ ಮಾಡಲು ಕ್ಲಿಕ್ ಮಾಡಿ",
@@ -273,5 +275,26 @@
     "showBar": "ಪೂರ್ವಾವಲೋಕನ ಬಾರ್ ತೋರಿಸಿ",
     "showBarAction": "ತೋರಿಸಿ",
     "dragHandle": "ಸರಿಸಲು ಎಳೆಯಿರಿ"
+  },
+  "extracted": {
+    "copy_color_code": "ಬಣ್ಣ ಕೋಡ್ ನಕಲಿಸಿ",
+    "ai_theme_creator": "AI ಥೀಮ್ ಸೃಷ್ಟಿಕರ್ತ",
+    "search_colors_by_name": "ಹೆಸರಿನಿಂದ ಬಣ್ಣಗಳನ್ನು ಹುಡುಕಿ...",
+    "back": "ಹಿಂದೆ",
+    "save_apply": "ಉಳಿಸಿ ಮತ್ತು ಅನ್ವಯಿಸಿ",
+    "select_your_color_palette": "ನಿಮ್ಮ ಬಣ್ಣ ಪ್ಯಾಲೆಟ್ ಆಯ್ಕೆಮಾಡಿ",
+    "add_another_color": "ಮತ್ತೊಂದು ಬಣ್ಣ ಸೇರಿಸಿ",
+    "light": "ಲೈಟ್",
+    "dark": "ಡಾರ್ಕ್",
+    "all_categories": "ಎಲ್ಲಾ ವರ್ಗಗಳು",
+    "no_colors_match_your_search": "ನಿಮ್ಮ ಹುಡುಕಾಟಕ್ಕೆ ಯಾವುದೇ ಬಣ್ಣಗಳು ಹೊಂದಿಕೆಯಾಗಲಿಲ್ಲ",
+    "try_adjusting_your_filters_or_search_que": "ನಿಮ್ಮ ಫಿಲ್ಟರ್‌ಗಳು ಅಥವಾ ಹುಡುಕಾಟ ಪ್ರಶ್ನೆಯನ್ನು ಬದಲಿಸಿ ನೋಡಿ",
+    "back_to_themes_gallery": "ಥೀಮ್ ಗ್ಯಾಲರಿಗೆ ಹಿಂದೆಗೆ ಹೋಗಿ",
+    "site_name": "ಸೈಟ್ ಹೆಸರು",
+    "px": "px",
+    "close": "ಮುಚ್ಚಿ",
+    "inspect_colors_on_hover": "ಹೋವರ್‌ನಲ್ಲಿ ಬಣ್ಣಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+    "element_colors": "ಘಟಕ ಬಣ್ಣಗಳು",
+    "stop_inspect": "ಪರಿಶೀಲನೆ ನಿಲ್ಲಿಸಿ"
   }
 }

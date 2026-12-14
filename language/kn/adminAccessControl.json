@@ -395,5 +395,35 @@
       "descriptionHeader": "ವಿವರಣೆ",
       "capabilitiesHeader": "ಸಾಧ್ಯತೆಗಳು"
     }
+  },
+  "extracted": {
+    "edit_module": "ಮಾಡ್ಯೂಲ್ ಸಂಪಾದಿಸಿ",
+    "delete_module": "ಮಾಡ್ಯೂಲ್ ಅಳಿಸಿ",
+    "confirm_deletion": "ಅಳಿಸುವಿಕೆಯನ್ನು ದೃಢೀಕರಿಸಿ",
+    "this_action_cannot_be_undone": "ಈ ಕ್ರಿಯೆಯನ್ನು ಹಿಂತಿರುಗಿಸಲಾಗದು.",
+    "cancel": "ರದ್ದುಮಾಡಿ",
+    "back_to_list": "ಪಟ್ಟಿಗೆ ಹಿಂದಿರುಗಿ",
+    "edit_role_architecture": "ರೋಲ್ ಆರ್ಕಿಟೆಕ್ಚರ್ ಸಂಪಾದಿಸಿ",
+    "delete_role_architecture": "ರೋಲ್ ಆರ್ಕಿಟೆಕ್ಚರ್ ಅಳಿಸಿ",
+    "create_new_role_architecture": "ಹೊಸ ರೋಲ್ ಆರ್ಕಿಟೆಕ್ಚರ್ ರಚಿಸಿ",
+    "enter_role_architecture_name": "ರೋಲ್ ಆರ್ಕಿಟೆಕ್ಚರ್ ಹೆಸರು ನಮೂದಿಸಿ",
+    "enter_description_optional": "ವಿವರಣೆ ನಮೂದಿಸಿ (ಐಚ್ಛಿಕ)",
+    "loading_role_architectures": "ರೋಲ್ ಆರ್ಕಿಟೆಕ್ಚರ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+    "no_role_architectures_found": "ಯಾವುದೇ ರೋಲ್ ಆರ್ಕಿಟೆಕ್ಚರ್‌ಗಳು ಸಿಗಲಿಲ್ಲ",
+    "role_architecture_name": "ರೋಲ್ ಆರ್ಕಿಟೆಕ್ಚರ್ ಹೆಸರು",
+    "description": "ವಿವರಣೆ",
+    "actions": "ಕ್ರಿಯೆಗಳು",
+    "manage_capabilities": "ಸಾಮರ್ಥ್ಯಗಳನ್ನು ನಿರ್ವಹಿಸಿ",
+    "edit_role": "ರೋಲ್ ಸಂಪಾದಿಸಿ",
+    "delete_role": "ರೋಲ್ ಅಳಿಸಿ",
+    "create_new_role": "ಹೊಸ ರೋಲ್ ರಚಿಸಿ",
+    "enter_role_name": "ರೋಲ್ ಹೆಸರು ನಮೂದಿಸಿ",
+    "enter_role_description_optional": "ರೋಲ್ ವಿವರಣೆ ನಮೂದಿಸಿ (ಐಚ್ಛಿಕ)",
+    "retry": "ಮರುಪ್ರಯತ್ನಿಸಿ",
+    "role_name": "ರೋಲ್ ಹೆಸರು",
+    "role_architecture": "ರೋಲ್ ಆರ್ಕಿಟೆಕ್ಚರ್",
+    "loading_architectures": "ಆರ್ಕಿಟೆಕ್ಚರ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+    "select_a_role_architecture": "ಒಂದು ರೋಲ್ ಆರ್ಕಿಟೆಕ್ಚರ್ ಆಯ್ಕೆಮಾಡಿ",
+    "architecture_cannot_be_changed_after_rol": "ರೋಲ್ ರಚನೆಯ ನಂತರ ಆರ್ಕಿಟೆಕ್ಚರ್ ಬದಲಾಯಿಸಲಾಗದು"
   }
 }

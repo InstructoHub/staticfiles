@@ -868,7 +868,8 @@
       "availabilityAfterDue": "Allow Submissions From must be before Due Date",
       "dueDateRequired": "Please enter a valid due date",
       "dueDateInPast": "Due date cannot be in the past",
-      "dueDateBeforeAllowFrom": "Due date must be after Allow Submissions From date"
+      "dueDateBeforeAllowFrom": "Due date must be after Allow Submissions From date",
+      "additionalFileTypeNotAllowed": "This file type is not allowed"
     }
   },
   "rubric": {
@@ -931,5 +932,12 @@
     "downloadPdf": "Download PDF",
     "downloadingPdf": "Downloading...",
     "pdfError": "Failed to download PDF."
+  },
+  "status": {
+    "graded": "Graded",
+    "submitted": "Submitted"
+  },
+  "extracted": {
+    "to": "to"
   }
 }

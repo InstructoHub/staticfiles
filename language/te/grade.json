@@ -224,5 +224,18 @@
     "due": "కాలపరిమితి",
     "na": "లభ్యం కాదు",
     "of": "చే"
+  },
+  "extracted": {
+    "gradebook": "గ్రేడ్‌బుక్",
+    "view_assignment_reports": "అసైన్‌మెంట్ రిపోర్ట్స్ చూడండి",
+    "view_quiz_reports": "క్విజ్ రిపోర్ట్స్ చూడండి",
+    "view_rubric_report": "రూబ్రిక్ రిపోర్ట్ చూడండి",
+    "this_assignment_has_a_rubric_added": "ఈ అసైన్‌మెంట్‌కి రూబ్రిక్ జోడించారు",
+    "quizzes_are_auto_graded": "క్విజ్‌లు ఆటోగా గ్రేడ్ అవుతాయి",
+    "edit_grade": "గ్రేడ్ ఎడిట్ చేయండి",
+    "rubric": "రూబ్రిక్",
+    "auto_graded": "ఆటో-గ్రేడ్",
+    "search_results": "సెర్చ్ రిజల్ట్స్",
+    "no_students_found": "స్టూడెంట్స్ దొరకలేదు."
   }
 }

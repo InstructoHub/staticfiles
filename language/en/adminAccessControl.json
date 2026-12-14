@@ -395,5 +395,35 @@
       "updateSuccess": "Role capabilities updated successfully",
       "updateFailed": "Failed to update role capabilities"
     }
+  },
+  "extracted": {
+    "edit_module": "Edit Module",
+    "delete_module": "Delete Module",
+    "confirm_deletion": "Confirm Deletion",
+    "this_action_cannot_be_undone": "This action cannot be undone.",
+    "cancel": "Cancel",
+    "back_to_list": "Back to List",
+    "edit_role_architecture": "Edit Role Architecture",
+    "delete_role_architecture": "Delete Role Architecture",
+    "create_new_role_architecture": "Create New Role Architecture",
+    "enter_role_architecture_name": "Enter role architecture name",
+    "enter_description_optional": "Enter description (optional)",
+    "loading_role_architectures": "Loading role architectures...",
+    "no_role_architectures_found": "No Role Architectures Found",
+    "role_architecture_name": "Role Architecture Name",
+    "description": "Description",
+    "actions": "Actions",
+    "manage_capabilities": "Manage Capabilities",
+    "edit_role": "Edit Role",
+    "delete_role": "Delete Role",
+    "create_new_role": "Create New Role",
+    "enter_role_name": "Enter role name",
+    "enter_role_description_optional": "Enter role description (optional)",
+    "retry": "Retry",
+    "role_name": "Role Name",
+    "role_architecture": "Role Architecture",
+    "loading_architectures": "Loading architectures...",
+    "select_a_role_architecture": "Select a role architecture",
+    "architecture_cannot_be_changed_after_rol": "Architecture cannot be changed after role creation"
   }
 }

@@ -249,5 +249,32 @@
     "noStudentData": "વિદ્યાર્થીઓની નોંધણી માહિતી ઉપલબ્ધ નથી.",
     "noEnrollmentMethods": "કોઈ નોંધણી પદ્ધતિઓ સેટ થયેલી નથી.",
     "unknownMethod": "અજાણ્ય પદ્ધતિ"
+  },
+  "extracted": {
+    "pdf": "PDF",
+    "download_course_summary_report_pdf": "કોર્સ સમરી રિપોર્ટ PDF ડાઉનલોડ કરો",
+    "total_enrolled": "કુલ એનરોલ્ડ",
+    "active_students": "એક્ટિવ વિદ્યાર્થીઓ",
+    "completed_students": "પૂર્ણ થયેલા વિદ્યાર્થીઓ",
+    "average_progress": "સરેરાશ પ્રોગ્રેસ",
+    "progress_distribution": "પ્રોગ્રેસ ડિસ્ટ્રિબ્યુશન",
+    "student_status_breakdown": "વિદ્યાર્થી સ્ટેટસ બ્રેકડાઉન",
+    "completed_course": "પૂર્ણ થયેલ કોર્સ",
+    "in_progress": "પ્રગતિમાં",
+    "not_started_yet": "હજી શરૂ નથી",
+    "unable_to_load_course_summary": "કોર્સ સમરી લોડ કરી શકાતી નથી",
+    "course_summary_report": "કોર્સ સમરી રિપોર્ટ",
+    "comprehensive_performance_progress_distr": "તમારા કોર્સ માટે પરફોર્મન્સ, પ્રોગ્રેસ ડિસ્ટ્રિબ્યુશન અને એનરોલમેન્ટ મેટ્રિક્સની સંપૂર્ણ માહિતી.",
+    "loading_courses": "કોર્સ લોડ થઈ રહ્યા છે...",
+    "no_courses_available": "કોઈ કોર્સ ઉપલબ્ધ નથી",
+    "generating_pdf": "PDF તૈયાર થઈ રહ્યું છે...",
+    "download_pdf": "PDF ડાઉનલોડ કરો",
+    "visible": "દૃશ્યમાન",
+    "hidden": "છુપાયેલું",
+    "course_name": "કોર્સનું નામ",
+    "description": "વર્ણન",
+    "no_enrolled_students_yet": "હજી કોઈ એનરોલ્ડ વિદ્યાર્થી નથી",
+    "finished": "પૂર્ણ",
+    "learner_count_comparison": "લર્નર કાઉન્ટ કમ્પેરિઝન"
   }
 }

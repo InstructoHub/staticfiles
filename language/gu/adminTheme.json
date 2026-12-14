@@ -196,7 +196,9 @@
     "contrastWarningPairsLabel": "ચકાસો:",
     "invalidColor": "માન્ય હેક્સ રંગ દાખલ કરો (જેમ કે #1B3942)",
     "invalidColorShort": "અમાન્ય રંગ મૂલ્યો",
-    "invalidColorsApplyBlocked": "થીમ લાગુ કરતા પહેલા અમાન્ય અથવા ખાલી રંગ મૂલ્યો સુધારો."
+    "invalidColorsApplyBlocked": "થીમ લાગુ કરતા પહેલા અમાન્ય અથવા ખાલી રંગ મૂલ્યો સુધારો.",
+    "enterValidName": "કૃપા કરીને માન્ય થીમ નામ નાખો",
+    "errorLoadingTheme": "થીમ લોડ કરવામાં ભૂલ"
   },
   "upload": {
     "dragDrop": "તમારી છબી અહીં ખેંચો અને છોડો અથવા બ્રાઉઝ કરવા માટે ક્લિક કરો",
@@ -273,5 +275,26 @@
     "showBar": "પૂર્વદર્શન બાર બતાવો",
     "showBarAction": "બતાવો",
     "dragHandle": "ખસેડવા માટે ડ્રેગ કરો"
+  },
+  "extracted": {
+    "copy_color_code": "કલર કોડ કોપી કરો",
+    "ai_theme_creator": "AI થીમ ક્રિએટર",
+    "search_colors_by_name": "નામથી કલર શોધો...",
+    "back": "પાછા",
+    "save_apply": "સેવ & એપ્લાય",
+    "select_your_color_palette": "તમારી કલર પેલેટ પસંદ કરો",
+    "add_another_color": "બીજો કલર ઉમેરો",
+    "light": "લાઇટ",
+    "dark": "ડાર્ક",
+    "all_categories": "બધી કેટેગરી",
+    "no_colors_match_your_search": "તમારી શોધ સાથે કોઈ કલર નથી મળ્યો",
+    "try_adjusting_your_filters_or_search_que": "તમારા ફિલ્ટર્સ અથવા શોધ ક્વેરી બદલી જુઓ",
+    "back_to_themes_gallery": "થીમ ગેલેરી પર પાછા જાઓ",
+    "site_name": "સાઇટ નામ",
+    "px": "px",
+    "close": "બંધ કરો",
+    "inspect_colors_on_hover": "હોવર પર કલર્સ તપાસો",
+    "element_colors": "એલિમેન્ટ કલર્સ",
+    "stop_inspect": "ઇન્સ્પેક્ટ બંધ કરો"
   }
 }

@@ -253,5 +253,32 @@
     "noStudentData": "कोई छात्र एनरोलमेंट डेटा उपलब्ध नहीं है।",
     "noEnrollmentMethods": "कोई एनरोलमेंट मेथड कॉन्फ़िगर नहीं है।",
     "unknownMethod": "अनजाना तरीका"
+  },
+  "extracted": {
+    "pdf": "PDF",
+    "download_course_summary_report_pdf": "कोर्स समरी रिपोर्ट PDF डाउनलोड करें",
+    "total_enrolled": "कुल एनरोल्ड",
+    "active_students": "एक्टिव स्टूडेंट्स",
+    "completed_students": "कंप्लीटेड स्टूडेंट्स",
+    "average_progress": "औसत प्रोग्रेस",
+    "progress_distribution": "प्रोग्रेस डिस्ट्रीब्यूशन",
+    "student_status_breakdown": "स्टूडेंट स्टेटस ब्रेकडाउन",
+    "completed_course": "कंप्लीटेड कोर्स",
+    "in_progress": "इन प्रोग्रेस",
+    "not_started_yet": "अभी शुरू नहीं हुआ",
+    "unable_to_load_course_summary": "कोर्स समरी लोड नहीं हो पाई",
+    "course_summary_report": "कोर्स समरी रिपोर्ट",
+    "comprehensive_performance_progress_distr": "आपके कोर्स के लिए परफॉर्मेंस, प्रोग्रेस डिस्ट्रीब्यूशन, और एनरोलमेंट मेट्रिक्स का पूरा ओवरव्यू।",
+    "loading_courses": "कोर्सेस लोड हो रहे हैं...",
+    "no_courses_available": "कोई कोर्स उपलब्ध नहीं है",
+    "generating_pdf": "PDF जेनरेट हो रहा है...",
+    "download_pdf": "PDF डाउनलोड करें",
+    "visible": "विज़िबल",
+    "hidden": "हिडन",
+    "course_name": "कोर्स नाम",
+    "description": "डिस्क्रिप्शन",
+    "no_enrolled_students_yet": "अभी कोई एनरोल्ड स्टूडेंट नहीं है",
+    "finished": "फिनिश्ड",
+    "learner_count_comparison": "लर्नर काउंट कंपैरिजन"
   }
 }

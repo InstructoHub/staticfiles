@@ -225,5 +225,13 @@
   "pageHeader": {
     "backButtonTitle": "ಹಿಂದಿನ ಹಂತಕ್ಕೆ ಹಿಂತಿರುಗಿ",
     "resetButtonTitle": "ಆರಂಭಿಕ ಸ್ಥಿತಿಗೆ ಪುನಃ ಸೆಟಿಂಗ್ ಮಾಡಿ"
+  },
+  "extracted": {
+    "title_must_be_at_least_6_characters": "ಶೀರ್ಷಿಕೆ ಕನಿಷ್ಠ 6 ಅಕ್ಷರಗಳಿರಬೇಕು.",
+    "learning_objectives": "ಕಲಿಕೆ ಗುರಿಗಳು",
+    "content_must_be_at_least_6_characters": "ವಿಷಯ ಕನಿಷ್ಠ 6 ಅಕ್ಷರಗಳಿರಬೇಕು.",
+    "please_add_at_least_one_learning_object_": "ಈ ಮಾಡ್ಯೂಲ್‌ನಲ್ಲಿ ಕನಿಷ್ಠ ಒಂದು ಕಲಿಕೆ ವಸ್ತುವನ್ನು ಸೇರಿಸಿ.",
+    "learning_object": "ಕಲಿಕೆ ವಸ್ತು",
+    "module": "ಮಾಡ್ಯೂಲ್"
   }
 }

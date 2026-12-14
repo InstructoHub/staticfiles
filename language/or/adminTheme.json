@@ -196,7 +196,9 @@
     "contrastWarningPairsLabel": "ଯାଞ୍ଚ କରନ୍ତୁ:",
     "invalidColor": "ଏକ ମାନ୍ୟ ହେକ୍ସ ରଙ୍ଗ ଦାଖଲ କରନ୍ତୁ (ଉଦାହରଣ: #1B3942)",
     "invalidColorShort": "ଅବୈଧ ରଙ୍ଗ ମୂଲ୍ୟଗୁଡିକ",
-    "invalidColorsApplyBlocked": "ଥିମ୍ ଲାଗୁ କରିବା ପୂର୍ବରୁ ଅବୈଧ କିମ୍ବା ଖାଲି ରଙ୍ଗ ମୂଲ୍ୟଗୁଡିକ ସଠିକ୍ କରନ୍ତୁ"
+    "invalidColorsApplyBlocked": "ଥିମ୍ ଲାଗୁ କରିବା ପୂର୍ବରୁ ଅବୈଧ କିମ୍ବା ଖାଲି ରଙ୍ଗ ମୂଲ୍ୟଗୁଡିକ ସଠିକ୍ କରନ୍ତୁ",
+    "enterValidName": "ଦୟାକରି ଏକ ବୈଧ ଥିମ୍ ନାମ ଦିଅନ୍ତୁ",
+    "errorLoadingTheme": "ଥିମ୍ ଲୋଡ୍ କରିବାରେ ତ୍ରୁଟି"
   },
   "upload": {
     "dragDrop": "ଆପଣଙ୍କର ଛବିକୁ ଏଠାରେ ଡ୍ରାଗ୍ କରନ୍ତୁ ଅଥବା ବ୍ରାଉଜ୍ କରିବାକୁ କ୍ଲିକ୍ କରନ୍ତୁ",
@@ -273,5 +275,26 @@
     "showBar": "ପ୍ରିଭ୍ୟୁ ବାର୍ ଦେଖାନ୍ତୁ",
     "showBarAction": "ଦେଖାନ୍ତୁ",
     "dragHandle": "ସରାଇବା ପାଇଁ ଡ୍ରାଗ୍ କରନ୍ତୁ"
+  },
+  "extracted": {
+    "copy_color_code": "ରଙ୍ଗ କୋଡ୍ କପି କରନ୍ତୁ",
+    "ai_theme_creator": "AI ଥିମ୍ ସୃଷ୍ଟିକର୍ତ୍ତା",
+    "search_colors_by_name": "ନାମ ଦ୍ୱାରା ରଙ୍ଗ ଖୋଜନ୍ତୁ...",
+    "back": "ପଛକୁ",
+    "save_apply": "ସେଭ୍ ଏବଂ ଲାଗୁ କରନ୍ତୁ",
+    "select_your_color_palette": "ଆପଣଙ୍କ ରଙ୍ଗ ପ୍ୟାଲେଟ୍ ବାଛନ୍ତୁ",
+    "add_another_color": "ଅନ୍ୟ ରଙ୍ଗ ଯୋଡନ୍ତୁ",
+    "light": "ଲାଇଟ୍",
+    "dark": "ଡାର୍କ୍",
+    "all_categories": "ସମସ୍ତ ବର୍ଗ",
+    "no_colors_match_your_search": "ଆପଣଙ୍କ ସର୍ଚ୍ଚ ସହ କୌଣସି ରଙ୍ଗ ମେଳ ଖାଉନି",
+    "try_adjusting_your_filters_or_search_que": "ଆପଣଙ୍କ ଫିଲ୍ଟର୍‌ସ୍ କିମ୍ବା ସର୍ଚ୍ଚ କ୍ଵେରୀ ଟିକେ ବଦଳାଇ ଦେଖନ୍ତୁ",
+    "back_to_themes_gallery": "ଥିମ୍ସ ଗ୍ୟାଲେରୀକୁ ପଛକୁ",
+    "site_name": "ସାଇଟ୍ ନାମ",
+    "px": "px",
+    "close": "ବନ୍ଦ କରନ୍ତୁ",
+    "inspect_colors_on_hover": "ହୋଭର୍‌ରେ ରଙ୍ଗ ଯାଞ୍ଚ କରନ୍ତୁ",
+    "element_colors": "ଏଲିମେଣ୍ଟ ରଙ୍ଗ",
+    "stop_inspect": "ଯାଞ୍ଚ ବନ୍ଦ କରନ୍ତୁ"
   }
 }

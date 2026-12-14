@@ -45,5 +45,29 @@
   "templateT1": {
     "error": "പിശക്",
     "templateNotFound": "ടെംപ്ലേറ്റ് \"{{templateId}}\" കണ്ടെത്തിയില്ല."
+  },
+  "extracted": {
+    "introduction_motivation": "Introduction / Motivation",
+    "preview_template": "ടെംപ്ലേറ്റ് പ്രിവ്യൂ",
+    "close_and_refresh": "അടച്ച് റിഫ്രെഷ് ചെയ്യുക",
+    "e_g_45_mins": "ഉദാ., 45 മിനിറ്റ്",
+    "teacher_s_name": "ടീച്ചറുടെ പേര്",
+    "topic": "വിഷയം",
+    "class": "ക്ലാസ്",
+    "subject": "വിഷയം",
+    "date": "തീയതി",
+    "duration": "ദൈർഘ്യം",
+    "concept_identified": "തിരിച്ചറിയപ്പെട്ട ആശയം",
+    "teaching_points": "പഠന പോയിന്റുകൾ",
+    "subject_skills": "വിഷയ നൈപുണ്യങ്ങൾ",
+    "life_skills": "ജീവിത നൈപുണ്യങ്ങൾ",
+    "board_values": "ബോർഡ് മൂല്യങ്ങൾ",
+    "integration": "സംയോജനം",
+    "no_content_added": "ഉള്ളടക്കം ചേർത്തിട്ടില്ല",
+    "procedure_methods": "നടപടി രീതികൾ",
+    "check_previous_knowledge": "മുമ്പത്തെ അറിവ് പരിശോധിക്കുക",
+    "content": "ഉള്ളടക്കം",
+    "actions": "പ്രവർത്തനങ്ങൾ",
+    "template_preview": "ടെംപ്ലേറ്റ് പ്രിവ്യൂ"
   }
 }

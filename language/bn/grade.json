@@ -224,5 +224,18 @@
     "due": "নির্ধারিত",
     "na": "প্রযোজ্য নয়",
     "of": "এর"
+  },
+  "extracted": {
+    "gradebook": "গ্রেডবুক",
+    "view_assignment_reports": "অ্যাসাইনমেন্ট রিপোর্ট দেখুন",
+    "view_quiz_reports": "কুইজ রিপোর্ট দেখুন",
+    "view_rubric_report": "রুব্রিক রিপোর্ট দেখুন",
+    "this_assignment_has_a_rubric_added": "এই অ্যাসাইনমেন্টে একটা রুব্রিক যোগ করা আছে",
+    "quizzes_are_auto_graded": "কুইজগুলো অটো-গ্রেডেড",
+    "edit_grade": "গ্রেড এডিট করুন",
+    "rubric": "রুব্রিক",
+    "auto_graded": "অটো-গ্রেডেড",
+    "search_results": "সার্চ রেজাল্টস",
+    "no_students_found": "কোনো ছাত্র পাওয়া যায়নি।"
   }
 }

@@ -225,5 +225,13 @@
   },
   "contentPreference": {
     "uploadingText": "అప్‌లోడ్ చేస్తున్నాం..."
+  },
+  "extracted": {
+    "title_must_be_at_least_6_characters": "శీర్షిక కనీసం 6 అక్షరాలు ఉండాలి.",
+    "learning_objectives": "అభ్యాస లక్ష్యాలు",
+    "content_must_be_at_least_6_characters": "కంటెంట్ కనీసం 6 అక్షరాలు ఉండాలి.",
+    "please_add_at_least_one_learning_object_": "దయచేసి ఈ మాడ్యూల్‌లో కనీసం ఒక అభ్యాస అంశాన్ని జోడించండి.",
+    "learning_object": "అభ్యాస అంశం",
+    "module": "మాడ్యూల్"
   }
 }

@@ -225,5 +225,13 @@
   "alerts": {
     "resetConfirm": "Make sure you've made changes to all your modules. May I proceed?",
     "confirmText": "Yes"
+  },
+  "extracted": {
+    "title_must_be_at_least_6_characters": "Title must be at least 6 characters.",
+    "learning_objectives": "Learning Objectives",
+    "content_must_be_at_least_6_characters": "Content must be at least 6 characters.",
+    "please_add_at_least_one_learning_object_": "Please add at least one Learning Object in this module.",
+    "learning_object": "Learning Object",
+    "module": "Module"
   }
 }

@@ -224,5 +224,18 @@
       "progressDesc": "ਆਪਣੀ ਕੁੱਲ ਪ੍ਰੋਗਰੈਸ, ਕੰਪਲੀਸ਼ਨ, ਅਤੇ ਕਲਾਸ ਐਵਰੇਜਸ ਟ੍ਰੈਕ ਕਰੋ।",
       "rubricsDesc": "ਇੰਸਟ੍ਰਕਟਰ ਫੀਡਬੈਕ, ਰੂਬਰਿਕ ਬ੍ਰੇਕਡਾਊਨ, ਅਤੇ ਗ੍ਰੇਡਿੰਗ ਕ੍ਰਾਈਟੀਰੀਆ ਵੇਖੋ।"
     }
+  },
+  "extracted": {
+    "gradebook": "ਗਰੇਡਬੁੱਕ",
+    "view_assignment_reports": "ਅਸਾਈਨਮੈਂਟ ਰਿਪੋਰਟਾਂ ਵੇਖੋ",
+    "view_quiz_reports": "ਕੁਇਜ਼ ਰਿਪੋਰਟਾਂ ਵੇਖੋ",
+    "view_rubric_report": "ਰੂਬ੍ਰਿਕ ਰਿਪੋਰਟ ਵੇਖੋ",
+    "this_assignment_has_a_rubric_added": "ਇਸ ਅਸਾਈਨਮੈਂਟ ਵਿੱਚ ਰੂਬ੍ਰਿਕ ਜੋੜਿਆ ਗਿਆ ਹੈ",
+    "quizzes_are_auto_graded": "ਕੁਇਜ਼ ਆਪਣੇ-ਆਪ ਗਰੇਡ ਹੁੰਦੇ ਹਨ",
+    "edit_grade": "ਗਰੇਡ ਸੋਧੋ",
+    "rubric": "ਰੂਬ੍ਰਿਕ",
+    "auto_graded": "ਆਟੋ-ਗਰੇਡਡ",
+    "search_results": "ਖੋਜ ਨਤੀਜੇ",
+    "no_students_found": "ਕੋਈ ਵਿਦਿਆਰਥੀ ਨਹੀਂ ਮਿਲਿਆ।"
   }
 }

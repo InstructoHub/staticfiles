@@ -395,5 +395,35 @@
       "updateSuccess": "ଭୂମିକା କ୍ଷମତା ସଫଳତାର ସହିତ ଅଦ୍ୟତନ କରାଗଲା",
       "updateFailed": "ଭୂମିକା କ୍ଷମତା ଅଦ୍ୟତନ କରିବାରେ ବିଫଳ"
     }
+  },
+  "extracted": {
+    "edit_module": "ମଡ୍ୟୁଲ୍ ସମ୍ପାଦନ କରନ୍ତୁ",
+    "delete_module": "ମଡ୍ୟୁଲ୍ ବିଲୋପ କରନ୍ତୁ",
+    "confirm_deletion": "ବିଲୋପ ସ୍ଥିର କରନ୍ତୁ",
+    "cancel": "ବାତିଲ୍",
+    "back_to_list": "ତାଲିକାକୁ ଫେରନ୍ତୁ",
+    "edit_role_architecture": "ଭୂମିକା ଗଠନ ସମ୍ପାଦନ କରନ୍ତୁ",
+    "delete_role_architecture": "ଭୂମିକା ଗଠନ ବିଲୋପ କରନ୍ତୁ",
+    "this_action_cannot_be_undone": "ଏହି ଆକ୍ସନ୍ ପୁଣି ଫେରତ ନିଆଯାଇପାରିବ ନାହିଁ।",
+    "create_new_role_architecture": "ନୂଆ Role Architecture ତିଆରି କରନ୍ତୁ",
+    "enter_role_architecture_name": "Role architecture ନାମ ଭରନ୍ତୁ",
+    "enter_description_optional": "ବିବରଣୀ ଭରନ୍ତୁ (ଇଚ୍ଛାମତ)",
+    "loading_role_architectures": "Role architectures ଲୋଡ୍ ହେଉଛି...",
+    "no_role_architectures_found": "କୌଣସି Role Architecture ମିଳିଲା ନାହିଁ",
+    "role_architecture_name": "Role Architecture ନାମ",
+    "description": "ବିବରଣୀ",
+    "actions": "କାର୍ଯ୍ୟ",
+    "manage_capabilities": "କ୍ୟାପାବିଲିଟିସ୍ ପରିଚାଳନା କରନ୍ତୁ",
+    "edit_role": "ରୋଲ୍ ସମ୍ପାଦନ କରନ୍ତୁ",
+    "delete_role": "ରୋଲ୍ ବିଲୋପ କରନ୍ତୁ",
+    "create_new_role": "ନୂତନ ରୋଲ୍ ତିଆରି କରନ୍ତୁ",
+    "enter_role_name": "ରୋଲ୍ ନାମ ଦିଅନ୍ତୁ",
+    "enter_role_description_optional": "ରୋଲ୍ ବିବରଣୀ ଦିଅନ୍ତୁ (ଇଚ୍ଛାମୁତାବକ)",
+    "retry": "ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ",
+    "role_name": "ରୋଲ୍ ନାମ",
+    "role_architecture": "ରୋଲ୍ ଆର୍କିଟେକ୍ଚର୍",
+    "loading_architectures": "ଆର୍କିଟେକ୍ଚର୍‌ଗୁଡ଼ିକୁ ଲୋଡ୍ କରାଯାଉଛି...",
+    "select_a_role_architecture": "ଗୋଟିଏ ରୋଲ୍ ଆର୍କିଟେକ୍ଚର୍ ଚୟନ କରନ୍ତୁ",
+    "architecture_cannot_be_changed_after_rol": "ରୋଲ୍ ତିଆରି ହେବା ପରେ ଆର୍କିଟେକ୍ଚର୍ ବଦଳାଯାଇପାରିବ ନାହିଁ"
   }
 }

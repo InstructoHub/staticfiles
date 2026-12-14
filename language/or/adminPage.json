@@ -77,5 +77,9 @@
         "cli": "ସିଷ୍ଟମ"
       }
     }
+  },
+  "extracted": {
+    "tenant_management": "ଟେନାଣ୍ଟ ବ୍ୟବସ୍ଥାପନ",
+    "drag_and_drop_your_image_here_or_click_t": "ଆପଣଙ୍କ ଛବିକୁ ଏଠାରେ drag and drop କରନ୍ତୁ କିମ୍ବା browse କରିବା ପାଇଁ click କରନ୍ତୁ"
   }
 }

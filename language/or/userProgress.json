@@ -94,5 +94,27 @@
     "activeDaysLabel": "ସକ୍ରିୟ ଦିନ",
     "lastActivityTypeLabel": "ପ୍ରକାର",
     "activeDays": "ସକ୍ରିୟ ଦିନ"
+  },
+  "extracted": {
+    "assignment": "ଅସାଇନ୍ମେଣ୍ଟ",
+    "quiz": "କ୍ୱିଜ୍",
+    "passed": "ପାସ୍",
+    "attempted": "ଚେଷ୍ଟା କରାଯାଇଛି",
+    "pending": "ଅପେକ୍ଷାରେ",
+    "not_graded": "ଗ୍ରେଡ୍ ହୋଇନି",
+    "course_progress": "କୋର୍ସ ପ୍ରଗତି",
+    "time_on_course": "କୋର୍ସରେ ସମୟ",
+    "active_days": "ସକ୍ରିୟ ଦିନ",
+    "activity_completion": "କାର୍ଯ୍ୟ ସମ୍ପୂର୍ଣ୍ଣତା",
+    "avg_quiz_score": "ମଧ୍ୟମ ପ୍ରଶ୍ନୋତ୍ତର ମାର୍କ",
+    "forum_posts": "ଫୋରମ୍ ପୋଷ୍ଟ",
+    "avg_session": "ମଧ୍ୟମ ସେସନ୍",
+    "graded_assignments": "ମୂଲ୍ୟାଙ୍କିତ ଆସାଇନ୍ମେଣ୍ଟ",
+    "page_2_of_2": "ପୃଷ୍ଠା 2 ରୁ 2",
+    "activity": "କାର୍ଯ୍ୟ",
+    "type": "ପ୍ରକାର",
+    "score": "ସ୍କୋର",
+    "status": "ସ୍ଥିତି",
+    "no_gradable_activities_found": "କୌଣସି ଗ୍ରେଡ୍ କରିବା ଯୋଗ୍ୟ କାର୍ଯ୍ୟକଳାପ ମିଳିଲା ନାହିଁ।"
   }
 }

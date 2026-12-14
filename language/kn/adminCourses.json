@@ -249,5 +249,32 @@
     "noStudentData": "ವಿದ್ಯಾರ್ಥಿಗಳ ನೋಂದಣಿ ಮಾಹಿತಿ ಲಭ್ಯವಿಲ್ಲ.",
     "noEnrollmentMethods": "ಯಾವುದೇ ನೋಂದಣಿ ವಿಧಾನಗಳು ಸೆಟ್ ಆಗಿಲ್ಲ.",
     "unknownMethod": "ಅಪರಿಚಿತ ವಿಧಾನ"
+  },
+  "extracted": {
+    "pdf": "PDF",
+    "download_course_summary_report_pdf": "ಕೋರ್ಸ್ ಸಾರಾಂಶ ವರದಿ PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+    "total_enrolled": "ಒಟ್ಟು ನೋಂದಾಯಿತರು",
+    "active_students": "ಸಕ್ರಿಯ ವಿದ್ಯಾರ್ಥಿಗಳು",
+    "completed_students": "ಪೂರ್ಣಗೊಳಿಸಿದ ವಿದ್ಯಾರ್ಥಿಗಳು",
+    "average_progress": "ಸರಾಸರಿ ಪ್ರಗತಿ",
+    "progress_distribution": "ಪ್ರಗತಿ ಹಂಚಿಕೆ",
+    "student_status_breakdown": "ವಿದ್ಯಾರ್ಥಿ ಸ್ಥಿತಿ ವಿಭಜನೆ",
+    "completed_course": "ಪೂರ್ಣಗೊಂಡ ಕೋರ್ಸ್",
+    "in_progress": "ಪ್ರಗತಿಯಲ್ಲಿದೆ",
+    "not_started_yet": "ಇನ್ನೂ ಆರಂಭಿಸಿಲ್ಲ",
+    "unable_to_load_course_summary": "ಕೋರ್ಸ್ ಸಾರಾಂಶವನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ",
+    "course_summary_report": "ಕೋರ್ಸ್ ಸಾರಾಂಶ ವರದಿ",
+    "comprehensive_performance_progress_distr": "ನಿಮ್ಮ ಕೋರ್ಸ್‌ಗೆ ಸಂಬಂಧಿಸಿದ ಸಮಗ್ರ ಕಾರ್ಯಕ್ಷಮತೆ, ಪ್ರಗತಿ ಹಂಚಿಕೆ, ಮತ್ತು ನೋಂದಣಿ ಅಂಕಿಅಂಶಗಳು.",
+    "loading_courses": "ಕೋರ್ಸ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+    "no_courses_available": "ಯಾವುದೇ ಕೋರ್ಸ್‌ಗಳು ಲಭ್ಯವಿಲ್ಲ",
+    "generating_pdf": "PDF ರಚಿಸಲಾಗುತ್ತಿದೆ...",
+    "download_pdf": "PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+    "visible": "ಗೋಚರ",
+    "hidden": "ಅಗೋಚರ",
+    "course_name": "ಕೋರ್ಸ್ ಹೆಸರು",
+    "description": "ವಿವರಣೆ",
+    "no_enrolled_students_yet": "ಇನ್ನೂ ಯಾವುದೇ ನೋಂದಾಯಿತ ವಿದ್ಯಾರ್ಥಿಗಳು ಇಲ್ಲ",
+    "finished": "ಪೂರ್ಣಗೊಂಡಿದೆ",
+    "learner_count_comparison": "ಶಿಕ್ಷಾರ್ಥಿ ಸಂಖ್ಯೆಯ ಹೋಲಿಕೆ"
   }
 }

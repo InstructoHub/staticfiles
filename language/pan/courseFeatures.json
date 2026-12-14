@@ -325,5 +325,9 @@
     "viewFlatGrid": "ਫਲੈਟ ਗ੍ਰਿਡ",
     "viewGroupedBySection": "ਸੈਕਸ਼ਨ ਅਨੁਸਾਰ ਗਰੁੱਪ ਕਰੋ",
     "loadingActivities": "ਕੋਰਸ ਐਕਟਿਵਿਟੀਆਂ ਲੋਡ ਹੋ ਰਹੀਆਂ ਹਨ..."
+  },
+  "extracted": {
+    "close": "ਬੰਦ ਕਰੋ",
+    "certificate": "ਸਰਟੀਫਿਕੇਟ"
   }
 }

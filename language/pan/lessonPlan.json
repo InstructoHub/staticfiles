@@ -45,5 +45,29 @@
   "templateT1": {
     "error": "ਗਲਤੀ",
     "templateNotFound": "ਟੈਂਪਲੇਟ \"{{templateId}}\" ਨਹੀਂ ਮਿਲਿਆ"
+  },
+  "extracted": {
+    "introduction_motivation": "Introduction / Motivation",
+    "preview_template": "ਪ੍ਰੀਵਿਊ ਟੈਂਪਲੇਟ",
+    "close_and_refresh": "ਬੰਦ ਕਰੋ ਅਤੇ ਰਿਫ੍ਰੈਸ਼ ਕਰੋ",
+    "e_g_45_mins": "ਜਿਵੇਂ, 45 ਮਿੰਟ",
+    "teacher_s_name": "ਅਧਿਆਪਕ ਦਾ ਨਾਮ",
+    "topic": "ਵਿਸ਼ਾ",
+    "class": "ਕਲਾਸ",
+    "subject": "ਵਿਸ਼ਾ",
+    "date": "ਤਾਰੀਖ",
+    "duration": "ਅਵਧੀ",
+    "concept_identified": "ਪਛਾਣਿਆ ਗਿਆ ਸੰਕਲਪ",
+    "teaching_points": "ਸਿਖਾਉਣ ਵਾਲੇ ਬਿੰਦੂ",
+    "subject_skills": "ਵਿਸ਼ੇ ਦੀਆਂ ਕੁਸ਼ਲਤਾਵਾਂ",
+    "life_skills": "ਜੀਵਨ ਕੁਸ਼ਲਤਾਵਾਂ",
+    "board_values": "ਬੋਰਡ ਮੁੱਲ",
+    "integration": "ਇੰਟੀਗ੍ਰੇਸ਼ਨ",
+    "no_content_added": "ਕੋਈ ਸਮੱਗਰੀ ਨਹੀਂ ਜੋੜੀ ਗਈ",
+    "procedure_methods": "ਪ੍ਰਕਿਰਿਆ ਦੇ ਤਰੀਕੇ",
+    "check_previous_knowledge": "ਪਿਛਲੀ ਜਾਣਕਾਰੀ ਚੈੱਕ ਕਰੋ",
+    "content": "ਸਮੱਗਰੀ",
+    "actions": "ਕਾਰਵਾਈਆਂ",
+    "template_preview": "ਟੈਂਪਲੇਟ ਪ੍ਰੀਵਿਊ"
   }
 }

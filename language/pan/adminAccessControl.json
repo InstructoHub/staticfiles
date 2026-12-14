@@ -395,5 +395,35 @@
       "updateSuccess": "ਰੋਲ ਦੀਆਂ ਸਮਰੱਥਾਵਾਂ ਸਫਲਤਾਪੂਰਵਕ ਅਪਡੇਟ ਹੋਈਆਂ",
       "updateFailed": "ਸਮਰੱਥਾਵਾਂ ਅਪਡੇਟ ਕਰਨ ਵਿੱਚ ਫੇਲ"
     }
+  },
+  "extracted": {
+    "edit_module": "ਮੋਡੀਊਲ ਸੋਧੋ",
+    "delete_module": "ਮੋਡੀਊਲ ਮਿਟਾਓ",
+    "confirm_deletion": "ਮਿਟਾਉਣ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ",
+    "cancel": "ਰੱਦ ਕਰੋ",
+    "back_to_list": "ਸੂਚੀ 'ਤੇ ਵਾਪਸ ਜਾਓ",
+    "edit_role_architecture": "ਰੋਲ ਆਰਕੀਟੈਕਚਰ ਸੋਧੋ",
+    "delete_role_architecture": "ਰੋਲ ਆਰਕੀਟੈਕਚਰ ਮਿਟਾਓ",
+    "this_action_cannot_be_undone": "ਇਹ ਐਕਸ਼ਨ ਵਾਪਸ ਨਹੀਂ ਲਿਆ ਜਾ ਸਕਦਾ।",
+    "create_new_role_architecture": "ਨਵਾਂ ਰੋਲ ਆਰਕਿਟੈਕਚਰ ਬਣਾਓ",
+    "enter_role_architecture_name": "ਰੋਲ ਆਰਕਿਟੈਕਚਰ ਦਾ ਨਾਮ ਦਰਜ ਕਰੋ",
+    "enter_description_optional": "ਵੇਰਵਾ ਦਰਜ ਕਰੋ (ਵਿਕਲਪਿਕ)",
+    "loading_role_architectures": "ਰੋਲ ਆਰਕਿਟੈਕਚਰ ਲੋਡ ਹੋ ਰਹੇ ਹਨ...",
+    "no_role_architectures_found": "ਕੋਈ ਰੋਲ ਆਰਕਿਟੈਕਚਰ ਨਹੀਂ ਮਿਲਿਆ",
+    "role_architecture_name": "ਰੋਲ ਆਰਕਿਟੈਕਚਰ ਦਾ ਨਾਮ",
+    "description": "ਵੇਰਵਾ",
+    "actions": "ਕਾਰਵਾਈਆਂ",
+    "manage_capabilities": "ਕੈਪੇਬਿਲਿਟੀਜ਼ ਮੈਨੇਜ ਕਰੋ",
+    "edit_role": "ਰੋਲ ਸੋਧੋ",
+    "delete_role": "ਰੋਲ ਮਿਟਾਓ",
+    "create_new_role": "ਨਵਾਂ ਰੋਲ ਬਣਾਓ",
+    "enter_role_name": "ਰੋਲ ਦਾ ਨਾਮ ਦਰਜ ਕਰੋ",
+    "enter_role_description_optional": "ਰੋਲ ਦੀ ਵੇਰਵਾ ਦਰਜ ਕਰੋ (ਵਿਕਲਪਿਕ)",
+    "retry": "ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
+    "role_name": "ਰੋਲ ਦਾ ਨਾਮ",
+    "role_architecture": "ਰੋਲ ਆਰਕੀਟੈਕਚਰ",
+    "loading_architectures": "ਆਰਕੀਟੈਕਚਰ ਲੋਡ ਹੋ ਰਹੇ ਹਨ...",
+    "select_a_role_architecture": "ਇੱਕ ਰੋਲ ਆਰਕੀਟੈਕਚਰ ਚੁਣੋ",
+    "architecture_cannot_be_changed_after_rol": "ਰੋਲ ਬਣਨ ਤੋਂ ਬਾਅਦ ਆਰਕੀਟੈਕਚਰ ਬਦਲਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ"
   }
 }

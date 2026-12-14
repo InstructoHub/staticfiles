@@ -153,7 +153,7 @@
   },
   "badges": {
     "selectedTab": "Selected ({{count}})",
-    "activitiesCount": "activities",
+    "activitiesCount": "એક્ટિવિટીઝ",
     "activityAvailable": "ઉપલબ્ધ",
     "activityCompleted": "પૂર્ણ થયેલ",
     "activityIncomplete": "અપૂર્ણ",
@@ -183,7 +183,7 @@
     "completionDeadline": "પૂર્ણતાની અંતિમ તારીખ",
     "completionNotSet": "પૂર્ણતા: સેટ નથી",
     "completionNotSetHint": "આ પ્રવૃત્તિ માટે પૂર્ણતા ટ્રેકિંગ બંધ છે. તેનો ઉપયોગ કરવા માટે કોર્સ સેટિંગ્સમાં એને ચાલુ કરો.",
-    "completionRuleTitle": "Awarding Rule",
+    "completionRuleTitle": "એવોર્ડિંગ રૂલ",
     "completionSet": "પૂર્ણતા: સેટ",
     "completionSetTab": "પૂર્ણતા સેટ",
     "courseGradeRequired": "ન્યૂનતમ જરૂરી ગ્રેડ: {{grade}}%",
@@ -325,5 +325,9 @@
     "viewFlatGrid": "ફ્લેટ ગ્રિડ",
     "viewGroupedBySection": "વિભાગ પ્રમાણે જૂથ કરો",
     "loadingActivities": "કોર્સ activities લોડ થઈ રહી છે..."
+  },
+  "extracted": {
+    "close": "બંધ કરો",
+    "certificate": "પ્રમાણપત્ર"
   }
 }

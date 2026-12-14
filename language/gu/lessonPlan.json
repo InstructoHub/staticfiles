@@ -45,5 +45,29 @@
   "templateT1": {
     "error": "એરર",
     "templateNotFound": "Template \"{{templateId}}\" મળ્યું નથી."
+  },
+  "extracted": {
+    "introduction_motivation": "Introduction / Motivation",
+    "preview_template": "ટેમ્પલેટ પૂર્વદર્શન",
+    "close_and_refresh": "બંધ કરો અને રિફ્રેશ કરો",
+    "e_g_45_mins": "જેમ કે, 45 મિનિટ",
+    "teacher_s_name": "શિક્ષકનું નામ",
+    "topic": "વિષય",
+    "class": "ક્લાસ",
+    "subject": "વિષય",
+    "date": "તારીખ",
+    "duration": "અવધિ",
+    "concept_identified": "ઓળખાયેલ કોન્સેપ્ટ",
+    "teaching_points": "શિક્ષણ મુદ્દા",
+    "subject_skills": "વિષય કૌશલ્ય",
+    "life_skills": "જીવન કૌશલ્ય",
+    "board_values": "બોર્ડ મૂલ્યો",
+    "integration": "ઇન્ટિગ્રેશન",
+    "no_content_added": "કોઈ કન્ટેન્ટ ઉમેર્યું નથી",
+    "procedure_methods": "પ્રક્રિયા પદ્ધતિઓ",
+    "check_previous_knowledge": "પહેલાનું જ્ઞાન તપાસો",
+    "content": "કન્ટેન્ટ",
+    "actions": "ક્રિયાઓ",
+    "template_preview": "ટેમ્પલેટ પૂર્વદર્શન"
   }
 }

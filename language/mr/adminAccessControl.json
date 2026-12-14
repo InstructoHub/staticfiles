@@ -395,5 +395,35 @@
         "description": "कोर्स टूल्स के लिए विज़िबिलिटी (व्यू) कॉन्फ़िगर करें।"
       }
     }
+  },
+  "extracted": {
+    "edit_module": "मॉड्यूल एडिट करा",
+    "delete_module": "मॉड्यूल डिलीट करा",
+    "confirm_deletion": "डिलीट करण्याची पुष्टी करा",
+    "this_action_cannot_be_undone": "ही क्रिया परत घेता येणार नाही.",
+    "cancel": "रद्द करा",
+    "back_to_list": "लिस्टवर परत जा",
+    "edit_role_architecture": "भूमिका आर्किटेक्चर एडिट करा",
+    "delete_role_architecture": "भूमिका आर्किटेक्चर डिलीट करा",
+    "create_new_role_architecture": "नवीन भूमिका आर्किटेक्चर तयार करा",
+    "enter_role_architecture_name": "भूमिका आर्किटेक्चरचे नाव टाका",
+    "enter_description_optional": "वर्णन टाका (ऐच्छिक)",
+    "loading_role_architectures": "भूमिका आर्किटेक्चर्स लोड होत आहेत...",
+    "no_role_architectures_found": "कोणतेही भूमिका आर्किटेक्चर्स सापडले नाहीत",
+    "role_architecture_name": "भूमिका आर्किटेक्चरचे नाव",
+    "description": "वर्णन",
+    "actions": "अॅक्शन्स",
+    "manage_capabilities": "क्षमता मॅनेज करा",
+    "edit_role": "भूमिका एडिट करा",
+    "delete_role": "भूमिका डिलीट करा",
+    "create_new_role": "नवीन भूमिका तयार करा",
+    "enter_role_name": "भूमिकेचे नाव टाका",
+    "enter_role_description_optional": "भूमिकेचे वर्णन टाका (ऐच्छिक)",
+    "retry": "पुन्हा प्रयत्न करा",
+    "role_name": "भूमिकेचे नाव",
+    "role_architecture": "भूमिका आर्किटेक्चर",
+    "loading_architectures": "आर्किटेक्चर्स लोड होत आहेत...",
+    "select_a_role_architecture": "एक भूमिका आर्किटेक्चर निवडा",
+    "architecture_cannot_be_changed_after_rol": "भूमिका तयार झाल्यावर आर्किटेक्चर बदलता येणार नाही"
   }
 }

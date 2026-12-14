@@ -225,5 +225,13 @@
   "alerts": {
     "resetConfirm": "আপনার সমস্ত মডিউলে পরিবর্তন করেছেন কিনা তা নিশ্চিত করুন আমি কি এগিয়ে যেতে পারি?",
     "confirmText": "হ্যাঁ"
+  },
+  "extracted": {
+    "learning_objectives": "লার্নিং অবজেক্টিভস",
+    "learning_object": "লার্নিং অবজেক্ট",
+    "module": "মডিউল",
+    "title_must_be_at_least_6_characters": "শিরোনাম কমপক্ষে ৬ অক্ষরের হওয়া উচিত।",
+    "content_must_be_at_least_6_characters": "কনটেন্ট কমপক্ষে ৬ অক্ষরের হওয়া উচিত।",
+    "please_add_at_least_one_learning_object_": "অনুগ্রহ করে এই মডিউলে কমপক্ষে একটি লার্নিং অবজেক্ট যোগ করুন।"
   }
 }

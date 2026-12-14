@@ -325,5 +325,9 @@
     "viewFlatGrid": "ಫ್ಲಾಟ್ ಗ್ರಿಡ್",
     "viewGroupedBySection": "ವಿಭಾಗದ ಪ್ರಕಾರ ಗುಂಪು ಮಾಡಿ",
     "loadingActivities": "ಕೋರ್ಸ್ ಚಟುವಟಿಕೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ..."
+  },
+  "extracted": {
+    "close": "ಮುಚ್ಚಿ",
+    "certificate": "ಪ್ರಮಾಣಪತ್ರ"
   }
 }

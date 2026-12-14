@@ -391,11 +391,18 @@
     },
     "browseFiles": "ફાઇલો બ્રાઉઝ કરો",
     "readyToUpload": "અપલોડ કરવા માટે તૈયાર",
-    "removeCurrentFile": "નવી ફાઇલ અપલોડ કરવા માટે વર્તમાન ફાઇલ દૂર કરો"
+    "removeCurrentFile": "નવી ફાઇલ અપલોડ કરવા માટે વર્તમાન ફાઇલ દૂર કરો",
+    "title": "SCORM પેકેજ"
   },
   "validation": {
     "availabilityAfterDue": "સબમિશન શરૂ કરવાની તારીખ ડ્યૂ ડેટ કરતા પહેલા હોવી જોઈએ",
     "dueDateBeforeAvailability": "ડ્યૂ ડેટ સબમિશન શરૂ કરવાની તારીખ પછીની હોવી જોઈએ",
     "fillAllRequiredFields": "કૃપા કરીને બધા જરૂરી fields ભરો"
+  },
+  "extracted": {
+    "url": "URL"
+  },
+  "placeholders": {
+    "enterValue": "મૂલ્ય દાખલ કરો"
   }
 }

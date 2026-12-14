@@ -130,6 +130,36 @@
     "view_usage": "ಬಳಕೆ ನೋಡಿ",
     "tasks": "ಕಾರ್ಯಗಳು",
     "no_tasks": "ಯಾವುದೇ ಕಾರ್ಯಗಳಿಲ್ಲ",
-    "usage_modal_title": "ಮಾದರಿ ಬಳಕೆ"
+    "usage_modal_title": "ಮಾದರಿ ಬಳಕೆ",
+    "edit_model": "ಮಾಡೆಲ್ ಸಂಪಾದಿಸಿ",
+    "set_up_model": "ಮಾಡೆಲ್ ಸೆಟ್ ಅಪ್ ಮಾಡಿ",
+    "status": "ಸ್ಥಿತಿ:",
+    "configured": "ಸಂರಚಿತ",
+    "not_configured": "ಸಂರಚಿತವಾಗಿಲ್ಲ",
+    "not_configured_hint": "'ಮಾಡೆಲ್ ಸೆಟ್ ಅಪ್ ಮಾಡಿ' ಕ್ಲಿಕ್ ಮಾಡಿ ಪ್ರೊವೈಡರ್ ಅನ್ನು ನಿಗದಿಪಡಿಸಿ.",
+    "last_updated": "ಕೊನೆಯ ನವೀಕರಣ:",
+    "cancel": "ರದ್ದುಮಾಡಿ",
+    "save": "Save",
+    "close": "Close",
+    "reset": "ಮರುಹೊಂದಿಸಿ",
+    "resetting": "ಮರುಹೊಂದಿಸಲಾಗುತ್ತಿದೆ...",
+    "reset_success": "AI ಸಂರಚನೆಗಳು ಯಶಸ್ವಿಯಾಗಿ ಮರುಹೊಂದಿಸಲ್ಪಟ್ಟಿವೆ.",
+    "reset_error": "AI ಸಂರಚನೆಗಳನ್ನು ಮರುಹೊಂದಿಸಲು ವಿಫಲವಾಗಿದೆ",
+    "reset_confirm_title": "AI ಸಂರಚನೆಗಳನ್ನು ಮರುಹೊಂದಿಸಬೇಕೆ?",
+    "reset_confirm_message": "ಇದರಿಂದ AI ಮಾಡೆಲ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಪೂರ್ವನಿಯೋಜಿತಗಳಿಗೆ ಮರಳುತ್ತವೆ. ನಂತರ ನೀವು ಅವನ್ನು ಮತ್ತೆ ಸಂರಚಿಸಬಹುದು."
+  },
+  "extracted": {
+    "close": "Close",
+    "openai": "OpenAI",
+    "openai_compatible": "OpenAI ಹೊಂದಾಣಿಕೆಯ",
+    "anthropic": "Anthropic",
+    "google": "Google",
+    "deepseek": "DeepSeek",
+    "qwen": "Qwen",
+    "daily_usage": "ದೈನಂದಿನ ಬಳಕೆ",
+    "monthly_usage": "ಮಾಸಿಕ ಬಳಕೆ",
+    "yearly_usage": "ವಾರ್ಷಿಕ ಬಳಕೆ",
+    "user_activity": "ಬಳಕೆದಾರ ಚಟುವಟಿಕೆ",
+    "all_roles": "ಎಲ್ಲ ಪಾತ್ರಗಳು"
   }
 }

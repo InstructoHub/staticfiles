@@ -391,11 +391,18 @@
       "nameMaxLength": "SCORM नाव 200 वर्ण किंवा कमी असणे आवश्यक आहे",
       "fileRequired": "कृपया अपलोड करण्यासाठी SCORM पॅकेज फाइल निवडा",
       "invalidFile": "कृपया वैध SCORM पॅकेज निवडा. केवळ SCORM सामग्री असलेल्या ZIP फाइल समर्थित आहेत."
-    }
+    },
+    "title": "एससीओआरएम पॅकेज"
   },
   "validation": {
     "availabilityAfterDue": "सबमिशन सुरू होण्याची तारीख ड्यू डेटच्या आधी असावी",
     "dueDateBeforeAvailability": "ड्यू डेट सबमिशन सुरू होण्याच्या तारखेच्या नंतर असावी",
     "fillAllRequiredFields": "कृपया सगळी आवश्यक fields भरा"
+  },
+  "extracted": {
+    "url": "URL"
+  },
+  "placeholders": {
+    "enterValue": "व्हॅल्यू टाका"
   }
 }

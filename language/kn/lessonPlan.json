@@ -45,5 +45,29 @@
   "templateT1": {
     "error": "ದೋಷ",
     "templateNotFound": "ಟೆಂಪ್ಲೇಟ್ \"{{templateId}}\" ಕಂಡುಬಂದಿಲ್ಲ."
+  },
+  "extracted": {
+    "introduction_motivation": "Introduction / Motivation",
+    "preview_template": "ಟೆಂಪ್ಲೇಟ್ ಪೂರ್ವದರ್ಶನ",
+    "close_and_refresh": "ಮುಚ್ಚಿ ಮತ್ತು ರಿಫ್ರೆಶ್ ಮಾಡಿ",
+    "e_g_45_mins": "ಉದಾ., 45 ನಿಮಿಷಗಳು",
+    "teacher_s_name": "ಶಿಕ್ಷಕರ ಹೆಸರು",
+    "topic": "ವಿಷಯ",
+    "class": "ಕ್ಲಾಸ್",
+    "subject": "ವಿಷಯ",
+    "date": "ದಿನಾಂಕ",
+    "duration": "ಅವಧಿ",
+    "teaching_points": "ಬೋಧನಾ ಬಿಂದುಗಳು",
+    "subject_skills": "ವಿಷಯದ ಕೌಶಲ್ಯಗಳು",
+    "life_skills": "ಜೀವನ ಕೌಶಲ್ಯಗಳು",
+    "board_values": "ಬೋರ್ಡ್ ಮೌಲ್ಯಗಳು",
+    "integration": "ಒಕ್ಕೂಟ",
+    "no_content_added": "ಯಾವುದೇ ವಿಷಯ ಸೇರಿಸಲಿಲ್ಲ",
+    "procedure_methods": "ಕಾರ್ಯವಿಧಾನಗಳು",
+    "check_previous_knowledge": "ಹಿಂದಿನ ಜ್ಞಾನ ಪರಿಶೀಲಿಸಿ",
+    "content": "ವಿಷಯ",
+    "actions": "ಕ್ರಿಯೆಗಳು",
+    "template_preview": "ಟೆಂಪ್ಲೇಟ್ ಪೂರ್ವದರ್ಶನ",
+    "concept_identified": "ಗುರುತಿಸಿದ ಕಲ್ಪನೆ"
   }
 }

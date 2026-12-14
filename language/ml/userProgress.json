@@ -94,5 +94,27 @@
     "activeDaysLabel": "സജീവ ദിവസങ്ങൾ",
     "lastActivityTypeLabel": "തരം",
     "activeDays": "സജീവ ദിവസങ്ങൾ"
+  },
+  "extracted": {
+    "assignment": "അസൈൻമെന്റ്",
+    "quiz": "ക്വിസ്",
+    "passed": "പാസ്സായി",
+    "attempted": "ശ്രമിച്ചു",
+    "pending": "പെൻഡിങ്",
+    "not_graded": "ഗ്രേഡ് ചെയ്തിട്ടില്ല",
+    "course_progress": "കോഴ്‌സ് പ്രോഗ്രസ്",
+    "time_on_course": "കോഴ്‌സിൽ ചെലവിട്ട സമയം",
+    "active_days": "സജീവ ദിനങ്ങൾ",
+    "activity_completion": "ആക്റ്റിവിറ്റി പൂർത്തീകരണം",
+    "avg_quiz_score": "ശരാശരി ക്വിസ് സ്കോർ",
+    "forum_posts": "ഫോറം പോസ്റ്റുകൾ",
+    "avg_session": "ശരാശരി സെഷൻ",
+    "graded_assignments": "ഗ്രേഡ് ചെയ്ത അസൈൻമെന്റുകൾ",
+    "page_2_of_2": "പേജ് 2 / 2",
+    "activity": "ആക്റ്റിവിറ്റി",
+    "type": "തരം",
+    "score": "സ്കോർ",
+    "status": "സ്ഥിതി",
+    "no_gradable_activities_found": "ഗ്രേഡ് ചെയ്യാവുന്ന ആക്റ്റിവിറ്റികൾ ഒന്നും കണ്ടെത്തിയില്ല."
   }
 }

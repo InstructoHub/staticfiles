@@ -224,5 +224,18 @@
     "due": "ड्यू",
     "na": "एन/ए",
     "of": "का"
+  },
+  "extracted": {
+    "gradebook": "ग्रेडबुक",
+    "view_assignment_reports": "असाइनमेंट रिपोर्ट्स देखें",
+    "view_quiz_reports": "क्विज़ रिपोर्ट्स देखें",
+    "view_rubric_report": "रूब्रिक रिपोर्ट देखें",
+    "this_assignment_has_a_rubric_added": "इस असाइनमेंट में एक रूब्रिक जोड़ा गया है",
+    "quizzes_are_auto_graded": "क्विज़ अपने-आप ग्रेड होते हैं",
+    "edit_grade": "ग्रेड एडिट करें",
+    "rubric": "रूब्रिक",
+    "auto_graded": "ऑटो-ग्रेडेड",
+    "search_results": "सर्च रिज़ल्ट्स",
+    "no_students_found": "कोई स्टूडेंट नहीं मिला।"
   }
 }

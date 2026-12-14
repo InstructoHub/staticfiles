@@ -384,7 +384,8 @@
       "availabilityAfterDue": "સબમિશન્સ શરૂ કરવાની તારીખ સમાપ્તિ તારીખથી પહેલા હોવી જોઈએ",
       "dueDateRequired": "કૃપા કરીને માન્ય અંતિમ તારીખ દાખલ કરો",
       "dueDateInPast": "અંતિમ તારીખ ભૂતકાળમાં હોઈ શકે નહીં",
-      "dueDateBeforeAllowFrom": "અંતિમ તારીખ સબમિશન્સ શરૂ કરવાની તારીખ પછી હોવી જોઈએ"
+      "dueDateBeforeAllowFrom": "અંતિમ તારીખ સબમિશન્સ શરૂ કરવાની તારીખ પછી હોવી જોઈએ",
+      "additionalFileTypeNotAllowed": "આ ફાઇલ પ્રકાર મંજૂર નથી"
     }
   },
   "rubric": {
@@ -927,5 +928,12 @@
     "graded": "મૂલ્યાંકિત",
     "notGraded": "મૂલ્યાંકિત નથી",
     "openGrading": "મૂલ્યાંકન ખોલો"
+  },
+  "status": {
+    "graded": "મૂલ્યાંકિત",
+    "submitted": "સબમિટ કર્યું"
+  },
+  "extracted": {
+    "to": "થી"
   }
 }

@@ -249,5 +249,32 @@
     "noStudentData": "କୌଣସି ଛାତ୍ର ପଞ୍ଜିକରଣ ତଥ୍ୟ ଉପଲବ୍ଧ ନାହିଁ.",
     "noEnrollmentMethods": "କୌଣସି ପଞ୍ଜିକରଣ ପଦ୍ଧତି ବ୍ୟବସ୍ଥାପିତ ହୋଇନାହିଁ.",
     "unknownMethod": "ଅଜଣା ପଦ୍ଧତି"
+  },
+  "extracted": {
+    "pdf": "PDF",
+    "download_course_summary_report_pdf": "କୋର୍ସ ସାରାଂଶ ରିପୋର୍ଟ PDF ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+    "total_enrolled": "ମୋଟ ଭର୍ତ୍ତି",
+    "active_students": "ସକ୍ରିୟ ଛାତ୍ରଛାତ୍ରୀ",
+    "completed_students": "ସମ୍ପୂର୍ଣ୍ଣ କରିଥିବା ଛାତ୍ରଛାତ୍ରୀ",
+    "average_progress": "ମଧ୍ୟମ ପ୍ରଗତି",
+    "progress_distribution": "ପ୍ରଗତି ବିତରଣ",
+    "student_status_breakdown": "ଛାତ୍ରଛାତ୍ରୀ ସ୍ଥିତି ବିଭାଜନ",
+    "completed_course": "ସମ୍ପୂର୍ଣ୍ଣ କୋର୍ସ",
+    "in_progress": "ଚାଲିଛି",
+    "not_started_yet": "ଏପର୍ଯ୍ୟନ୍ତ ଆରମ୍ଭ ହୋଇନି",
+    "unable_to_load_course_summary": "କୋର୍ସ ସାରାଂଶ ଲୋଡ୍ କରିହେଲା ନାହିଁ",
+    "course_summary_report": "କୋର୍ସ ସାରାଂଶ ରିପୋର୍ଟ",
+    "loading_courses": "କୋର୍ସ ଲୋଡ୍ ହେଉଛି...",
+    "no_courses_available": "କୌଣସି କୋର୍ସ ଉପଲବ୍ଧ ନାହିଁ",
+    "generating_pdf": "PDF ତିଆରି ହେଉଛି...",
+    "comprehensive_performance_progress_distr": "ଆପଣଙ୍କର କୋର୍ସ ପାଇଁ ପ୍ରଦର୍ଶନ, ପ୍ରଗତି ବିତରଣ, ଏବଂ ନାମଲେଖା ପରିମାପକର ସମ୍ପୂର୍ଣ୍ଣ ସମୀକ୍ଷା।",
+    "download_pdf": "PDF ଡାଉନ୍ଲୋଡ୍ କରନ୍ତୁ",
+    "visible": "ଦୃଶ୍ୟମାନ",
+    "hidden": "ଲୁଚିଥିବା",
+    "course_name": "କୋର୍ସ ନାମ",
+    "description": "ବର୍ଣ୍ଣନା",
+    "no_enrolled_students_yet": "ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଭର୍ତ୍ତି ଛାତ୍ର ନାହାନ୍ତି",
+    "finished": "ଶେଷ ହେଲା",
+    "learner_count_comparison": "ଶିକ୍ଷାର୍ଥୀ ସଂଖ୍ୟା ତୁଳନା"
   }
 }

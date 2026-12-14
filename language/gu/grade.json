@@ -224,5 +224,18 @@
     "due": "ડ્યૂ",
     "na": "N/A",
     "of": "નો"
+  },
+  "extracted": {
+    "gradebook": "ગ્રેડબુક",
+    "view_assignment_reports": "અસાઇનમેન્ટ રિપોર્ટ્સ જુઓ",
+    "view_quiz_reports": "ક્વિઝ રિપોર્ટ્સ જુઓ",
+    "view_rubric_report": "રુબ્રિક રિપોર્ટ જુઓ",
+    "this_assignment_has_a_rubric_added": "આ અસાઇનમેન્ટમાં રુબ્રિક ઉમેરાઈ છે",
+    "quizzes_are_auto_graded": "ક્વિઝ આપમેળે ગ્રેડ થાય છે",
+    "edit_grade": "ગ્રેડ સંપાદિત કરો",
+    "rubric": "રુબ્રિક",
+    "auto_graded": "આપમેળે ગ્રેડ થયેલું",
+    "search_results": "શોધ પરિણામો",
+    "no_students_found": "કોઈ વિદ્યાર્થીઓ મળ્યા નથી."
   }
 }

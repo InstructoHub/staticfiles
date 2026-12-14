@@ -388,7 +388,8 @@
       "availabilityAfterDue": "सबमिशन स्वीकार करने की शुरुआत ड्यू डेट से पहले होनी चाहिए।",
       "dueDateRequired": "कृपया एक वैध ड्यू डेट दर्ज करें।",
       "dueDateInPast": "ड्यू डेट अतीत की तारीख नहीं हो सकती।",
-      "dueDateBeforeAllowFrom": "ड्यू डेट सबमिशन अनुमति शुरू होने की तारीख के बाद होनी चाहिए।"
+      "dueDateBeforeAllowFrom": "ड्यू डेट सबमिशन अनुमति शुरू होने की तारीख के बाद होनी चाहिए।",
+      "additionalFileTypeNotAllowed": "यह फ़ाइल टाइप अलाउड नहीं है"
     }
   },
   "rubric": {
@@ -931,5 +932,12 @@
     "graded": "ग्रेडेड",
     "notGraded": "नॉट ग्रेडेड",
     "openGrading": "ग्रेडिंग खोलें"
+  },
+  "status": {
+    "graded": "ग्रेडेड",
+    "submitted": "सबमिटेड"
+  },
+  "extracted": {
+    "to": "टू"
   }
 }

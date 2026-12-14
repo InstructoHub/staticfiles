@@ -94,5 +94,27 @@
     "activeDaysLabel": "অ্যাকটিভ দিন",
     "lastActivityTypeLabel": "টাইপ",
     "activeDays": "অ্যাকটিভ দিন"
+  },
+  "extracted": {
+    "assignment": "অ্যাসাইনমেন্ট",
+    "quiz": "কুইজ",
+    "passed": "পাস",
+    "attempted": "চেষ্টা করা হয়েছে",
+    "pending": "মুলতুবি",
+    "not_graded": "গ্রেড করা হয়নি",
+    "course_progress": "কোর্সের অগ্রগতি",
+    "time_on_course": "কোর্সে সময়",
+    "active_days": "সক্রিয় দিন",
+    "activity_completion": "কার্যক্রম সম্পন্ন",
+    "avg_quiz_score": "গড় কুইজ স্কোর",
+    "forum_posts": "ফোরাম পোস্ট",
+    "avg_session": "গড় সেশন",
+    "graded_assignments": "মূল্যায়িত অ্যাসাইনমেন্ট",
+    "page_2_of_2": "পৃষ্ঠা ২ এর ২",
+    "activity": "কার্যক্রম",
+    "type": "টাইপ",
+    "score": "স্কোর",
+    "status": "স্ট্যাটাস",
+    "no_gradable_activities_found": "গ্রেড করার মতো কোনো অ্যাক্টিভিটি পাওয়া যায়নি।"
   }
 }

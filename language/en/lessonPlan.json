@@ -45,5 +45,29 @@
   "templateT1": {
     "error": "Error",
     "templateNotFound": "Template \"{{templateId}}\" was not found."
+  },
+  "extracted": {
+    "preview_template": "Preview Template",
+    "close_and_refresh": "Close and refresh",
+    "e_g_45_mins": "e.g., 45 mins",
+    "teacher_s_name": "Teacher's Name",
+    "topic": "Topic",
+    "class": "Class",
+    "subject": "Subject",
+    "date": "Date",
+    "duration": "Duration",
+    "concept_identified": "Concept Identified",
+    "teaching_points": "Teaching Points",
+    "subject_skills": "Subject Skills",
+    "life_skills": "Life Skills",
+    "board_values": "Board Values",
+    "integration": "Integration",
+    "no_content_added": "No content added",
+    "procedure_methods": "Procedure Methods",
+    "check_previous_knowledge": "Check Previous Knowledge",
+    "introduction_motivation": "Introduction / Motivation",
+    "content": "Content",
+    "actions": "Actions",
+    "template_preview": "Template Preview"
   }
 }

@@ -196,7 +196,9 @@
     "contrastWarningPairsLabel": "চেক করুন:",
     "invalidColor": "একটি বৈধ হেক্স রং লিখুন (উদাহরণ: #1B3942)",
     "invalidColorShort": "অবৈধ রং মান",
-    "invalidColorsApplyBlocked": "থিম প্রয়োগ করার আগে অবৈধ বা খালি রং মান ঠিক করুন"
+    "invalidColorsApplyBlocked": "থিম প্রয়োগ করার আগে অবৈধ বা খালি রং মান ঠিক করুন",
+    "enterValidName": "অনুগ্রহ করে একটি সঠিক থিমের নাম দিন",
+    "errorLoadingTheme": "থিম লোড করতে সমস্যা হয়েছে"
   },
   "upload": {
     "dragDrop": "আপনার ইমেজ এখানে ড্র্যাগ এবং ড্রপ করুন অথবা ব্রাউজ করতে ক্লিক করুন",
@@ -273,5 +275,26 @@
     "showBar": "প্রিভিউ বার দেখান",
     "showBarAction": "দেখান",
     "dragHandle": "সরাতে টানুন"
+  },
+  "extracted": {
+    "copy_color_code": "কালার কোড কপি করুন",
+    "ai_theme_creator": "এআই থিম ক্রিয়েটর",
+    "search_colors_by_name": "নাম দিয়ে কালার খুঁজুন...",
+    "back": "পেছনে",
+    "save_apply": "Save & Apply",
+    "select_your_color_palette": "আপনার কালার প্যালেট বাছুন",
+    "add_another_color": "আরও একটি রং যোগ করুন",
+    "light": "হালকা",
+    "dark": "গাঢ়",
+    "all_categories": "সব বিভাগ",
+    "no_colors_match_your_search": "আপনার খোঁজের সাথে কোনো রং মেলে না",
+    "try_adjusting_your_filters_or_search_que": "আপনার ফিল্টার বা সার্চ কুয়েরি একটু বদলে দেখুন",
+    "back_to_themes_gallery": "থিম গ্যালারিতে ফিরে যান",
+    "site_name": "সাইটের নাম",
+    "px": "px",
+    "close": "বন্ধ করুন",
+    "inspect_colors_on_hover": "হোভারে রং দেখুন",
+    "element_colors": "এলিমেন্ট রং",
+    "stop_inspect": "ইনস্পেক্ট বন্ধ করুন"
   }
 }

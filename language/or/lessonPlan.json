@@ -45,5 +45,29 @@
   "templateT1": {
     "error": "ତ୍ରୁଟି",
     "templateNotFound": "ଟେମ୍ପଲେଟ୍ \"{{templateId}}\" ମିଳିଲା ନାହିଁ"
+  },
+  "extracted": {
+    "introduction_motivation": "Introduction / Motivation",
+    "preview_template": "ପୂର୍ବଦର୍ଶନ ଟେମ୍ପ୍ଲେଟ୍",
+    "close_and_refresh": "ବନ୍ଦ କରି ରିଫ୍ରେଶ କରନ୍ତୁ",
+    "e_g_45_mins": "ଯେମିତି, ୪୫ ମିନିଟ୍",
+    "teacher_s_name": "ଶିକ୍ଷକଙ୍କ ନାମ",
+    "topic": "ବିଷୟ",
+    "class": "ଶ୍ରେଣୀ",
+    "subject": "ବିଷୟ",
+    "date": "ତାରିଖ",
+    "duration": "ଅବଧି",
+    "concept_identified": "ଚିହ୍ନଟ ଧାରଣା",
+    "teaching_points": "ଶିକ୍ଷଣ ବିନ୍ଦୁ",
+    "subject_skills": "ବିଷୟ କୌଶଳ",
+    "life_skills": "ଜୀବନ କୌଶଳ",
+    "board_values": "ବୋର୍ଡ ମୂଲ୍ୟବୋଧ",
+    "integration": "ସମନ୍ୱୟ",
+    "no_content_added": "କୌଣସି ବିଷୟବସ୍ତୁ ଯୋଡ଼ାଯାଇନି",
+    "procedure_methods": "ପ୍ରକ୍ରିୟା ପଦ୍ଧତି",
+    "check_previous_knowledge": "ପୂର୍ବ ଜ୍ଞାନ ଯାଞ୍ଚ କରନ୍ତୁ",
+    "content": "ବିଷୟବସ୍ତୁ",
+    "actions": "କାର୍ଯ୍ୟ",
+    "template_preview": "ଟେମ୍ପ୍ଲେଟ୍ ପୂର୍ବଦର୍ଶନ"
   }
 }

@@ -130,6 +130,36 @@
     "refresh": "ରିଫ୍ରେଶ୍",
     "configure_heavy": "ଭାରୀ କାର୍ଯ୍ୟ ମୋଡେଲ୍ କନଫିଗରେସନ୍",
     "configure_light": "ଲାହାଣ କାର୍ଯ୍ୟ ମୋଡେଲ୍ କନଫିଗରେସନ୍",
-    "configure_embedding": "ଏମ୍ବେଡିଂ ମୋଡେଲ୍ କନଫିଗରେସନ୍"
+    "configure_embedding": "ଏମ୍ବେଡିଂ ମୋଡେଲ୍ କନଫିଗରେସନ୍",
+    "edit_model": "ମୋଡେଲ୍ ସମ୍ପାଦନ କରନ୍ତୁ",
+    "set_up_model": "ମୋଡେଲ୍ ସେଟ୍ ଅପ୍ କରନ୍ତୁ",
+    "status": "ସ୍ଥିତି:",
+    "configured": "ସେଟ୍ କରାଯାଇଛି",
+    "not_configured": "ସେଟ୍ କରାଯାଇନି",
+    "not_configured_hint": "'Set Up Model' କୁ କ୍ଲିକ୍ କରି ଗୋଟିଏ ପ୍ରଭାଇଡର୍ ଦିଅନ୍ତୁ.",
+    "last_updated": "ଶେଷ ଅଦ୍ୟତନ:",
+    "cancel": "ବାତିଲ୍",
+    "save": "Save",
+    "close": "ବନ୍ଦ କରନ୍ତୁ",
+    "reset": "ପୁନସ୍ଥାପନ କରନ୍ତୁ",
+    "resetting": "ପୁନସ୍ଥାପନ କରାଯାଉଛି...",
+    "reset_success": "ଏଆଇ କନଫିଗରେସନ୍ ସଫଳତାର ସହିତ ପୁନଃସେଟ୍ ହୋଇଛି।",
+    "reset_error": "ଏଆଇ ବିନ୍ୟାସ ପୁନସ୍ଥାପନ କରିପାରିଲା ନାହିଁ",
+    "reset_confirm_title": "ଏଆଇ ବିନ୍ୟାସ ପୁନସ୍ଥାପନ କରିବେ?",
+    "reset_confirm_message": "ଏଥିପାଇଁ ଏଆଇ ମଡେଲ୍ ସେଟିଙ୍ଗ୍‌ସ ଡିଫଲ୍ଟକୁ ଫେରିଯିବ। ପରେ ଆପଣ ଏଗୁଡ଼ିକୁ ପୁଣିଥରେ କନଫିଗର୍ କରିପାରିବେ।"
+  },
+  "extracted": {
+    "close": "ବନ୍ଦ କରନ୍ତୁ",
+    "openai": "OpenAI",
+    "openai_compatible": "OpenAI ସହ ସୁସଙ୍ଗତ",
+    "anthropic": "Anthropic",
+    "google": "Google",
+    "deepseek": "DeepSeek",
+    "qwen": "Qwen",
+    "daily_usage": "ଦୈନିକ ବ୍ୟବହାର",
+    "monthly_usage": "ମାସିକ ବ୍ୟବହାର",
+    "yearly_usage": "ବାର୍ଷିକ ବ୍ୟବହାର",
+    "user_activity": "ବ୍ୟବହାରକାରୀ କାର୍ୟକଳାପ",
+    "all_roles": "ସମସ୍ତ ଭୂମିକା"
   }
 }
