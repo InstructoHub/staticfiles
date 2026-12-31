@@ -30,7 +30,9 @@
       "displayNameRequired": "ਡਿਸਪਲੇ ਨੇਮ ਲਾਜ਼ਮੀ ਹੈ",
       "displayNameMinLength": "ਡਿਸਪਲੇ ਨੇਮ ਘੱਟੋ-ਘੱਟ 2 ਅੱਖਰਾਂ ਦਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ",
       "displayNameMaxLength": "ਡਿਸਪਲੇ ਨੇਮ 255 ਅੱਖਰਾਂ ਤੋਂ ਵੱਧ ਨਹੀਂ ਹੋਣਾ ਚਾਹੀਦਾ"
-    }
+    },
+    "noTemplateSelectedTitle": "ਕੋਈ ਈਮੇਲ ਟੈਂਪਲੇਟ ਨਹੀਂ ਚੁਣਿਆ ਗਿਆ",
+    "noTemplateSelectedDescription": "ਈਮੇਲ ਟੈਂਪਲੇਟਾਂ ਵਿੱਚੋਂ ਇੱਕ ਟੈਂਪਲੇਟ ਚੁਣੋ ਤਾਂ ਕਿ ਇਸ ਦਾ ਸਬਜੈਕਟ ਅਤੇ ਬਾਡੀ ਕੰਫੀਗਰ ਕਰ ਸਕੋ।"
   },
   "emailTemplates": {
     "noTemplatesFound": "ਕੋਈ ਈਮੇਲ ਟੈਂਪਲੇਟ ਨਹੀਂ ਮਿਲਿਆ",
@@ -75,7 +77,8 @@
         "leftMenu": "ਖੱਬਾ ਸਾਈਡ ਬਾਰ",
         "course": "ਕੋਰਸ ਪੇਜ",
         "courseMain": "ਕੋਰਸ ਮੁੱਖ ਸਮੱਗਰੀ",
-        "courseRightbar": "ਕੋਰਸ ਸੱਜਾ ਬਾਰ"
+        "courseRightbar": "ਕੋਰਸ ਸੱਜਾ ਬਾਰ",
+        "academicManagement": "ਅਕੈਡਮਿਕ ਮੈਨੇਜਮੈਂਟ"
       },
       "createButton": "ਮੋਡਿਊਲ ਬਣਾਓ",
       "creatingButton": "ਬਣਾਇਆ ਜਾ ਰਿਹਾ ਹੈ...",
@@ -307,7 +310,8 @@
       "noreplyDisplayNameRequired": "No-reply ਡਿਸਪਲੇ ਨੇਮ ਲਾਜ਼ਮੀ ਹੈ",
       "noreplyDisplayNameMinLength": "ਡਿਸਪਲੇ ਨੇਮ ਘੱਟੋ-ਘੱਟ 2 ਅੱਖਰਾਂ ਦਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ",
       "noreplyDisplayNameMaxLength": "ਡਿਸਪਲੇ ਨੇਮ 255 ਅੱਖਰਾਂ ਤੋਂ ਵੱਧ ਨਹੀਂ ਹੋਣਾ ਚਾਹੀਦਾ"
-    }
+    },
+    "hostFormatHint": "host:port ਜਾਂ host:port,host2:port2 ਵਰਤੋ"
   },
   "selfRegistration": {
     "toasts": {

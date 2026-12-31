@@ -40,7 +40,8 @@
     "previewAndPrint": "Preview & Print",
     "printLessonPlan": "Print Lesson Plan",
     "print": "Print",
-    "backToEdit": "Back to Edit"
+    "backToEdit": "Back to Edit",
+    "activityDate": "Activity date"
   },
   "templateT1": {
     "error": "Error",

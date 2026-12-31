@@ -139,7 +139,7 @@
     "not_configured_hint": "'మోడల్ సెట్ చేయండి' నొక్కి ప్రొవైడర్‌ను ఎంచుకోండి.",
     "last_updated": "చివరి అప్‌డేట్:",
     "cancel": "రద్దు",
-    "save": "Save",
+    "save": "సేవ్",
     "close": "మూసేయి",
     "reset": "రీసెట్",
     "resetting": "రీసెట్ అవుతోంది...",
@@ -151,7 +151,7 @@
   "extracted": {
     "close": "మూసేయి",
     "openai": "OpenAI",
-    "openai_compatible": "OpenAI Compatible",
+    "openai_compatible": "OpenAI కంపాటిబుల్",
     "anthropic": "అాంత్రోపిక్",
     "google": "గూగుల్",
     "deepseek": "డీప్‌సీక్",

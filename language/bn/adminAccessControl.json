@@ -30,7 +30,9 @@
       "displayNameRequired": "প্রেরকের প্রদর্শন নাম প্রয়োজন",
       "displayNameMinLength": "প্রেরকের প্রদর্শন নাম অন্তত 2 অক্ষর হতে হবে",
       "displayNameMaxLength": "প্রেরকের প্রদর্শন নাম 255 অক্ষর অতিক্রম করা উচিত নয়"
-    }
+    },
+    "noTemplateSelectedTitle": "কোনো ইমেইল টেমপ্লেট সিলেক্ট করা হয়নি",
+    "noTemplateSelectedDescription": "ইমেইল টেমপ্লেট থেকে একটি টেমপ্লেট নির্বাচন করুন যাতে এর সাবজেক্ট এবং বডি কনফিগার করতে পারেন।"
   },
   "emailTemplates": {
     "noTemplatesFound": "কোন ইমেইল টেমপ্লেট পাওয়া যায়নি",
@@ -75,7 +77,8 @@
         "leftMenu": "বাম পাশের সাইডবার",
         "course": "কোর্স পেজ",
         "courseMain": "কোর্সের মূল কনটেন্ট",
-        "courseRightbar": "কোর্সের রাইট বার"
+        "courseRightbar": "কোর্সের রাইট বার",
+        "academicManagement": "একাডেমিক ম্যানেজমেন্ট"
       },
       "createButton": "মডিউল তৈরি করুন",
       "creatingButton": "তৈরি হচ্ছে...",
@@ -307,7 +310,8 @@
       "noreplyDisplayNameRequired": "নো-রিপ্লাই ডিসপ্লে নাম প্রয়োজন",
       "noreplyDisplayNameMinLength": "নো-রিপ্লাই ডিসপ্লে নাম কমপক্ষে 2 অক্ষর হতে হবে",
       "noreplyDisplayNameMaxLength": "নো-রিপ্লাই ডিসপ্লে নাম 255 অক্ষরের বেশি হতে পারবে না"
-    }
+    },
+    "hostFormatHint": "host:port অথবা host:port,host2:port2 ব্যবহার করুন"
   },
   "selfRegistration": {
     "toasts": {

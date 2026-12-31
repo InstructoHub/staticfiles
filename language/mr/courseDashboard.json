@@ -768,7 +768,8 @@
       "passingGrade": "उत्तीर्ण ग्रेड (%)",
       "additionalFile": "अतिरिक्त फाइल",
       "additionalFileDescription": "या असाइनमेंटसाठी संदर्भ सामग्री किंवा अतिरिक्त संसाधन अपलोड करा",
-      "currentFile": "वर्तमान फाइल"
+      "currentFile": "वर्तमान फाइल",
+      "noSubmissionHint": "जर काहीही निवडले नाही, तर ते No submission असाइनमेंट असेल."
     },
     "placeholders": {
       "name": "असाइनमेंट नाव प्रविष्ट करा",
@@ -1111,7 +1112,8 @@
       "description": "पहिला रुब्रिक टेम्पलेट क्रिएट करून सुरुवात करा.",
       "createButton": "टेम्पलेट क्रिएट करा"
     },
-    "deleteConfirm": "या असाइनमेंटसाठी सध्या रुब्रिक आहे. स्कोर-आधारित ग्रेडिंगवर स्विच केल्यास रुब्रिक डिलीट होईल. तुम्हाला पुढे जायचं आहे का?"
+    "deleteConfirm": "या असाइनमेंटसाठी सध्या रुब्रिक आहे. स्कोर-आधारित ग्रेडिंगवर स्विच केल्यास रुब्रिक डिलीट होईल. तुम्हाला पुढे जायचं आहे का?",
+    "saveAsTemplate": "टेम्पलेट म्हणून Save करा"
   },
   "notificationsModal": {
     "sidebarTitle": "विभाग",
@@ -1351,5 +1353,14 @@
     "magicmarks": "magicmarks",
     "download": "Download",
     "no_activity": "कोणतीही activity नाही..."
+  },
+  "chatbot": {
+    "suggestionHelp": "मला हा अभ्यासक्रम समजून घ्यायला मदत करा",
+    "suggestionSummary": "महत्वाचे विषय थोडक्यात सांगा",
+    "suggestionPractice": "मला सराव प्रश्न द्या",
+    "practiceEmpty": "अजून कोणतेही सराव प्रश्न उपलब्ध नाहीत.",
+    "readAloud": "मोठ्याने वाचा",
+    "pauseSpeech": "थांबा",
+    "loadingSpeech": "लोड होत आहे"
   }
 }

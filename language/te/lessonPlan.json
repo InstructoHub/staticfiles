@@ -40,7 +40,8 @@
     "previewAndPrint": "ప్రీవ్యూ & ప్రింట్",
     "printLessonPlan": "లెసన్ ప్లాన్ ప్రింట్ చేయండి",
     "print": "ప్రింట్",
-    "backToEdit": "ఎడిట్‌కి తిరిగి వెళ్లండి"
+    "backToEdit": "ఎడిట్‌కి తిరిగి వెళ్లండి",
+    "activityDate": "కార్యకలాప తేదీ"
   },
   "templateT1": {
     "error": "ఎర్రర్",

@@ -66,7 +66,10 @@
     "student": "ಸ್ಟೂಡೆಂಟ್",
     "closeNavigationMenu": "ನ್ಯಾವಿಗೇಶನ್ ಮೆನು ಮುಚ್ಚಿ",
     "mainMenu": "ಮುಖ್ಯ ಮೆನು",
-    "badges": "ಬ್ಯಾಡ್ಜ್‌ಗಳು"
+    "badges": "ಬ್ಯಾಡ್ಜ್‌ಗಳು",
+    "academicManagement": "ಶೈಕ್ಷಣಿಕ ನಿರ್ವಹಣೆ",
+    "cohorts": "ಬ್ಯಾಚ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಿ",
+    "rubrics": "ರೂಬ್ರಿಕ್ಸ್"
   },
   "status": {
     "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
@@ -270,7 +273,16 @@
     },
     "inputLanguage": "ಇನ್‌ಪುಟ್ ಭಾಷೆ",
     "responseLanguage": "ಪ್ರತಿಕ್ರಿಯೆ ಭಾಷೆ",
-    "openSidebar": "ಚಾಟ್ ಮೆನು ತೆರೆಯಿರಿ"
+    "openSidebar": "ಚಾಟ್ ಮೆನು ತೆರೆಯಿರಿ",
+    "startVoiceInput": "ಧ್ವನಿ ಇನ್‌ಪುಟ್ ಆರಂಭಿಸಿ",
+    "stopVoiceInput": "ಧ್ವನಿ ಇನ್‌ಪುಟ್ ನಿಲ್ಲಿಸಿ",
+    "voiceInputUnsupported": "ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಧ್ವನಿ ಇನ್‌ಪುಟ್ ಬೆಂಬಲಿತ ಅಲ್ಲ",
+    "voiceInputDenied": "ಧ್ವನಿ ಇನ್‌ಪುಟ್‌ಗೆ ಮೈಕ್ರೋಫೋನ್ ಅನುಮತಿ ಬೇಕು",
+    "newChat": "ಹೊಸ ಚಾಟ್",
+    "readAloud": "ಜೋರಾಗಿ ಓದಿ",
+    "pauseSpeech": "Pause",
+    "practiceEmpty": "ಇನ್ನೂ ಅಭ್ಯಾಸ ಪ್ರಶ್ನೆಗಳು ಲಭ್ಯವಿಲ್ಲ.",
+    "expand": "ವಿಸ್ತರಿಸಿ"
   },
   "statistics": {
     "overview": "ಊಹ",

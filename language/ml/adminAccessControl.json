@@ -30,7 +30,9 @@
       "displayNameRequired": "സെൻഡർ ഡിസ്‌പ്ലേ നെയിം ആവശ്യമാണ്",
       "displayNameMinLength": "സെൻഡർ ഡിസ്‌പ്ലേ നെയിം കുറഞ്ഞത് 2 കരാക്ടർ ഉണ്ടായിരിക്കണം",
       "displayNameMaxLength": "സെൻഡർ ഡിസ്‌പ്ലേ നെയിം 255 കരാക്ടർ കവിയരുത്"
-    }
+    },
+    "noTemplateSelectedTitle": "ഒരു ഇമെയിൽ ടെംപ്ലേറ്റും തെരഞ്ഞെടുത്തിട്ടില്ല",
+    "noTemplateSelectedDescription": "വിഷയവും ഉള്ളടക്കവും കൺഫിഗർ ചെയ്യാൻ ഇമെയിൽ ടെംപ്ലേറ്റുകളിൽ നിന്ന് ഒരു ടെംപ്ലേറ്റ് തിരഞ്ഞെടുക്കുക."
   },
   "emailTemplates": {
     "noTemplatesFound": "ഇമെയിൽ ടെംപ്ലേറ്റുകൾ കണ്ടെത്തിയില്ല",
@@ -75,7 +77,8 @@
         "leftMenu": "ഇടത് സൈഡ്‌ബാർ",
         "course": "കോഴ്‌സ് പേജ്",
         "courseMain": "കോഴ്‌സിന്റെ പ്രധാന ഉള്ളടക്കം",
-        "courseRightbar": "കോഴ്‌സ് റൈറ്റ് ബാർ"
+        "courseRightbar": "കോഴ്‌സ് റൈറ്റ് ബാർ",
+        "academicManagement": "അക്കാദമിക് മാനേജ്മെന്റ്"
       },
       "createButton": "മൊഡ്യൂൾ സൃഷ്ടിക്കുക",
       "creatingButton": "സൃഷ്ടിക്കുന്നു...",
@@ -226,7 +229,8 @@
     "noreplyEmailHelpText": "ഈ ഇമെയിൽ എല്ലാ ഓട്ടോമേറ്റഡ് അറിയിപ്പുകൾക്കായി 'ഫ്രം' വിലാസമായി ഉപയോഗിക്കും.",
     "noreplyDisplayNameLabel": "നോ-റിപ്ലൈ പ്രദർശന നാമം *",
     "noreplyDisplayNamePlaceholder": "ഉദാഹരണം: ഇൻസ്ട്രക്ടോഹബ് അറിയിപ്പുകൾ",
-    "noreplyDisplayNameHelpText": "അയച്ചവനായി കാണിക്കുന്ന പ്രദർശന നാമം"
+    "noreplyDisplayNameHelpText": "അയച്ചവനായി കാണിക്കുന്ന പ്രദർശന നാമം",
+    "hostFormatHint": "host:port അല്ലെങ്കിൽ host:port,host2:port2 ഉപയോഗിക്കുക"
   },
   "selfRegistration": {
     "toasts": {

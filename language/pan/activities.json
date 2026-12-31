@@ -425,7 +425,8 @@
       "saveBeforeImport": "CSV ਤੋਂ ਆਯਾਤ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣਾ ਮੌਜੂਦਾ ਪ੍ਰਸ਼ਨ ਸੇਵ ਕਰੋ.",
       "parseError": "CSV ਨੂੰ ਪਾਰਸ ਕਰਨ ਵਿੱਚ ਅਸਫਲ: {{error}}",
       "readError": "CSV ਫਾਇਲ ਪੜ੍ਹਨ ਵਿੱਚ ਅਸਫਲ: {{error}}"
-    }
+    },
+    "dragToReorder": "ਕ੍ਰਮ ਬਦਲਣ ਲਈ ਖਿੱਚੋ"
   },
   "scorm": {
     "title": "SCORM ਪੈਕੇਜ",

@@ -30,7 +30,9 @@
       "displayNameRequired": "प्रेषक प्रदर्शन नाव आवश्यक आहे",
       "displayNameMinLength": "प्रेषक प्रदर्शन नाव किमान 2 अक्षर असणे आवश्यक आहे",
       "displayNameMaxLength": "प्रेषक प्रदर्शन नाव 255 अक्षरांपेक्षा जास्त असू शकत नाही"
-    }
+    },
+    "noTemplateSelectedTitle": "कोणतेही ईमेल टेम्पलेट निवडलेले नाही",
+    "noTemplateSelectedDescription": "त्याचा विषय आणि मजकूर कॉन्फिगर करण्यासाठी ईमेल टेम्पलेट्समधून एक टेम्पलेट निवडा."
   },
   "emailTemplates": {
     "noTemplatesFound": "कोणतेही ईमेल टेम्पलेट्स सापडले नाहीत",
@@ -75,7 +77,8 @@
         "leftMenu": "डावीकडची साइडबार",
         "course": "कोर्स पेज",
         "courseMain": "कोर्स मुख्य मजकूर",
-        "courseRightbar": "कोर्स उजवीकडची बार"
+        "courseRightbar": "कोर्स उजवीकडची बार",
+        "academicManagement": "अकॅडमिक मॅनेजमेंट"
       },
       "createButton": "मॉड्यूल तयार करा",
       "creatingButton": "तयार करत आहे...",
@@ -307,7 +310,8 @@
       "noreplyDisplayNameRequired": "कोणतीही उत्तरे प्रदर्शन नाव आवश्यक आहे",
       "noreplyDisplayNameMinLength": "कोणतीही उत्तरे प्रदर्शन नाव किमान 2 अक्षर असणे आवश्यक आहे",
       "noreplyDisplayNameMaxLength": "कोणतीही उत्तरे प्रदर्शन नाव 255 अक्षरांपेक्षा जास्त असू शकत नाही"
-    }
+    },
+    "hostFormatHint": "host:port किंवा host:port,host2:port2 वापरा"
   },
   "selfRegistration": {
     "toasts": {

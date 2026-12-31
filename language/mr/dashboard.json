@@ -154,7 +154,8 @@
       "notSubmitted": "सबमिट न केलेले",
       "awaitingGrade": "ग्रेडची प्रतीक्षा",
       "graded": "ग्रेड केले",
-      "grade": "ग्रेड"
+      "grade": "ग्रेड",
+      "noDueDate": "ड्यू डेट नाही"
     },
     "emptyStates": {
       "quizzes": "कोणतीही आसन्न क्विज नाहीत",

@@ -66,7 +66,10 @@
     "student": "સ્ટુડન્ટ",
     "closeNavigationMenu": "નેવિગેશન મેનુ બંધ કરો",
     "mainMenu": "મુખ્ય મેનુ",
-    "badges": "બેજેસ"
+    "badges": "બેજેસ",
+    "academicManagement": "શૈક્ષણિક મેનેજમેન્ટ",
+    "cohorts": "બૅચેસ મેનેજ કરો",
+    "rubrics": "રુબ્રિક્સ"
   },
   "status": {
     "loading": "લોડ થઈ રહ્યું છે...",
@@ -255,7 +258,16 @@
     },
     "inputLanguage": "ઇનપુટ ભાષા",
     "responseLanguage": "રિસ્પોન્સ ભાષા",
-    "openSidebar": "ચેટ મેનુ ખોલો"
+    "openSidebar": "ચેટ મેનુ ખોલો",
+    "startVoiceInput": "વોઇસ ઇનપુટ શરૂ કરો",
+    "stopVoiceInput": "વોઇસ ઇનપુટ બંધ કરો",
+    "voiceInputUnsupported": "આ બ્રાઉઝરમાં વોઇસ ઇનપુટ સપોર્ટેડ નથી",
+    "voiceInputDenied": "વોઇસ ઇનપુટ માટે માઇક્રોફોન પરમિશન જોઈએ",
+    "newChat": "નવું ચેટ",
+    "readAloud": "જોરથી વાંચો",
+    "pauseSpeech": "પોઝ",
+    "practiceEmpty": "હજુ કોઈ પ્રેક્ટિસ પ્રશ્નો ઉપલબ્ધ નથી.",
+    "expand": "વિસ્તારો"
   },
   "statistics": {
     "overview": "ઓવરવ્યૂ",

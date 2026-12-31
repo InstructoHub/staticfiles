@@ -425,7 +425,8 @@
       "saveBeforeImport": "Save your current question before importing from CSV.",
       "parseError": "Failed to parse CSV: {{error}}",
       "readError": "Failed to read CSV file: {{error}}"
-    }
+    },
+    "dragToReorder": "Drag to reorder"
   },
   "scorm": {
     "title": "SCORM Package",

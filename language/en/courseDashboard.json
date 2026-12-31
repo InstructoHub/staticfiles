@@ -794,6 +794,7 @@
       "availability": "Availability",
       "dueDate": "Due Date",
       "submissionType": "Submission Type",
+      "noSubmissionHint": "If none is selected, it will be a No submission assignment.",
       "maximumGrade": "Maximum Grade",
       "passingGrade": "Passing Grade (%)",
       "additionalFile": "Additional File",
@@ -1141,7 +1142,8 @@
       "parseError": "Failed to parse CSV: {{error}}",
       "readError": "Failed to read CSV file: {{error}}"
     },
-    "duplicateTemplate": "Duplicate Template"
+    "duplicateTemplate": "Duplicate Template",
+    "saveAsTemplate": "Save As Template"
   },
   "notificationsModal": {
     "sidebarTitle": "Categories",
@@ -1351,5 +1353,14 @@
     "magicmarks": "magicmarks",
     "download": "Download",
     "no_activity": "No Activity..."
+  },
+  "chatbot": {
+    "suggestionHelp": "Help me understand this course",
+    "suggestionSummary": "Summarize the key topics",
+    "suggestionPractice": "Give me practice questions",
+    "practiceEmpty": "No practice questions are available yet.",
+    "readAloud": "Read aloud",
+    "pauseSpeech": "Pause",
+    "loadingSpeech": "Loading"
   }
 }

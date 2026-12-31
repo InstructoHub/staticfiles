@@ -149,7 +149,8 @@
     "deleteSuccess": "{{count}} ਮਾਡਿਊਲ(ਜ਼) ਸਫਲਤਾਪੂਰਵਕ ਮਿਟਾਏ ਗਏ",
     "deleteError": "ਮੌਡਿਊਲ ਡਿਲੀਟ ਕਰਨ ਵਿੱਚ ਅਸਫਲ ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
     "expandModule": "ਮੋਡੀਊਲ ਵਧਾਓ",
-    "collapseModule": "ਮੋਡੀਊਲ ਘਟਾਓ"
+    "collapseModule": "ਮੋਡੀਊਲ ਘਟਾਓ",
+    "deleteActivity": "ਐਕਟਿਵਿਟੀ ਮਿਟਾਓ"
   },
   "badges": {
     "selectedTab": "Selected ({{count}})",

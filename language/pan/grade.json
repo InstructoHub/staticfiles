@@ -36,7 +36,8 @@
       "filterAssignment": "ਫਿਲਟਰ ਕਰੋ...",
       "filterByType": "ਕਿਸਮ ਦੁਆਰਾ ਫਿਲਟਰ ਕਰੋ",
       "all": "ਸਾਰੇ",
-      "title": "ਗਰੇਡ ਪ੍ਰਬੰਧਨ ਡੈਸ਼ਬੋਰਡ"
+      "title": "ਗਰੇਡ ਪ੍ਰਬੰਧਨ ਡੈਸ਼ਬੋਰਡ",
+      "viewGradeTable": "ਗਰੇਡ ਟੇਬਲ ਵੇਖੋ"
     },
     "overview": {
       "requiresAttention": "ਧਿਆਨ ਦੀ ਲੋੜ ਹੈ",
@@ -50,7 +51,11 @@
       "totalStudents": "ਕੁੱਲ ਵਿਦਿਆਰਥੀ",
       "classAverage": "ਕਲਾਸ ਦਾ ਔਸਤ",
       "allCaughtUp": "ਸਾਰੇ ਪੂਰੇ ਹੋ ਗਏ!",
-      "noPendingSubmissions": "ਗਰੇਡ ਕਰਨ ਲਈ ਕੋਈ ਬਕਾਇਆ ਸਬਮਿਸ਼ਨ ਨਹੀਂ ਹਨ"
+      "noPendingSubmissions": "ਗਰੇਡ ਕਰਨ ਲਈ ਕੋਈ ਬਕਾਇਆ ਸਬਮਿਸ਼ਨ ਨਹੀਂ ਹਨ",
+      "classPerformance": "ਕਲਾਸ ਪਰਫਾਰਮੈਂਸ",
+      "onTrack": "ਠੀਕ ਰਾਹ ਤੇ",
+      "needsAttention": "ਧਿਆਨ ਦੀ ਲੋੜ",
+      "viewAll": "ਸਭ ਵੇਖੋ"
     },
     "stats": {
       "totalStudents": "ਕੁੱਲ ਵਿਦਿਆਰਥੀ",
@@ -151,18 +156,25 @@
       "upcomingDeadlines": "ਆਉਣ ਵਾਲੀਆਂ ਮਿਆਦਾਂ",
       "overdue": "ਵਿਲੰਬਿਤ",
       "noUpcomingDeadlines": "ਕੋਈ ਆਉਣ ਵਾਲੀ ਮਿਆਦ ਨਹੀਂ",
-      "noOverdueItems": "ਕੋਈ ਵਿਲੰਬਿਤ ਆਈਟਮ ਨਹੀਂ"
+      "noOverdueItems": "ਕੋਈ ਵਿਲੰਬਿਤ ਆਈਟਮ ਨਹੀਂ",
+      "viewAll": "ਸਭ ਵੇਖੋ"
     },
     "header": {
       "backToDashboard": "ਡੈਸ਼ਬੋਰਡ 'ਤੇ ਵਾਪਸ",
-      "viewAllGrades": "ਸਾਰੇ ਗਰੇਡ ਵੇਖੋ"
+      "viewAllGrades": "ਸਾਰੇ ਗਰੇਡ ਵੇਖੋ",
+      "overview": "ਝਲਕ",
+      "allGrades": "ਸਾਰੇ ਗਰੇਡਸ"
     },
     "table": {
       "allGrades": "ਸਾਰੇ ਗਰੇਡ",
       "activity": "ਗਤੀਵਿਧੀ",
       "type": "ਕਿਸਮ",
       "grade": "ਗਰੇਡ",
-      "pending": "ਬਕਾਇਆ"
+      "pending": "ਬਕਾਇਆ",
+      "search": "ਗਤੀਵਿਧੀਆਂ ਖੋਜੋ",
+      "filterPlaceholder": "ਨਾਮ ਨਾਲ ਫਿਲਟਰ ਕਰੋ...",
+      "noMatches": "ਕੋਈ ਮਿਲਦੇ ਗਰੇਡ ਨਹੀਂ",
+      "viewDetails": "ਵੇਰਵੇ ਵੇਖੋ"
     },
     "modal": {
       "submissionDetails": "ਸੌਂਪਣ ਦੀ ਜਾਣਕਾਰੀ",

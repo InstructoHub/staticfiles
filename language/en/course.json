@@ -58,6 +58,8 @@
     "lastSeen": "Last Seen",
     "noParticipantsYet": "No participants yet",
     "dontHaveAnyEnrolledParticipants": "There are no enrolled participants in this course yet.",
+    "noMatchingParticipants": "No matching participants",
+    "noMatchingParticipantsHint": "Try a different name, email, username, or role filter.",
     "action": "Action",
     "loading": "Loading participants...",
     "message": "Message",
@@ -273,5 +275,9 @@
     "teacherProfile": "Teacher Profile",
     "totalStudents": "Total Students",
     "totalCourses": "Total Courses"
+  },
+  "autograde": {
+    "selectAssignment": "Select an assignment to review submissions and run AI grading.",
+    "noAssignments": "No assignments are available in this course."
   }
 }

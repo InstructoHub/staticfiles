@@ -764,7 +764,8 @@
       "passingGrade": "પાસિંગ ગ્રેડ (%)",
       "additionalFile": "વધુ ફાઇલ",
       "additionalFileDescription": "આ અસાઇનમેન્ટ માટે સંદર્ભ સામગ્રી અથવા વધારાના સ્ત્રોતને અપલોડ કરો",
-      "currentFile": "વર્તમાન ફાઇલ"
+      "currentFile": "વર્તમાન ફાઇલ",
+      "noSubmissionHint": "જો કશું પસંદ ન થાય, તો આ No submission એસાઇનમેન્ટ હશે."
     },
     "placeholders": {
       "name": "અસાઇનમેન્ટનું નામ દાખલ કરો",
@@ -1107,7 +1108,8 @@
       "description": "પ્રથમ રૂબ્રિક ટેમ્પલેટ બનાવીને શરૂ કરો.",
       "createButton": "ટેમ્પ્લેટ બનાવો"
     },
-    "deleteConfirm": "આ અસાઇનમેન્ટમાં હાલમાં રૂબ્રિક છે. સ્કોર-આધારિત ગ્રેડિંગ પર બદલવાથી રૂબ્રિક કાઢી નાખવામાં આવશે. શું તમે ચાલુ રાખવા માંગો છો?"
+    "deleteConfirm": "આ અસાઇનમેન્ટમાં હાલમાં રૂબ્રિક છે. સ્કોર-આધારિત ગ્રેડિંગ પર બદલવાથી રૂબ્રિક કાઢી નાખવામાં આવશે. શું તમે ચાલુ રાખવા માંગો છો?",
+    "saveAsTemplate": "ટેમ્પલેટ તરીકે Save કરો"
   },
   "notificationsModal": {
     "sidebarTitle": "શ્રેણીઓ",
@@ -1347,5 +1349,14 @@
     "magicmarks": "magicmarks",
     "download": "ડાઉનલોડ",
     "no_activity": "કોઈ પ્રવૃત્તિ નથી..."
+  },
+  "chatbot": {
+    "suggestionHelp": "આ કોર્સ સમજવામાં મારી મદદ કરો",
+    "suggestionSummary": "મુખ્ય વિષયોનો સારાંશ આપો",
+    "suggestionPractice": "મને પ્રેક્ટિસ પ્રશ્નો આપો",
+    "practiceEmpty": "હજી કોઈ પ્રેક્ટિસ પ્રશ્નો ઉપલબ્ધ નથી.",
+    "readAloud": "ઉંચેરાથી વાંચો",
+    "pauseSpeech": "વિરામ",
+    "loadingSpeech": "લોડ થઈ રહ્યું છે"
   }
 }

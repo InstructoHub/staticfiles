@@ -40,18 +40,25 @@
       "upcomingDeadlines": "ಬರುವ ಕೊನೆಯ ದಿನಾಂಕಗಳು",
       "overdue": "ಕಾಲಾವಧಿ ಮೀರಿಸಿದೆ",
       "noUpcomingDeadlines": "ಬರುವ ಕೊನೆಯ ದಿನಾಂಕಗಳಿಲ್ಲ",
-      "noOverdueItems": "ಕಾಲಾವಧಿ ಮೀರಿಸಿದ ಐಟಂಗಳಿಲ್ಲ"
+      "noOverdueItems": "ಕಾಲಾವಧಿ ಮೀರಿಸಿದ ಐಟಂಗಳಿಲ್ಲ",
+      "viewAll": "ಎಲ್ಲವನ್ನೂ ನೋಡಿ"
     },
     "header": {
       "backToDashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ಗೆ ಹಿಂತಿರುಗಿ",
-      "viewAllGrades": "ಎಲ್ಲಾ ಮೌಲ್ಯಮಾಪನಗಳನ್ನು ನೋಡಿ"
+      "viewAllGrades": "ಎಲ್ಲಾ ಮೌಲ್ಯಮಾಪನಗಳನ್ನು ನೋಡಿ",
+      "overview": "ಒವರ್ವ್ಯೂ",
+      "allGrades": "ಎಲ್ಲಾ ಗ್ರೇಡ್ಸ್"
     },
     "table": {
       "allGrades": "ಎಲ್ಲಾ ಮೌಲ್ಯಮಾಪನಗಳು",
       "activity": "ಚಟುವಟಿಕೆ",
       "type": "ಪ್ರಕಾರ",
       "grade": "ಮೌಲ್ಯಮಾಪನ",
-      "pending": "ಬಾಕಿ"
+      "pending": "ಬಾಕಿ",
+      "search": "ಚಟುವಟಿಕೆಗಳನ್ನು ಹುಡುಕಿ",
+      "filterPlaceholder": "ಹೆಸರಿನ ಮೂಲಕ ಫಿಲ್ಟರ್ ಮಾಡಿ...",
+      "noMatches": "ಹೊಂದುವ ಗ್ರೇಡ್ಸ್ ಇಲ್ಲ",
+      "viewDetails": "ವಿವರಗಳನ್ನು ನೋಡಿ"
     },
     "modal": {
       "submissionDetails": "ಸಲ್ಲಿಸುವಿಕೆ ವಿವರಗಳು",
@@ -124,7 +131,8 @@
       "filterAssignment": "ಫಿಲ್ಟರ್ ಮಾಡಿ...",
       "filterByType": "ಪ್ರಕಾರದಿಂದ ಫಿಲ್ಟರ್ ಮಾಡಿ",
       "all": "ಎಲ್ಲಾ",
-      "title": "ಮೌಲ್ಯಮಾಪನ ನಿರ್ವಹಣಾ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್"
+      "title": "ಮೌಲ್ಯಮಾಪನ ನಿರ್ವಹಣಾ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+      "viewGradeTable": "ಗ್ರೇಡ್ ಟೇಬಲ್ ನೋಡಿ"
     },
     "studentDetail": {
       "gradeDetailsFor": "ಗ್ರೇಡ್ ವಿವರಗಳು",
@@ -176,7 +184,11 @@
       "totalStudents": "ಒಟ್ಟು ವಿದ್ಯಾರ್ಥಿಗಳು",
       "classAverage": "ಕ್ಲಾಸ್ ಸರಾಸರಿ",
       "allCaughtUp": "ಎಲ್ಲಾ ತಲುಪಿದ್ದಾರೆ!",
-      "noPendingSubmissions": "ಗ್ರೇಡ್ ಮಾಡಲು ಬಾಕಿ ಸಲ್ಲಿಕೆಗಳಿಲ್ಲ."
+      "noPendingSubmissions": "ಗ್ರೇಡ್ ಮಾಡಲು ಬಾಕಿ ಸಲ್ಲಿಕೆಗಳಿಲ್ಲ.",
+      "classPerformance": "ಕ್ಲಾಸ್ ಕಾರ್ಯಕ್ಷಮತೆ",
+      "onTrack": "ಸರಿಯಾದ ಹಾದಿಯಲ್ಲಿ",
+      "needsAttention": "ಗಮನ ಬೇಕು",
+      "viewAll": "ಎಲ್ಲವನ್ನೂ ನೋಡಿ"
     },
     "stats": {
       "totalStudents": "ಒಟ್ಟು ವಿದ್ಯಾರ್ಥಿಗಳು",

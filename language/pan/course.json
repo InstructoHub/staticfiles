@@ -113,7 +113,9 @@
       "createSuccess": "ਮੈਸੇਜ ਗਰੁੱਪ ਸਫਲਤਾਪੂਰਵਕ ਬਣ ਗਿਆ ਹੈ",
       "createFailed": "ਮੈਸੇਜ ਗਰੁੱਪ ਬਣਾਉਣ ਵਿੱਚ ਅਸਫਲ",
       "loadFailed": "ਹਿਸੇਦਾਰ ਲੋਡ ਕਰਨ ਵਿੱਚ ਅਸਫਲ"
-    }
+    },
+    "noMatchingParticipants": "ਕੋਈ ਮਿਲਦੇ ਭਾਗੀ ਨਹੀਂ",
+    "noMatchingParticipantsHint": "ਕੋਈ ਵੱਖਰਾ ਨਾਂ, ਈਮੇਲ, ਯੂਜ਼ਰਨੇਮ, ਜਾਂ ਰੋਲ ਫਿਲਟਰ ਟਰਾਈ ਕਰੋ।"
   },
   "buttons": {
     "continueeLearning": "ਲਰਨਿੰਗ ਜਾਰੀ ਰੱਖੋ",
@@ -272,5 +274,9 @@
   },
   "catalog": {
     "filterByCategory": "ਸ਼੍ਰੇਣੀ ਮੁਤਾਬਕ ਫਿਲਟਰ ਕਰੋ"
+  },
+  "autograde": {
+    "selectAssignment": "ਸਬਮਿਸ਼ਨ ਰਿਵਿਊ ਕਰਨ ਅਤੇ AI ਗ੍ਰੇਡਿੰਗ ਚਲਾਉਣ ਲਈ ਇੱਕ ਅਸਾਈਨਮੈਂਟ ਚੁਣੋ।",
+    "noAssignments": "ਇਸ ਕੋਰਸ ਵਿੱਚ ਕੋਈ ਅਸਾਈਨਮੈਂਟ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।"
   }
 }

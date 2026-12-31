@@ -40,18 +40,25 @@
       "upcomingDeadlines": "வந்துகொண்டிருக்கும் காலக்கெடுகள்",
       "overdue": "காலக்கெடு கடந்தது",
       "noUpcomingDeadlines": "வந்துகொண்டிருக்கும் காலக்கெடுகள் இல்லை",
-      "noOverdueItems": "காலக்கெடு கடந்த உருப்படிகள் இல்லை"
+      "noOverdueItems": "காலக்கெடு கடந்த உருப்படிகள் இல்லை",
+      "viewAll": "அனைத்தையும் காண்க"
     },
     "header": {
       "backToDashboard": "டாஷ்போர்டுக்கு திரும்பு",
-      "viewAllGrades": "எல்லா மதிப்பீடுகளையும் காண்க"
+      "viewAllGrades": "எல்லா மதிப்பீடுகளையும் காண்க",
+      "overview": "மேலோட்டம்",
+      "allGrades": "அனைத்து கிரேடுகள்"
     },
     "table": {
       "allGrades": "எல்லா மதிப்பீடுகள்",
       "activity": "செயல்",
       "type": "வகை",
       "grade": "மதிப்பீடு",
-      "pending": "மீதமுள்ள"
+      "pending": "மீதமுள்ள",
+      "search": "செயல்பாடுகளைத் தேடு",
+      "filterPlaceholder": "பெயரால் வடிகட்டு...",
+      "noMatches": "பொருந்தும் கிரேடுகள் இல்லை",
+      "viewDetails": "விவரங்களைப் பார்க்கவும்"
     },
     "modal": {
       "submissionDetails": "சமர்ப்பிப்பு விவரங்கள்",
@@ -124,7 +131,8 @@
       "searchAssignment": "க்விஜ் அல்லது அசைன்மெண்ட் தேடு",
       "filterAssignment": "வடிகட்டி...",
       "filterByType": "வகை மூலம் வடிகட்டி",
-      "all": "அனைத்து"
+      "all": "அனைத்து",
+      "viewGradeTable": "கிரேடு அட்டவணையைப் பார்க்கவும்"
     },
     "overview": {
       "requiresAttention": "கவனத்தை தேவை",
@@ -138,7 +146,11 @@
       "totalStudents": "மொத்த மாணவர்கள்",
       "classAverage": "வகுப்பு சராசரி",
       "allCaughtUp": "அனைத்து முடிந்துவிட்டது!",
-      "noPendingSubmissions": "கிரேடு செய்ய வேண்டிய எந்த சமர்ப்பிப்புகளும் இல்லை."
+      "noPendingSubmissions": "கிரேடு செய்ய வேண்டிய எந்த சமர்ப்பிப்புகளும் இல்லை.",
+      "classPerformance": "வகுப்பு செயல்திறன்",
+      "onTrack": "சரியான பாதையில்",
+      "needsAttention": "கவனம் தேவை",
+      "viewAll": "அனைத்தையும் காண்க"
     },
     "stats": {
       "totalStudents": "மொத்த மாணவர்கள்",

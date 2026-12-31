@@ -40,7 +40,8 @@
     "previewAndPrint": "പ്രിവ്യൂ & പ്രിന്റ്",
     "printLessonPlan": "പാഠപദ്ധതി പ്രിന്റ് ചെയ്യുക",
     "print": "പ്രിന്റ്",
-    "backToEdit": "എഡിറ്റിലേക്ക് മടങ്ങുക"
+    "backToEdit": "എഡിറ്റിലേക്ക് മടങ്ങുക",
+    "activityDate": "ആക്ടിവിറ്റി തീയതി"
   },
   "templateT1": {
     "error": "പിശക്",

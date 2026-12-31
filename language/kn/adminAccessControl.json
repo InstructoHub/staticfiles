@@ -30,7 +30,9 @@
     "copyVariableTooltip": "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ಚರವನ್ನು ನಕಲಿಸಲು ಕ್ಲಿಕ್ ಮಾಡಿ",
     "emailLayoutColorLabel": "ಇಮೇಲ್ ಲೇಔಟ್ ಬಣ್ಣ",
     "cancelButton": "ರದ್ದು ಮಾಡಿ",
-    "saveChangesButton": "ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ"
+    "saveChangesButton": "ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ",
+    "noTemplateSelectedTitle": "ಯಾವುದೇ ಇಮೇಲ್ ಟೆಂಪ್ಲೇಟ್ ಆಯ್ಕೆ ಮಾಡಿಲ್ಲ",
+    "noTemplateSelectedDescription": "ಅದರ ವಿಷಯ ಮತ್ತು ಒಳಪಠ್ಯವನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಲು ಇಮೇಲ್ ಟೆಂಪ್ಲೇಟ್‌ಗಳಿಂದ ಒಂದು ಟೆಂಪ್ಲೇಟ್ ಆಯ್ಕೆ ಮಾಡಿ."
   },
   "emailTemplates": {
     "subjectLabel": ":",
@@ -61,7 +63,8 @@
         "leftMenu": "ಎಡ ಸೈಡ್ ಬಾರ್",
         "course": "ಕೋರ್ಸ್ ಪುಟ",
         "courseMain": "ಕೋರ್ಸ್ ಮುಖ್ಯ ವಿಷಯ",
-        "courseRightbar": "ಕೋರ್ಸ್ ಬಲ ಬಾರ್"
+        "courseRightbar": "ಕೋರ್ಸ್ ಬಲ ಬಾರ್",
+        "academicManagement": "ಶೈಕ್ಷಣಿಕ ನಿರ್ವಹಣೆ"
       },
       "createButton": "ಮಾಡ್ಯೂಲ್ ರಚಿಸಿ",
       "creatingButton": "ರಚಿಸಲಾಗುತ್ತಿದೆ...",
@@ -307,7 +310,8 @@
     "backToControl": "ಪ್ರವೇಶ ನಿಯಂತ್ರಣಕ್ಕೆ ಹಿಂತಿರುಗಿ",
     "securityNone": "ಯಾವುದೂ ಇಲ್ಲ",
     "noreplyDisplayNameHelpText": "ಕಳುಹಿಸುವವರಂತೆ ತೋರಿಸುವ ಹೆಸರು",
-    "saveConfigurationButton": "ಕೋಷ್ಟಕವನ್ನು ಉಳಿಸಿ"
+    "saveConfigurationButton": "ಕೋಷ್ಟಕವನ್ನು ಉಳಿಸಿ",
+    "hostFormatHint": "host:port ಅಥವಾ host:port,host2:port2 ಬಳಸಿ"
   },
   "selfRegistration": {
     "toasts": {

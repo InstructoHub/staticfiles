@@ -66,7 +66,10 @@
     "student": "विद्यार्थी",
     "closeNavigationMenu": "नेव्हिगेशन मेनू बंद करा",
     "mainMenu": "मुख्य मेनू",
-    "badges": "बॅजेस"
+    "badges": "बॅजेस",
+    "academicManagement": "शैक्षणिक व्यवस्थापन",
+    "cohorts": "बॅचेस व्यवस्थापित करा",
+    "rubrics": "मूल्यांकन निकष"
   },
   "status": {
     "loading": "लोड करत आहे...",
@@ -348,7 +351,16 @@
     },
     "inputLanguage": "इनपुट भाषा",
     "responseLanguage": "उत्तर भाषा",
-    "openSidebar": "चॅट मेनू उघडा"
+    "openSidebar": "चॅट मेनू उघडा",
+    "startVoiceInput": "व्हॉइस इनपुट सुरू करा",
+    "stopVoiceInput": "व्हॉइस इनपुट थांबवा",
+    "voiceInputUnsupported": "या ब्राउझरमध्ये व्हॉइस इनपुट समर्थित नाही",
+    "voiceInputDenied": "व्हॉइस इनपुटसाठी मायक्रोफोन परवानगी आवश्यक आहे",
+    "newChat": "नवीन चॅट",
+    "readAloud": "मोठ्याने वाचा",
+    "pauseSpeech": "थांबा",
+    "practiceEmpty": "अजून सराव प्रश्न उपलब्ध नाहीत.",
+    "expand": "वाढवा"
   },
   "ai": {
     "courseNotEnabledMessage": "हा कोर्स AI प्रक्रियेसाठी सक्षम केलेला नाही."

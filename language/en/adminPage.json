@@ -3,7 +3,6 @@
   "navigation": {
     "courses": "Manage Courses",
     "categories": "Manage Categories",
-    "cohorts": "Manage Batches",
     "users": "Manage Users",
     "rolesPermissions": "Roles & Permissions",
     "theme": "Themes",
@@ -11,8 +10,7 @@
     "tenantManagement": "Manage Institutions",
     "tenantsReport": "Tenants Report",
     "instructonex": "InstructoNex",
-    "accessControl": "Access Control",
-    "rubrics": "Rubrics"
+    "accessControl": "Access Control"
   },
   "tenantReport": {
     "title": "Tenants Report",

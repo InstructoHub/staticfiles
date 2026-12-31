@@ -40,18 +40,25 @@
       "upcomingDeadlines": "आसन्न मुदती",
       "overdue": "अंतिम मुदत संपली",
       "noUpcomingDeadlines": "कोणतीही आसन्न मुदती नाही",
-      "noOverdueItems": "कोणतीही अंतिम मुदत संपली वस्तू नाही"
+      "noOverdueItems": "कोणतीही अंतिम मुदत संपली वस्तू नाही",
+      "viewAll": "सगळे पाहा"
     },
     "header": {
       "backToDashboard": "डॅशबोर्डावर परत जा",
-      "viewAllGrades": "सर्व ग्रेड पाहा"
+      "viewAllGrades": "सर्व ग्रेड पाहा",
+      "overview": "आढावा",
+      "allGrades": "सगळे ग्रेड"
     },
     "table": {
       "allGrades": "सर्व ग्रेड",
       "activity": "क्रियाकलाप",
       "type": "प्रकार",
       "grade": "ग्रेड",
-      "pending": "प्रलंबित"
+      "pending": "प्रलंबित",
+      "search": "क्रियाकलाप शोधा",
+      "filterPlaceholder": "नावानुसार फिल्टर करा...",
+      "noMatches": "जुळणारे ग्रेड नाहीत",
+      "viewDetails": "तपशील पाहा"
     },
     "modal": {
       "submissionDetails": "सबमिशन तपशील",
@@ -124,7 +131,8 @@
       "searchAssignment": "क्विज किंवा असाइनमेंट शोध",
       "filterAssignment": "फिल्टर...",
       "filterByType": "प्रकारानुसार फिल्टर करा",
-      "all": "सर्व"
+      "all": "सर्व",
+      "viewGradeTable": "ग्रेड टेबल पाहा"
     },
     "overview": {
       "requiresAttention": "लक्ष आवश्यक",
@@ -138,7 +146,11 @@
       "totalStudents": "एकूण विद्यार्थी",
       "classAverage": "वर्ग सरासरी",
       "allCaughtUp": "सर्व पकडली!",
-      "noPendingSubmissions": "ग्रेड करण्यासाठी कोणते प्रलंबित सबमिशन नाही."
+      "noPendingSubmissions": "ग्रेड करण्यासाठी कोणते प्रलंबित सबमिशन नाही.",
+      "classPerformance": "वर्ग कार्यक्षमता",
+      "onTrack": "योग्य मार्गावर",
+      "needsAttention": "लक्ष द्या",
+      "viewAll": "सगळे पाहा"
     },
     "stats": {
       "totalStudents": "एकूण विद्यार्थी",

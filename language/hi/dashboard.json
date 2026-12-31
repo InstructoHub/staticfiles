@@ -154,7 +154,8 @@
       "notSubmitted": "सबमिट नहीं किया",
       "awaitingGrade": "ग्रेड का वेट कर रहे हैं",
       "graded": "ग्रेड हो गया",
-      "grade": "ग्रेड"
+      "grade": "ग्रेड",
+      "noDueDate": "कोई ड्यू डेट नहीं"
     },
     "emptyStates": {
       "quizzes": "कोई भी अपकमिंग क्विज़ नहीं हैं",

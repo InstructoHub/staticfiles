@@ -40,18 +40,25 @@
       "upcomingDeadlines": "Upcoming Deadlines",
       "overdue": "Overdue",
       "noUpcomingDeadlines": "No upcoming deadlines",
-      "noOverdueItems": "No overdue items"
+      "noOverdueItems": "No overdue items",
+      "viewAll": "View all"
     },
     "header": {
       "backToDashboard": "Back to Dashboard",
-      "viewAllGrades": "View All Grades"
+      "viewAllGrades": "View All Grades",
+      "overview": "Overview",
+      "allGrades": "All Grades"
     },
     "table": {
       "allGrades": "All Grades",
       "activity": "Activity",
       "type": "Type",
       "grade": "Grade",
-      "pending": "Pending"
+      "pending": "Pending",
+      "search": "Search activities",
+      "filterPlaceholder": "Filter by name...",
+      "noMatches": "No matching grades",
+      "viewDetails": "View details"
     },
     "modal": {
       "submissionDetails": "Submission Details",
@@ -114,6 +121,7 @@
       "title": "Grade Management Dashboard",
       "overview": "Overview",
       "gradeTable": "Grade Table",
+      "viewGradeTable": "View Grade Table",
       "searchStudents": "Search Students",
       "filterByName": "Filter by student name...",
       "searchAssignment": "Search Quiz or Assignment",
@@ -123,6 +131,9 @@
     },
     "overview": {
       "requiresAttention": "Requires Attention",
+      "classPerformance": "Class Performance",
+      "onTrack": "On Track",
+      "needsAttention": "Needs Attention",
       "pendingGrades": "Pending Grades",
       "overdueAssignments": "Overdue Assignments",
       "toGrade": "to Grade",
@@ -130,6 +141,7 @@
       "allSubmissionsGraded": "All submissions are graded",
       "noOverdueAssignments": "No Overdue Assignments",
       "allOnTrack": "All assignments are on track",
+      "viewAll": "View all",
       "totalStudents": "Total Students",
       "classAverage": "Class Average",
       "allCaughtUp": "All Caught Up!",

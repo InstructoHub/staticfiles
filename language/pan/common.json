@@ -66,7 +66,10 @@
     "student": "ਸਟੂਡੈਂਟ",
     "closeNavigationMenu": "ਨੇਵੀਗੇਸ਼ਨ ਮੀਨੂ ਬੰਦ ਕਰੋ",
     "mainMenu": "ਮੁੱਖ ਮੀਨੂ",
-    "badges": "ਬੈਜ"
+    "badges": "ਬੈਜ",
+    "academicManagement": "ਅਕੈਡਮਿਕ ਮੈਨੇਜਮੈਂਟ",
+    "cohorts": "ਬੈਚ ਮੈਨੇਜ ਕਰੋ",
+    "rubrics": "ਰਬ੍ਰਿਕਸ"
   },
   "status": {
     "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
@@ -255,7 +258,16 @@
     },
     "inputLanguage": "ਇਨਪੁੱਟ ਭਾਸ਼ਾ",
     "responseLanguage": "ਜਵਾਬ ਭਾਸ਼ਾ",
-    "openSidebar": "ਚੈਟ ਮੀਨੂ ਖੋਲ੍ਹੋ"
+    "openSidebar": "ਚੈਟ ਮੀਨੂ ਖੋਲ੍ਹੋ",
+    "startVoiceInput": "ਵਾਇਸ ਇਨਪੁੱਟ ਸ਼ੁਰੂ ਕਰੋ",
+    "stopVoiceInput": "ਵਾਇਸ ਇਨਪੁੱਟ ਰੋਕੋ",
+    "voiceInputUnsupported": "ਇਸ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਵਾਇਸ ਇਨਪੁੱਟ ਸਪੋਰਟ ਨਹੀਂ ਹੈ",
+    "voiceInputDenied": "ਵਾਇਸ ਇਨਪੁੱਟ ਲਈ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਪਰਮਿਸ਼ਨ ਚਾਹੀਦੀ ਹੈ",
+    "newChat": "ਨਵੀਂ ਚੈਟ",
+    "readAloud": "ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੋ",
+    "pauseSpeech": "ਪੌਜ਼",
+    "expand": "ਫੈਲਾਓ",
+    "practiceEmpty": "ਹਾਲੇ ਕੋਈ ਪ੍ਰੈਕਟਿਸ ਪ੍ਰਸ਼ਨ ਉਪਲਬਧ ਨਹੀਂ ਹਨ।"
   },
   "statistics": {
     "overview": "ਜਾਇਜ਼ਾ",

@@ -40,7 +40,8 @@
     "previewAndPrint": "প্রিভিউ ও প্রিন্ট",
     "printLessonPlan": "লেসন প্ল্যান প্রিন্ট করুন",
     "print": "প্রিন্ট",
-    "backToEdit": "এডিটে ফিরুন"
+    "backToEdit": "এডিটে ফিরুন",
+    "activityDate": "কার্যকলাপের তারিখ"
   },
   "templateT1": {
     "error": "এরর",

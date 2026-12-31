@@ -154,7 +154,8 @@
       "notSubmitted": "સબમિટ નથી કરેલ",
       "awaitingGrade": "ગ્રેડની રાહ જોઈ રહ્યા છે",
       "graded": "ગ્રેડેડ",
-      "grade": "ગ્રેડ"
+      "grade": "ગ્રેડ",
+      "noDueDate": "સમાપ્તિ તારીખ નથી"
     },
     "emptyStates": {
       "quizzes": "કોઈ આવનારા ક્વિઝ નથી",

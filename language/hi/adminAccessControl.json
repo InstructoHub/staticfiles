@@ -30,7 +30,9 @@
       "displayNameRequired": "सेंडर का डिस्प्ले नाम ज़रूरी है",
       "displayNameMinLength": "सेंडर का डिस्प्ले नाम कम से कम 2 कैरेक्टर्स का होना चाहिए",
       "displayNameMaxLength": "सेंडर का डिस्प्ले नाम 255 कैरेक्टर्स से ज़्यादा नहीं होना चाहिए"
-    }
+    },
+    "noTemplateSelectedTitle": "कोई ईमेल टेम्पलेट चयनित नहीं है",
+    "noTemplateSelectedDescription": "ईमेल टेम्पलेट्स में से एक टेम्पलेट चुनें ताकि उसका सब्जेक्ट और बॉडी कॉन्फ़िगर कर सकें।"
   },
   "emailTemplates": {
     "noTemplatesFound": "कोई ईमेल टेम्पलेट्स नहीं मिले",
@@ -75,7 +77,8 @@
         "leftMenu": "लेफ्ट साइड बार",
         "course": "कोर्स पेज",
         "courseMain": "कोर्स का मेन कंटेंट",
-        "courseRightbar": "कोर्स राइट बार"
+        "courseRightbar": "कोर्स राइट बार",
+        "academicManagement": "अकादमिक मैनेजमेंट"
       },
       "createButton": "मॉड्यूल बनाएं",
       "creatingButton": "बनाया जा रहा है...",
@@ -307,7 +310,8 @@
       "noreplyDisplayNameRequired": "नो-रिप्लाई डिस्प्ले नाम ज़रूरी है",
       "noreplyDisplayNameMinLength": "नो-रिप्लाई डिस्प्ले नाम कम से कम 2 कैरेक्टर्स का होना चाहिए",
       "noreplyDisplayNameMaxLength": "नो-रिप्लाई डिस्प्ले नाम 255 कैरेक्टर्स से ज़्यादा नहीं होना चाहिए"
-    }
+    },
+    "hostFormatHint": "होस्ट:पोर्ट या होस्ट:पोर्ट,होस्ट2:पोर्ट2 इस्तेमाल करें"
   },
   "selfRegistration": {
     "toasts": {

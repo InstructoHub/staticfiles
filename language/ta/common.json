@@ -66,7 +66,10 @@
     "student": "மாணவர்",
     "closeNavigationMenu": "நாவிகேஷன் மெனுவை மூடு",
     "mainMenu": "முதன்மை மெனு",
-    "badges": "பதக்கங்கள்"
+    "badges": "பதக்கங்கள்",
+    "academicManagement": "கல்வி மேலாண்மை",
+    "cohorts": "பேட்ச்களை நிர்வகி",
+    "rubrics": "மதிப்பீட்டு அளவுகள்"
   },
   "status": {
     "loading": "ஏற்றுகிறது...",
@@ -270,7 +273,16 @@
     },
     "inputLanguage": "உள்ளீட்டு மொழி",
     "responseLanguage": "பதில் மொழி",
-    "openSidebar": "அரட்டை மெனுவை திறக்கவும்"
+    "openSidebar": "அரட்டை மெனுவை திறக்கவும்",
+    "startVoiceInput": "குரல் உள்ளீட்டை தொடங்கு",
+    "stopVoiceInput": "குரல் உள்ளீட்டை நிறுத்து",
+    "voiceInputUnsupported": "இந்த உலாவியில் குரல் உள்ளீடு ஆதரிக்கப்படவில்லை",
+    "voiceInputDenied": "குரல் உள்ளீட்டுக்கு மைக்ரோஃபோன் அனுமதி தேவை",
+    "newChat": "புதிய அரட்டை",
+    "readAloud": "சத்தமாக வாசி",
+    "pauseSpeech": "இடைநிறுத்து",
+    "practiceEmpty": "பயிற்சி கேள்விகள் இதுவரை இல்லை.",
+    "expand": "விரிவாக்கு"
   },
   "statistics": {
     "overview": "மேலோட்டம்",

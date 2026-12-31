@@ -66,7 +66,10 @@
     "student": "സ്റ്റുഡന്റ്",
     "closeNavigationMenu": "നാവിഗേഷൻ മെനു അടയ്ക്കുക",
     "mainMenu": "പ്രധാന മെനു",
-    "badges": "ബാഡ്ജുകൾ"
+    "badges": "ബാഡ്ജുകൾ",
+    "academicManagement": "അക്കാദമിക് മാനേജ്മെന്റ്",
+    "cohorts": "ബാച്ചുകൾ മാനേജ് ചെയ്യുക",
+    "rubrics": "റൂബ്രിക്സ്"
   },
   "status": {
     "loading": "ലോഡിംഗ്...",
@@ -270,7 +273,16 @@
     },
     "inputLanguage": "ഇൻപുട്ട് ഭാഷ",
     "responseLanguage": "പ്രതികരണ ഭാഷ",
-    "openSidebar": "ചാറ്റ് മെനു തുറക്കുക"
+    "openSidebar": "ചാറ്റ് മെനു തുറക്കുക",
+    "startVoiceInput": "വോയ്സ് ഇൻപുട്ട് ആരംഭിക്കുക",
+    "stopVoiceInput": "വോയ്സ് ഇൻപുട്ട് നിർത്തുക",
+    "voiceInputUnsupported": "ഈ ബ്രൗസറിൽ വോയ്സ് ഇൻപുട്ട് പിന്തുണയ്ക്കുന്നില്ല",
+    "voiceInputDenied": "വോയ്സ് ഇൻപുട്ടിന് മൈക്രോഫോൺ അനുമതി വേണം",
+    "newChat": "പുതിയ ചാറ്റ്",
+    "readAloud": "ശബ്ദത്തിൽ വായിക്കുക",
+    "pauseSpeech": "താൽക്കാലികമായി നിർത്തുക",
+    "practiceEmpty": "ഇപ്പോൾ പ്രാക്ടീസ് ചോദ്യങ്ങൾ ലഭ്യമല്ല.",
+    "expand": "വിപുലപ്പെടുത്തുക"
   },
   "statistics": {
     "overview": "അവലോകനം",

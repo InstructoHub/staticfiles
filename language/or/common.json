@@ -34,7 +34,10 @@
     "student": "ଛାତ୍ର",
     "closeNavigationMenu": "ନାଭିଗେସନ୍ ମେନୁ ବନ୍ଦ କରନ୍ତୁ",
     "mainMenu": "ମୁଖ୍ୟ ମେନୁ",
-    "badges": "ବ୍ୟାଜ୍"
+    "badges": "ବ୍ୟାଜ୍",
+    "academicManagement": "ଶିକ୍ଷା ପରିଚାଳନା",
+    "cohorts": "ବ୍ୟାଚ୍ ମ୍ୟାନେଜ୍ କରନ୍ତୁ",
+    "rubrics": "ରବ୍ରିକ୍ସ"
   },
   "status": {
     "loading": "ଲୋଡ୍ ହେଉଛି...",
@@ -229,7 +232,16 @@
     "learningModes": "ଶିକ୍ଷା ମୋଡ୍",
     "inputLanguage": "ଇନ୍ପୁଟ୍ ଭାଷା",
     "responseLanguage": "ପ୍ରତିକ୍ରିୟା ଭାଷା",
-    "openSidebar": "ଚାଟ୍ ମେନୁ ଖୋଲନ୍ତୁ"
+    "openSidebar": "ଚାଟ୍ ମେନୁ ଖୋଲନ୍ତୁ",
+    "startVoiceInput": "ଭଏସ୍ ଇନ୍ପୁଟ୍ ଆରମ୍ଭ କରନ୍ତୁ",
+    "stopVoiceInput": "ଭଏସ୍ ଇନ୍ପୁଟ୍ ବନ୍ଦ କରନ୍ତୁ",
+    "voiceInputUnsupported": "ଏହି ବ୍ରାଉଜରରେ ଭଏସ୍ ଇନ୍ପୁଟ୍ ସମର୍ଥିତ ନୁହେଁ",
+    "voiceInputDenied": "ଭଏସ୍ ଇନ୍ପୁଟ୍ ପାଇଁ ମାଇକ୍ରୋଫୋନ୍ ଅନୁମତି ଦରକାର",
+    "newChat": "ନୂତନ ଚାଟ୍",
+    "readAloud": "ଜୋରରେ ପଢନ୍ତୁ",
+    "pauseSpeech": "ଥାମନ୍ତୁ",
+    "expand": "ବଢ଼ାନ୍ତୁ",
+    "practiceEmpty": "ଏବେ କୌଣସି ପ୍ରାକ୍ଟିସ୍ ପ୍ରଶ୍ନ ଉପଲବ୍ଧ ନାହିଁ।"
   },
   "statistics": {
     "overview": "ସାରାଂଶ",

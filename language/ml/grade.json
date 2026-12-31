@@ -40,18 +40,25 @@
       "upcomingDeadlines": "വരാനിരിക്കുന്ന അവസാന തീയതികൾ",
       "overdue": "മുടങ്ങിയ",
       "noUpcomingDeadlines": "വരാനിരിക്കുന്ന അവസാന തീയതികൾ ഇല്ല",
-      "noOverdueItems": "മുടങ്ങിയ ഇനങ്ങൾ ഇല്ല"
+      "noOverdueItems": "മുടങ്ങിയ ഇനങ്ങൾ ഇല്ല",
+      "viewAll": "എല്ലാം കാണുക"
     },
     "header": {
       "backToDashboard": "ഡാഷ്‌ബോർഡിലേക്ക് മടങ്ങുക",
-      "viewAllGrades": "എല്ലാ ഗ്രേഡുകളും കാണുക"
+      "viewAllGrades": "എല്ലാ ഗ്രേഡുകളും കാണുക",
+      "overview": "അവലോകനം",
+      "allGrades": "എല്ലാ ഗ്രേഡുകൾ"
     },
     "table": {
       "allGrades": "എല്ലാ ഗ്രേഡുകൾ",
       "activity": "പ്രവൃത്തി",
       "type": "തരം",
       "grade": "ഗ്രേഡ്",
-      "pending": "പ്രതീക്ഷിക്കുന്നു"
+      "pending": "പ്രതീക്ഷിക്കുന്നു",
+      "search": "പ്രവൃത്തികൾ തിരയുക",
+      "filterPlaceholder": "പേര് പ്രകാരം ഫിൽട്ടർ ചെയ്യുക...",
+      "noMatches": "ഒന്നും പൊരുത്തപ്പെടുന്ന ഗ്രേഡുകൾ ഇല്ല",
+      "viewDetails": "വിശദാംശങ്ങൾ കാണുക"
     },
     "modal": {
       "submissionDetails": "സമർപ്പണ വിശദാംശങ്ങൾ",
@@ -124,7 +131,8 @@
       "searchAssignment": "ക്വിസ് അല്ലെങ്കിൽ അസൈന്മെന്റ് തിരയുക",
       "filterAssignment": "ഫിൽട്ടർ ചെയ്യുക...",
       "filterByType": "തരം പ്രകാരം ഫിൽട്ടർ ചെയ്യുക",
-      "all": "എല്ലാം"
+      "all": "എല്ലാം",
+      "viewGradeTable": "ഗ്രേഡ് പട്ടിക കാണുക"
     },
     "overview": {
       "requiresAttention": "ശ്രദ്ധ ആവശ്യമാണ്",
@@ -138,7 +146,11 @@
       "totalStudents": "മൊത്തം വിദ്യാർത്ഥികൾ",
       "classAverage": "ക്ലാസ് ശരാശരി",
       "allCaughtUp": "എല്ലാം പിടിച്ചെടുത്തു!",
-      "noPendingSubmissions": "ഗ്രേഡുചെയ്യാൻ പ്രതീക്ഷിക്കുന്ന സമർപ്പണങ്ങൾ ഇല്ല."
+      "noPendingSubmissions": "ഗ്രേഡുചെയ്യാൻ പ്രതീക്ഷിക്കുന്ന സമർപ്പണങ്ങൾ ഇല്ല.",
+      "classPerformance": "ക്ലാസ് പ്രകടനം",
+      "onTrack": "ശരിയായ പാതയിൽ",
+      "needsAttention": "ശ്രദ്ധ വേണം",
+      "viewAll": "എല്ലാം കാണുക"
     },
     "stats": {
       "totalStudents": "മൊത്തം വിദ്യാർത്ഥികൾ",

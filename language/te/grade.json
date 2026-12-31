@@ -40,18 +40,25 @@
       "upcomingDeadlines": "రాబోయే డెడ్‌లైన్స్",
       "overdue": "ఓవర్‌డ్యూన్",
       "noUpcomingDeadlines": "రాబోయే డెడ్‌లైన్స్ లేవు",
-      "noOverdueItems": "ఓవర్‌డ్యూన్ ఐటమ్స్ లేవు"
+      "noOverdueItems": "ఓవర్‌డ్యూన్ ఐటమ్స్ లేవు",
+      "viewAll": "అన్నీ చూడండి"
     },
     "header": {
       "backToDashboard": "డాష్‌బోర్డ్‌కు వెళ్ళండి",
-      "viewAllGrades": "అన్ని గ్రేడ్స్ చూడండి"
+      "viewAllGrades": "అన్ని గ్రేడ్స్ చూడండి",
+      "overview": "అవలోకనం",
+      "allGrades": "అన్ని గ్రేడ్‌లు"
     },
     "table": {
       "allGrades": "అన్ని గ్రేడ్స్",
       "activity": "అక్టివిటీ",
       "type": "రకం",
       "grade": "గ్రేడ్",
-      "pending": "పెండింగ్"
+      "pending": "పెండింగ్",
+      "search": "కార్యకలాపాలు వెతకండి",
+      "filterPlaceholder": "పేరు ద్వారా ఫిల్టర్ చేయండి...",
+      "noMatches": "సరిపోలే గ్రేడ్‌లు లేవు",
+      "viewDetails": "వివరాలు చూడండి"
     },
     "modal": {
       "submissionDetails": "సబ్మిషన్ వివరాలు",
@@ -124,7 +131,8 @@
       "searchAssignment": "క్విజ్ లేదా అసైన్మెంట్‌ను శోధించండి",
       "filterAssignment": "ఫిల్టర్ చేయండి...",
       "filterByType": "రకం ద్వారా ఫిల్టర్ చేయండి",
-      "all": "అన్నీ"
+      "all": "అన్నీ",
+      "viewGradeTable": "గ్రేడ్ టేబుల్ చూడండి"
     },
     "overview": {
       "requiresAttention": "గమనించాలి",
@@ -138,7 +146,11 @@
       "totalStudents": "మొత్తం విద్యార్థులు",
       "classAverage": "తరగతి సగటు",
       "allCaughtUp": "అన్నీ సర్దుబాటు అయ్యాయి!",
-      "noPendingSubmissions": "గ్రేడ్ చేయడానికి పెండింగ్ సమర్పణలు లేవు."
+      "noPendingSubmissions": "గ్రేడ్ చేయడానికి పెండింగ్ సమర్పణలు లేవు.",
+      "classPerformance": "తరగతి పనితీరు",
+      "onTrack": "సరైన దారిలో",
+      "needsAttention": "శ్రద్ధ అవసరం",
+      "viewAll": "అన్నీ చూడండి"
     },
     "stats": {
       "totalStudents": "మొత్తం విద్యార్థులు",

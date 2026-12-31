@@ -127,7 +127,8 @@
     "deleteError": "કરવામાં નિષ્ફળ. કૃપા કરીને ફરીથી પ્રયાસ કરો.",
     "deleteSuccess": "{{count}} (s)",
     "expandModule": "મોડ્યુલ વધારો",
-    "collapseModule": "મોડ્યુલ સંકુચિત કરો"
+    "collapseModule": "મોડ્યુલ સંકુચિત કરો",
+    "deleteActivity": "એક્ટિવિટી કાઢી નાખો"
   },
   "certificate": {
     "pageTitle": "પૂર્ણતાનો પ્રમાણપત્ર",

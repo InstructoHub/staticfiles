@@ -55,18 +55,25 @@
       "upcomingDeadlines": "ଆସନ୍ତା ଡେଡ୍‌ଲାଇନ୍‌ଗୁଡିକ",
       "overdue": "ଓଭରଡ୍ୟୁ",
       "noUpcomingDeadlines": "କୌଣସି ଆସନ୍ତା ଡେଡ୍‌ଲାଇନ୍‌ ନାହିଁ",
-      "noOverdueItems": "କୌଣସି ଓଭରଡ୍ୟୁ ଆଇଟମ୍‌ ନାହିଁ"
+      "noOverdueItems": "କୌଣସି ଓଭରଡ୍ୟୁ ଆଇଟମ୍‌ ନାହିଁ",
+      "viewAll": "ସବୁ ଦେଖନ୍ତୁ"
     },
     "header": {
       "backToDashboard": "ଡ୍ୟାସ୍‌ବୋର୍ଡକୁ ଫେରିବେ",
-      "viewAllGrades": "ସମସ୍ତ ଗ୍ରେଡ୍‌ଗୁଡିକ ଦେଖନ୍ତୁ"
+      "viewAllGrades": "ସମସ୍ତ ଗ୍ରେଡ୍‌ଗୁଡିକ ଦେଖନ୍ତୁ",
+      "overview": "ସାରାଂଶ",
+      "allGrades": "ସମସ୍ତ ଗ୍ରେଡ୍ସ"
     },
     "table": {
       "allGrades": "ସମସ୍ତ ଗ୍ରେଡ୍‌ଗୁଡିକ",
       "activity": "କାର୍ଯ୍ୟ",
       "type": "ପ୍ରକାର",
       "grade": "ଗ୍ରେଡ୍‌",
-      "pending": "ପେଣ୍ଡିଂ"
+      "pending": "ପେଣ୍ଡିଂ",
+      "search": "କାର୍ଯ୍ୟକଳାପ ଖୋଜନ୍ତୁ",
+      "filterPlaceholder": "ନାମ ଅନୁଯାୟୀ ଫିଲ୍ଟର କରନ୍ତୁ...",
+      "noMatches": "ମେଳ ଥିବା ଗ୍ରେଡ୍ସ ନାହିଁ",
+      "viewDetails": "ବିବରଣୀ ଦେଖନ୍ତୁ"
     },
     "modal": {
       "submissionDetails": "ସମ୍ପ୍ରେଷଣ ବିବରଣୀ",
@@ -124,7 +131,8 @@
       "searchStudents": "ଛାତ୍ରମାନେ ଖୋଜନ୍ତୁ",
       "searchAssignment": "କୁଇଜ୍‌ କିମ୍ବା ଆସାଇନ୍‌ମେଣ୍ଟ ଖୋଜନ୍ତୁ",
       "filterByType": "ପ୍ରକାର ଦ୍ୱାରା ଫିଲ୍ଟର୍ କରନ୍ତୁ",
-      "all": "ସମସ୍ତ"
+      "all": "ସମସ୍ତ",
+      "viewGradeTable": "ଗ୍ରେଡ୍ ଟେବୁଲ୍ ଦେଖନ୍ତୁ"
     },
     "overview": {
       "allCaughtUp": "!",
@@ -138,7 +146,11 @@
       "allOnTrack": "ସମସ୍ତ ଆସାଇନ୍ମେଣ୍ଟସ୍ ଠିକ୍ ଅଛି",
       "totalStudents": "ମୋଟ ଛାତ୍ର",
       "classAverage": "କ୍ଲାସ୍ ଏଭେରେଜ୍",
-      "noPendingSubmissions": "ଗ୍ରେଡ୍ କରିବାକୁ କୌଣସି ପେଣ୍ଡିଂ ସବମିସନ୍ ନାହିଁ"
+      "noPendingSubmissions": "ଗ୍ରେଡ୍ କରିବାକୁ କୌଣସି ପେଣ୍ଡିଂ ସବମିସନ୍ ନାହିଁ",
+      "classPerformance": "ଶ୍ରେଣୀ କାର୍ଯ୍ୟଦକ୍ଷତା",
+      "onTrack": "ସଠିକ୍ ପଥରେ",
+      "needsAttention": "ଧ୍ୟାନ ଦରକାର",
+      "viewAll": "ସବୁ ଦେଖନ୍ତୁ"
     },
     "studentDetail": {
       "gradeDetailsFor": "ଗ୍ରେଡ୍ ବିବରଣୀ ପାଇଁ",

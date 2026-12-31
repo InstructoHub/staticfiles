@@ -66,7 +66,10 @@
     "student": "స్టూడెంట్",
     "closeNavigationMenu": "నావిగేషన్ మెనూని మూసివేయండి",
     "mainMenu": "మెయిన్ మెనూ",
-    "badges": "బ్యాడ్జెస్"
+    "badges": "బ్యాడ్జెస్",
+    "academicManagement": "అకాడెమిక్ మేనేజ్మెంట్",
+    "cohorts": "బ్యాచ్లు మేనేజ్ చేయండి",
+    "rubrics": "రూబ్రిక్స్"
   },
   "status": {
     "loading": "లోడ్ అవుతోంది...",
@@ -270,7 +273,16 @@
     },
     "inputLanguage": "ఇన్‌పుట్ భాష",
     "responseLanguage": "రెస్పాన్స్ భాష",
-    "openSidebar": "చాట్ మెనూ తెరవండి"
+    "openSidebar": "చాట్ మెనూ తెరవండి",
+    "startVoiceInput": "వాయిస్ ఇన్‌పుట్ ప్రారంభించండి",
+    "stopVoiceInput": "వాయిస్ ఇన్‌పుట్ ఆపండి",
+    "voiceInputUnsupported": "ఈ బ్రౌజర్‌లో వాయిస్ ఇన్‌పుట్ సపోర్ట్ లేదు",
+    "voiceInputDenied": "వాయిస్ ఇన్‌పుట్ కోసం మైక్ అనుమతి కావాలి",
+    "newChat": "కొత్త చాట్",
+    "readAloud": "బిగ్గరగా చదవండి",
+    "pauseSpeech": "పాజ్",
+    "practiceEmpty": "ఇంకా ప్రాక్టీస్ ప్రశ్నలు లేవు.",
+    "expand": "విస్తరించండి"
   },
   "statistics": {
     "overview": "అవలోకనం",

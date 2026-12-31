@@ -30,7 +30,9 @@
       "displayNameRequired": "સેન્ડર ડિસ્પ્લે નેમ જરૂરી છે",
       "displayNameMinLength": "સેન્ડર ડિસ્પ્લે નેમ ઓછામાં ઓછા 2 અક્ષર હોવું જોઈએ",
       "displayNameMaxLength": "સેન્ડર ડિસ્પ્લે નેમ 255 અક્ષર કરતા વધુ ન હોવું જોઈએ"
-    }
+    },
+    "noTemplateSelectedTitle": "કોઈ ઇમેલ ટેમ્પલેટ પસંદ નથી",
+    "noTemplateSelectedDescription": "વિષય અને બોડી સેટ કરવા માટે Email Templates માંથી એક ટેમ્પલેટ પસંદ કરો."
   },
   "emailTemplates": {
     "noTemplatesFound": "કોઈ ઇમેલ ટેમ્પલેટ્સ મળ્યાં નથી",
@@ -75,7 +77,8 @@
         "leftMenu": "ડાબી સાઇડ બાર",
         "course": "કોર્સ પેજ",
         "courseMain": "કોર્સનું મુખ્ય કન્ટેન્ટ",
-        "courseRightbar": "કોર્સ જમણી બાર"
+        "courseRightbar": "કોર્સ જમણી બાર",
+        "academicManagement": "એકડેમિક મેનેજમેન્ટ"
       },
       "createButton": "મોડ્યુલ બનાવો",
       "creatingButton": "બનાવી રહ્યા છીએ...",
@@ -307,7 +310,8 @@
     },
     "backToControl": "એક્સેસ કંટ્રોલ પર પાછા",
     "securityNone": "કોઈ નથી",
-    "noreplyDisplayNameHelpText": "સેન્ડર તરીકે દર્શાવાતું નામ"
+    "noreplyDisplayNameHelpText": "સેન્ડર તરીકે દર્શાવાતું નામ",
+    "hostFormatHint": "હોસ્ટ:પોર્ટ અથવા હોસ્ટ:પોર્ટ,હોસ્ટ2:પોર્ટ2 વાપરો"
   },
   "selfRegistration": {
     "toasts": {

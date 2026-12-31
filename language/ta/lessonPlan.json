@@ -40,7 +40,8 @@
     "previewAndPrint": "முன்னோட்டம் & அச்சிடு",
     "printLessonPlan": "பாடத் திட்டத்தை அச்சிடு",
     "print": "அச்சிடு",
-    "backToEdit": "திருத்தத்துக்கு திரும்பு"
+    "backToEdit": "திருத்தத்துக்கு திரும்பு",
+    "activityDate": "செயல்பாட்டு தேதி"
   },
   "templateT1": {
     "error": "பிழை",

@@ -66,7 +66,10 @@
     "student": "ছাত্র",
     "closeNavigationMenu": "নেভিগেশন মেনু বন্ধ করুন",
     "mainMenu": "প্রধান মেনু",
-    "badges": "ব্যাজ"
+    "badges": "ব্যাজ",
+    "academicManagement": "একাডেমিক ম্যানেজমেন্ট",
+    "cohorts": "ব্যাচ ম্যানেজ করুন",
+    "rubrics": "রুব্রিকস"
   },
   "status": {
     "loading": "লোড হচ্ছে...",
@@ -270,7 +273,16 @@
     },
     "inputLanguage": "ইনপুট ভাষা",
     "responseLanguage": "প্রতিক্রিয়া ভাষা",
-    "openSidebar": "চ্যাট মেনু খুলুন"
+    "openSidebar": "চ্যাট মেনু খুলুন",
+    "startVoiceInput": "ভয়েস ইনপুট শুরু করুন",
+    "stopVoiceInput": "ভয়েস ইনপুট বন্ধ করুন",
+    "voiceInputUnsupported": "এই ব্রাউজারে ভয়েস ইনপুট সাপোর্ট করে না",
+    "voiceInputDenied": "ভয়েস ইনপুটের জন্য মাইক্রোফোনের অনুমতি দরকার",
+    "newChat": "নতুন চ্যাট",
+    "readAloud": "উচ্চস্বরে পড়ুন",
+    "pauseSpeech": "বিরতি",
+    "expand": "বিস্তার করুন",
+    "practiceEmpty": "এখন কোনো অনুশীলন প্রশ্ন উপলভ্য নেই।"
   },
   "statistics": {
     "overview": "সারসংক্ষেপ",

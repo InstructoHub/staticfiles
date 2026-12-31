@@ -40,18 +40,25 @@
       "upcomingDeadlines": "अपकमिंग डेडलाइन्स",
       "overdue": "ओवरड्यू",
       "noUpcomingDeadlines": "कोई अपकमिंग डेडलाइन्स नहीं हैं",
-      "noOverdueItems": "कोई ओवरड्यू आइटम्स नहीं हैं"
+      "noOverdueItems": "कोई ओवरड्यू आइटम्स नहीं हैं",
+      "viewAll": "सभी देखें"
     },
     "header": {
       "backToDashboard": "डैशबोर्ड पर वापस जाएं",
-      "viewAllGrades": "सभी ग्रेड्स देखें"
+      "viewAllGrades": "सभी ग्रेड्स देखें",
+      "overview": "ओवरव्यू",
+      "allGrades": "सभी ग्रेड्स"
     },
     "table": {
       "allGrades": "सभी ग्रेड्स",
       "activity": "एक्टिविटी",
       "type": "टाइप",
       "grade": "ग्रेड",
-      "pending": "पेंडिंग"
+      "pending": "पेंडिंग",
+      "search": "एक्टिविटी खोजें",
+      "filterPlaceholder": "नाम से फ़िल्टर करें...",
+      "noMatches": "कोई मैचिंग ग्रेड नहीं",
+      "viewDetails": "डिटेल्स देखें"
     },
     "modal": {
       "submissionDetails": "सबमिशन की डिटेल्स",
@@ -124,7 +131,8 @@
       "searchAssignment": "क्विज़ या असाइनमेंट सर्च करें",
       "filterAssignment": "फिल्टर...",
       "filterByType": "टाइप से फिल्टर करें",
-      "all": "सभी"
+      "all": "सभी",
+      "viewGradeTable": "ग्रेड टेबल देखें"
     },
     "overview": {
       "requiresAttention": "ध्यान देने की जरूरत है",
@@ -138,7 +146,11 @@
       "totalStudents": "टोटल स्टूडेंट्स",
       "classAverage": "क्लास का एवरेज",
       "allCaughtUp": "सब काम पूरा है!",
-      "noPendingSubmissions": "ग्रेड करने के लिए कोई पेंडिंग सबमिशन्स नहीं हैं।"
+      "noPendingSubmissions": "ग्रेड करने के लिए कोई पेंडिंग सबमिशन्स नहीं हैं।",
+      "classPerformance": "क्लास परफ़ॉर्मेंस",
+      "onTrack": "ट्रैक पर",
+      "needsAttention": "ध्यान चाहिए",
+      "viewAll": "सभी देखें"
     },
     "stats": {
       "totalStudents": "टोटल स्टूडेंट्स",

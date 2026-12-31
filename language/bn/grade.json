@@ -40,18 +40,25 @@
       "upcomingDeadlines": "আসন্ন ডেডলাইন",
       "overdue": "অবিলম্বে",
       "noUpcomingDeadlines": "কোন আসন্ন ডেডলাইন নেই",
-      "noOverdueItems": "কোন অবিলম্বে আইটেম নেই"
+      "noOverdueItems": "কোন অবিলম্বে আইটেম নেই",
+      "viewAll": "সব দেখুন"
     },
     "header": {
       "backToDashboard": "ড্যাশবোর্ডে ফিরে যান",
-      "viewAllGrades": "সব গ্রেড দেখুন"
+      "viewAllGrades": "সব গ্রেড দেখুন",
+      "overview": "সংক্ষিপ্ত বিবরণ",
+      "allGrades": "সব গ্রেডস"
     },
     "table": {
       "allGrades": "সব গ্রেড",
       "activity": "অ্যাক্টিভিটি",
       "type": "টাইপ",
       "grade": "গ্রেড",
-      "pending": "পেন্ডিং"
+      "pending": "পেন্ডিং",
+      "search": "কার্যকলাপ খুঁজুন",
+      "filterPlaceholder": "নাম দিয়ে ফিল্টার করুন...",
+      "noMatches": "কোনো মেলে এমন গ্রেড নেই",
+      "viewDetails": "বিস্তারিত দেখুন"
     },
     "modal": {
       "submissionDetails": "সাবমিশন বিস্তারিত",
@@ -124,7 +131,8 @@
       "searchAssignment": "কুইজ বা অ্যাসাইনমেন্ট খুঁজুন",
       "filterAssignment": "ফিল্টার করুন...",
       "filterByType": "টাইপ অনুসারে ফিল্টার করুন",
-      "all": "সব"
+      "all": "সব",
+      "viewGradeTable": "গ্রেড টেবিল দেখুন"
     },
     "overview": {
       "requiresAttention": "মনোযোগ প্রয়োজন",
@@ -138,7 +146,11 @@
       "totalStudents": "মোট ছাত্র",
       "classAverage": "ক্লাসের গড়",
       "allCaughtUp": "সব আপডেট!",
-      "noPendingSubmissions": "গ্রেড দেওয়ার জন্য কোনো অপেক্ষমাণ জমা নেই"
+      "noPendingSubmissions": "গ্রেড দেওয়ার জন্য কোনো অপেক্ষমাণ জমা নেই",
+      "classPerformance": "ক্লাস পারফরম্যান্স",
+      "onTrack": "ঠিক পথে",
+      "needsAttention": "অবশ্যই নজর দিন",
+      "viewAll": "সব দেখুন"
     },
     "stats": {
       "totalStudents": "মোট ছাত্র",

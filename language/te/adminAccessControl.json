@@ -30,7 +30,9 @@
       "displayNameRequired": "సెండర్ డిస్‌ప్లే నేమ్ అవసరమైనది",
       "displayNameMinLength": "సెండర్ డిస్‌ప్లే నేమ్ కనీసం 2 అక్షరాలుండాలి",
       "displayNameMaxLength": "సెండర్ డిస్‌ప్లే నేమ్ 255 అక్షరాలను మించకూడదు"
-    }
+    },
+    "noTemplateSelectedTitle": "ఈమెయిల్ టెంప్లేట్ ఎంచుకోలేదు",
+    "noTemplateSelectedDescription": "దాని సబ్జెక్ట్, బాడీని కాన్ఫిగర్ చేయడానికి Email Templates నుంచి ఒక టెంప్లేట్ ఎంచుకోండి."
   },
   "emailTemplates": {
     "noTemplatesFound": "ఈమెయిల్ టెంప్లేట్‌లు కనిపించలేదు",
@@ -75,7 +77,8 @@
         "leftMenu": "ఎడమ సైడ్ బార్",
         "course": "కోర్స్ పేజీ",
         "courseMain": "కోర్స్ మెయిన్ కంటెంట్",
-        "courseRightbar": "కోర్స్ రైట్ బార్"
+        "courseRightbar": "కోర్స్ రైట్ బార్",
+        "academicManagement": "అకడెమిక్ మేనేజ్‌మెంట్"
       },
       "createButton": "మాడ్యూల్ సృష్టించండి",
       "creatingButton": "సృష్టిస్తోంది...",
@@ -307,7 +310,8 @@
       "noreplyDisplayNameRequired": "నో-రిప్లై డిస్‌ప్లే నేమ్ అవసరం",
       "noreplyDisplayNameMinLength": "నో-రిప్లై డిస్‌ప్లే నేమ్ కనీసం 2 అక్షరాలు ఉండాలి",
       "noreplyDisplayNameMaxLength": "నో-రిప్లై డిస్‌ప్లే నేమ్ 255 అక్షరాలు దాటకూడదు"
-    }
+    },
+    "hostFormatHint": "host:port లేదా host:port,host2:port2 వాడండి"
   },
   "selfRegistration": {
     "toasts": {

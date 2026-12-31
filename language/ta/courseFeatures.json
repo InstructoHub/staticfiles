@@ -149,7 +149,8 @@
     "deleteSuccess": "{{count}} மாடியூல்கள் வெற்றிகரமாக டெலீட் செய்யப்பட்டன",
     "deleteError": "மாடியூல்களை டெலீட் செய்ய முடியவில்லை. மீண்டும் முயற்சிக்கவும்.",
     "expandModule": "மாட்யூலை விரிவாக்கவும்",
-    "collapseModule": "மாட்யூலை சுருக்கவும்"
+    "collapseModule": "மாட்யூலை சுருக்கவும்",
+    "deleteActivity": "ஆக்டிவிட்டி நீக்கு"
   },
   "badges": {
     "selectedTab": "Selected ({{count}})",

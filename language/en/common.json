@@ -49,6 +49,9 @@
     "students": "Students",
     "teachers": "Teachers",
     "users": "Users",
+    "academicManagement": "Academic Management",
+    "cohorts": "Manage Batches",
+    "rubrics": "Rubrics",
     "administration": "Admin",
     "modules": "Modules",
     "activities": "Activities",
@@ -313,6 +316,10 @@
     "sendMessage": "Send message",
     "aiDisclaimer": "AI responses are automated and may contain mistakes. Use discretion.",
     "inputLanguage": "Input language",
+    "startVoiceInput": "Start voice input",
+    "stopVoiceInput": "Stop voice input",
+    "voiceInputUnsupported": "Voice input is not supported in this browser",
+    "voiceInputDenied": "Microphone permission is required for voice input",
     "responseLanguage": "Response language",
     "languages": {
       "english": "English",
@@ -330,7 +337,12 @@
       "urdu": "Urdu",
       "spanish": "Spanish",
       "french": "French"
-    }
+    },
+    "newChat": "New Chat",
+    "readAloud": "Read aloud",
+    "pauseSpeech": "Pause",
+    "practiceEmpty": "No practice questions are available yet.",
+    "expand": "Expand"
   },
   "statistics": {
     "overview": "Overview",

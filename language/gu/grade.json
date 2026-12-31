@@ -55,18 +55,25 @@
       "upcomingDeadlines": "આવતી કાળજીની તારીખો",
       "overdue": "વિલંબિત",
       "noUpcomingDeadlines": "કોઈ આવતી કાળજીની તારીખો નથી",
-      "noOverdueItems": "કોઈ વિલંબિત વસ્તુઓ નથી"
+      "noOverdueItems": "કોઈ વિલંબિત વસ્તુઓ નથી",
+      "viewAll": "બધું જુઓ"
     },
     "header": {
       "backToDashboard": "ડેશબોર્ડ પર પાછા જાઓ",
-      "viewAllGrades": "બધા ગ્રેડ જુઓ"
+      "viewAllGrades": "બધા ગ્રેડ જુઓ",
+      "overview": "ઝાંખી",
+      "allGrades": "બધી ગ્રેડ્સ"
     },
     "table": {
       "allGrades": "બધા ગ્રેડ",
       "activity": "ક્રિયાકલાપ",
       "type": "પ્રકાર",
       "grade": "ગ્રેડ",
-      "pending": "બાકી"
+      "pending": "બાકી",
+      "search": "પ્રવૃત્તિઓ શોધો",
+      "filterPlaceholder": "નામથી ફિલ્ટર કરો...",
+      "noMatches": "કોઈ મેળ ખાતી ગ્રેડ્સ નથી",
+      "viewDetails": "વિગતો જુઓ"
     },
     "modal": {
       "submissionDetails": "સબમિશન વિગતો",
@@ -124,7 +131,8 @@
       "filterAssignment": "ફિલ્ટર...",
       "filterByType": "ટાઈપ દ્વારા ફિલ્ટર",
       "all": "બધા",
-      "title": "ગ્રેડ મેનેજમેન્ટ ડેશબોર્ડ"
+      "title": "ગ્રેડ મેનેજમેન્ટ ડેશબોર્ડ",
+      "viewGradeTable": "ગ્રેડ ટેબલ જુઓ"
     },
     "overview": {
       "requiresAttention": "ધ્યાનની જરૂર છે",
@@ -138,7 +146,11 @@
       "totalStudents": "કુલ વિદ્યાર્થીઓ",
       "classAverage": "ક્લાસ સરેરાશ",
       "allCaughtUp": "બધા કેચ અપ થયા!",
-      "noPendingSubmissions": "ગ્રેડ કરવા માટે કોઈ પેન્ડિંગ સબમિશન્સ નથી."
+      "noPendingSubmissions": "ગ્રેડ કરવા માટે કોઈ પેન્ડિંગ સબમિશન્સ નથી.",
+      "classPerformance": "ક્લાસ પરફોર્મન્સ",
+      "onTrack": "ટ્રેક પર",
+      "needsAttention": "ધ્યાન જોઈએ",
+      "viewAll": "બધું જુઓ"
     },
     "stats": {
       "totalStudents": "કુલ વિદ્યાર્થીઓ",

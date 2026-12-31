@@ -149,7 +149,8 @@
     "deleteSuccess": "Successfully deleted {{count}} module(s)",
     "deleteError": "Failed to delete modules. Please try again.",
     "expandModule": "Expand module",
-    "collapseModule": "Collapse module"
+    "collapseModule": "Collapse module",
+    "deleteActivity": "Delete Activity"
   },
   "badges": {
     "activitiesCount": "activities",

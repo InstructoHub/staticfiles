@@ -149,7 +149,8 @@
     "deleteSuccess": "{{count}} മോഡ്യൂളുകൾ വിജയകരമായി ഡിലീറ്റ് ചെയ്തു",
     "deleteError": "മോഡ്യൂളുകൾ ഡിലീറ്റ് ചെയ്യാൻ സാധിച്ചില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക.",
     "expandModule": "മോഡ്യൂൾ വിപുലീകരിക്കുക",
-    "collapseModule": "മോഡ്യൂൾ ചുരുക്കുക"
+    "collapseModule": "മോഡ്യൂൾ ചുരുക്കുക",
+    "deleteActivity": "ആക്ടിവിറ്റി ഇല്ലാതാക്കുക"
   },
   "badges": {
     "selectedTab": "Selected ({{count}})",

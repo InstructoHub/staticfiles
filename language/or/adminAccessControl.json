@@ -30,7 +30,9 @@
       "displayNameRequired": "ପଠାଇବାକାରୀ ଦେଖାଯିବା ନାମ ଆବଶ୍ୟକ",
       "displayNameMinLength": "ପଠାଇବାକାରୀ ଦେଖାଯିବା ନାମ 2 ଚରିତ୍ରରୁ କମ୍ ହେବା ଉଚିତ ନୁହେଁ",
       "displayNameMaxLength": "ପଠାଇବାକାରୀ ଦେଖାଯିବା ନାମ 255 ଚରିତ୍ରରୁ ଅଧିକ ହେବା ଉଚିତ ନୁହେଁ"
-    }
+    },
+    "noTemplateSelectedTitle": "କୌଣସି ଇମେଲ୍ ଟେମ୍ପଲେଟ୍ ଚୟନ ହୋଇନି",
+    "noTemplateSelectedDescription": "ଇମେଲ୍ ଟେମ୍ପଲେଟ୍‌ଗୁଡ଼ିକ ମଧ୍ୟରୁ ଗୋଟିଏ ଟେମ୍ପଲେଟ୍ ବାଛନ୍ତୁ, ଯାହାଦ୍ୱାରା ତାହାର ବିଷୟ ଏବଂ ବଡି କନଫିଗର୍ କରିପାରିବେ।"
   },
   "emailTemplates": {
     "noTemplatesFound": "କୌଣସି ଇମେଲ୍ ଟେମ୍ପଲେଟ୍ ମିଳିଲା ନାହିଁ",
@@ -75,7 +77,8 @@
         "leftMenu": "ବାମ ପାର୍ଶ୍ୱ ବାର୍",
         "course": "କୋର୍ସ ପୃଷ୍ଠା",
         "courseMain": "କୋର୍ସର ମୁଖ୍ୟ କଣ୍ଟେଣ୍ଟ",
-        "courseRightbar": "କୋର୍ସ ଡାହାଣ ପାର୍ଶ୍ୱ ବାର୍"
+        "courseRightbar": "କୋର୍ସ ଡାହାଣ ପାର୍ଶ୍ୱ ବାର୍",
+        "academicManagement": "ଏକାଡେମିକ୍ ମ୍ୟାନେଜମେଣ୍ଟ"
       },
       "createButton": "ମଡ୍ୟୁଲ ସୃଷ୍ଟି କରନ୍ତୁ",
       "creatingButton": "ସୃଷ୍ଟି ହେଉଛି...",
@@ -307,7 +310,8 @@
       "noreplyDisplayNameRequired": "ନୋ-ରିପ୍ଲାଇ ଡିସ୍ପ୍ଲେ ନାମ ଆବଶ୍ୟକ",
       "noreplyDisplayNameMinLength": "ନୋ-ରିପ୍ଲାଇ ଡିସ୍ପ୍ଲେ ନାମ କମ୍ ସେ କମ୍ 2 ଚରିତ୍ର ହେବା ଉଚିତ୍",
       "noreplyDisplayNameMaxLength": "ନୋ-ରିପ୍ଲାଇ ଡିସ୍ପ୍ଲେ ନାମ 255 ଚରିତ୍ରରୁ ଅଧିକ ହେବା ଉଚିତ୍ ନୁହେଁ"
-    }
+    },
+    "hostFormatHint": "host:port କିମ୍ବା host:port,host2:port2 ବ୍ୟବହାର କରନ୍ତୁ"
   },
   "selfRegistration": {
     "toasts": {

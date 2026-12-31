@@ -760,7 +760,8 @@
       "maximumGrade": "ସର୍ବାଧିକ ଗ୍ରେଡ୍",
       "additionalFile": "ଅତିରିକ୍ତ ଫାଇଲ୍",
       "additionalFileDescription": "ଏହି ନିୟୋଗ ପାଇଁ ଏକ ସନ୍ଦର୍ଭ ସାମଗ୍ରୀ କିମ୍ବା ଅତିରିକ୍ତ ସାଧନ ଅପଲୋଡ୍ କରନ୍ତୁ",
-      "currentFile": "ବର୍ତ୍ତମାନ ଫାଇଲ୍"
+      "currentFile": "ବର୍ତ୍ତମାନ ଫାଇଲ୍",
+      "noSubmissionHint": "ଯଦି କିଛି ମଧ୍ୟ ଚୟନ କରାଯାଇନାହିଁ, ତେବେ ଏହା No submission ଆସାଇନ୍ମେଣ୍ଟ ହେବ।"
     },
     "placeholders": {
       "name": "ନିୟୋଗର ନାମ ଦାଖଲ କରନ୍ତୁ",
@@ -1107,7 +1108,8 @@
       "description": "ପ୍ରଥମ ରୁବ୍ରିକ୍ ଟେମ୍ପଲେଟ୍ ତିଆରି କରି ଆରମ୍ଭ କରନ୍ତୁ",
       "createButton": "ଟେମ୍ପଲେଟ୍ ବନାନ୍ତୁ"
     },
-    "deleteConfirm": "ଏହି assignmentରେ ବର୍ତ୍ତମାନ ଏକ rubric ଅଛି score-based grading କୁ ସ୍ୱିଚ୍ କଲେ rubric ଡିଲିଟ୍ ହେବ ଆପଣ ଜାରି ରଖିବେ କି?"
+    "deleteConfirm": "ଏହି assignmentରେ ବର୍ତ୍ତମାନ ଏକ rubric ଅଛି score-based grading କୁ ସ୍ୱିଚ୍ କଲେ rubric ଡିଲିଟ୍ ହେବ ଆପଣ ଜାରି ରଖିବେ କି?",
+    "saveAsTemplate": "ଟେମ୍ପ୍ଲେଟ୍ ଭାବେ Save କରନ୍ତୁ"
   },
   "notificationsModal": {
     "sidebarTitle": "ଶ୍ରେଣୀଗୁଡ଼ିକ",
@@ -1347,5 +1349,14 @@
     "magicmarks": "ମ୍ୟାଜିକମାର୍କସ୍",
     "download": "ଡାଉନଲୋଡ୍",
     "no_activity": "କୌଣସି କାର୍ଯ୍ୟ ନାହିଁ..."
+  },
+  "chatbot": {
+    "suggestionHelp": "ଏହି କୋର୍ସକୁ ବୁଝିବାରେ ମୋତେ ସାହାଯ୍ୟ କରନ୍ତୁ",
+    "suggestionSummary": "ମୁଖ୍ୟ ବିଷୟଗୁଡ଼ିକର ସାରାଂଶ କରନ୍ତୁ",
+    "suggestionPractice": "ମୋତେ ଅଭ୍ୟାସ ପ୍ରଶ୍ନ ଦିଅନ୍ତୁ",
+    "readAloud": "ଜୋରରେ ପଢ଼ନ୍ତୁ",
+    "pauseSpeech": "ଥମ୍କାନ୍ତୁ",
+    "practiceEmpty": "ଏବେ କୌଣସି ପ୍ରାକ୍ଟିସ୍ ପ୍ରଶ୍ନ ଉପଲବ୍ଧ ନାହିଁ।",
+    "loadingSpeech": "ଲୋଡିଂ"
   }
 }

@@ -149,7 +149,8 @@
     "deleteSuccess": "{{count}} ಮಾಡ್ಯೂಲ್‌ಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಡಿಲೀಟ್ ಮಾಡಲಾಗಿದೆ",
     "deleteError": "ಮಾಡ್ಯೂಲ್‌ಗಳನ್ನು ಡಿಲೀಟ್ ಮಾಡಲು ವಿಫಲವಾಗಿದೆ. ದಯವಿಟ್ಟು ಪುನಃ ಪ್ರಯತ್ನಿಸಿ.",
     "expandModule": "Module ವಿಸ್ತರಿಸಿ",
-    "collapseModule": "Module ಕುಗ್ಗಿಸಿ"
+    "collapseModule": "Module ಕುಗ್ಗಿಸಿ",
+    "deleteActivity": "ಚಟುವಟಿಕೆ ಅಳಿಸಿ"
   },
   "badges": {
     "selectedTab": "Selected ({{count}})",

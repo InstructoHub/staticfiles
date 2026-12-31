@@ -768,7 +768,8 @@
       "passingGrade": "ಪಾಸಿಂಗ್ ಗ್ರೇಡ್ (%)",
       "additionalFile": "ಹೆಚ್ಚುವರಿ ಫೈಲ್",
       "additionalFileDescription": "ಈ ಅಸೈನ್‌ಮೆಂಟ್‌ಗೆ ರೆಫರೆನ್ಸ್ ಮೆಟೀರಿಯಲ್ ಅಥವಾ ಸಂಪನ್ಮೂಲ ಅಪ್ಲೋಡ್ ಮಾಡಿ",
-      "currentFile": "ಪ್ರಸ್ತುತ ಫೈಲ್"
+      "currentFile": "ಪ್ರಸ್ತುತ ಫೈಲ್",
+      "noSubmissionHint": "ಯಾವುದನ್ನೂ ಆಯ್ಕೆ ಮಾಡದಿದ್ದರೆ, ಇದು No submission ಅಸೈನ್‌ಮೆಂಟ್ ಆಗಿರುತ್ತದೆ."
     },
     "placeholders": {
       "name": "ಅಸೈನ್‌ಮೆಂಟ್ ನೇಮ್ ಎಂಟರ್ ಮಾಡಿ",
@@ -1111,7 +1112,8 @@
       "description": "ಮೊದಲ ರೂಬ್ರಿಕ್ ಟೆಂಪ್ಲೇಟನ್ನು ರಚಿಸಿ ಪ್ರಾರಂಭಿಸಿ.",
       "createButton": "ಟೆಂಪ್ಲೇಟ್ ರಚಿಸಿ"
     },
-    "deleteConfirm": "ಈ ಅಸೈನ್‌ಮೆಂಟ್‌ಗೆ ಈಗ ರುಬ್ರಿಕ್ ಇದೆ. ಸ್ಕೋರ್ ಆಧಾರಿತ ಮೌಲ್ಯಮಾಪನಕ್ಕೆ ಬದಲಿಸಿದರೆ ರುಬ್ರಿಕ್ ಅಳಿಸಲಾಗುತ್ತದೆ. ಮುಂದುವರೆಯಬೇಕೆ?"
+    "deleteConfirm": "ಈ ಅಸೈನ್‌ಮೆಂಟ್‌ಗೆ ಈಗ ರುಬ್ರಿಕ್ ಇದೆ. ಸ್ಕೋರ್ ಆಧಾರಿತ ಮೌಲ್ಯಮಾಪನಕ್ಕೆ ಬದಲಿಸಿದರೆ ರುಬ್ರಿಕ್ ಅಳಿಸಲಾಗುತ್ತದೆ. ಮುಂದುವರೆಯಬೇಕೆ?",
+    "saveAsTemplate": "ಟೆಂಪ್ಲೇಟ್ ಆಗಿ Save ಮಾಡಿ"
   },
   "notificationsModal": {
     "sidebarTitle": "ವರ್ಗಗಳು",
@@ -1351,5 +1353,14 @@
     "magicmarks": "magicmarks",
     "download": "Download",
     "no_activity": "ಯಾವುದೇ ಚಟುವಟಿಕೆ ಇಲ್ಲ..."
+  },
+  "chatbot": {
+    "suggestionHelp": "ಈ ಕೋರ್ಸ್ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡಿ",
+    "suggestionSummary": "ಮುಖ್ಯ ವಿಷಯಗಳನ್ನು ಸಮ್ಮರಿ ಮಾಡಿ",
+    "suggestionPractice": "ಅಭ್ಯಾಸ ಪ್ರಶ್ನೆಗಳನ್ನು ನೀಡಿ",
+    "practiceEmpty": "ಅಭ್ಯಾಸ ಪ್ರಶ್ನೆಗಳು ಇನ್ನೂ ಲಭ್ಯವಿಲ್ಲ.",
+    "readAloud": "ಜೋರಾಗಿ ಓದಿ",
+    "pauseSpeech": "Pause",
+    "loadingSpeech": "ಲೋಡ್ ಆಗುತ್ತಿದೆ"
   }
 }

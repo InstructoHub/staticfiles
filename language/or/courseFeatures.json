@@ -149,7 +149,8 @@
     "deleteSuccess": "{{count}} ମଡ୍ୟୁଲ୍ ସଫଳତାର ସହିତ ଡିଲିଟ୍ ହୋଇଛି",
     "deleteError": "ମଡ୍ୟୁଲ୍ ଡିଲିଟ୍ କରିବାରେ ବିଫଳ | ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ |",
     "expandModule": "ମଡ୍ୟୁଲ୍ ଖୋଲନ୍ତୁ",
-    "collapseModule": "ମଡ୍ୟୁଲ୍ ବନ୍ଦ କରନ୍ତୁ"
+    "collapseModule": "ମଡ୍ୟୁଲ୍ ବନ୍ଦ କରନ୍ତୁ",
+    "deleteActivity": "ଆକ୍ଟିଭିଟି ଡିଲିଟ୍ କରନ୍ତୁ"
   },
   "badges": {
     "selectedTab": "Selected ({{count}})",
