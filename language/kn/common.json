@@ -67,7 +67,7 @@
     "closeNavigationMenu": "ನ್ಯಾವಿಗೇಶನ್ ಮೆನು ಮುಚ್ಚಿ",
     "mainMenu": "ಮುಖ್ಯ ಮೆನು",
     "badges": "ಬ್ಯಾಡ್ಜ್‌ಗಳು",
-    "academicManagement": "ಶೈಕ್ಷಣಿಕ ನಿರ್ವಹಣೆ",
+    "academicManagement": "ಶೈಕ್ಷಣಿಕ",
     "cohorts": "ಬ್ಯಾಚ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಿ",
     "rubrics": "ರೂಬ್ರಿಕ್ಸ್"
   },
@@ -280,7 +280,7 @@
     "voiceInputDenied": "ಧ್ವನಿ ಇನ್‌ಪುಟ್‌ಗೆ ಮೈಕ್ರೋಫೋನ್ ಅನುಮತಿ ಬೇಕು",
     "newChat": "ಹೊಸ ಚಾಟ್",
     "readAloud": "ಜೋರಾಗಿ ಓದಿ",
-    "pauseSpeech": "Pause",
+    "pauseSpeech": "ಪಾಸ್",
     "practiceEmpty": "ಇನ್ನೂ ಅಭ್ಯಾಸ ಪ್ರಶ್ನೆಗಳು ಲಭ್ಯವಿಲ್ಲ.",
     "expand": "ವಿಸ್ತರಿಸಿ"
   },

@@ -80,7 +80,7 @@
   "description": "వివరణ",
   "activityInstructions": "కార్యకలాప సూచనలు",
   "sourceRestoredFrom": "(v{{version}} నుండి పునరుద్ధరించబడింది)",
-  "sourceFromVersion": "(v{{version}})",
+  "sourceFromVersion": "(వి{{version}})",
   "sourceFromCourse": "{{course}} నుండి",
   "linkedFilters": {
     "all": "అన్ని కంటెంట్",

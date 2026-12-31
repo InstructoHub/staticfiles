@@ -67,10 +67,10 @@
     "closeNavigationMenu": "நாவிகேஷன் மெனுவை மூடு",
     "mainMenu": "முதன்மை மெனு",
     "badges": "பதக்கங்கள்",
-    "academicManagement": "கல்வி மேலாண்மை",
+    "academicManagement": "கல்வி",
     "cohorts": "பேட்ச்களை நிர்வகி",
     "rubrics": "மதிப்பீட்டு அளவுகள்"
-  },
+    },
   "status": {
     "loading": "ஏற்றுகிறது...",
     "saving": "சேமிக்கிறது...",
@@ -461,7 +461,7 @@
   "extracted": {
     "instructohub": "InstructoHub",
     "icon": "icon",
-    "magicmarks": "magicmarks",
+    "magicmarks": "மாயக்குறிகள்",
     "search_books_by_title_grade_subject_or_l": "தலைப்பு, தரம், பாடம், அல்லது மொழி மூலம் புத்தகங்களை தேடுங்கள்...",
     "grade_level": "தர நிலை",
     "subject": "பாடம்",

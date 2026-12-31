@@ -1327,7 +1327,7 @@
     "courses_teaching": "શીખવાતા કોર્સ",
     "no_courses_found": "કોઈ કોર્સ મળ્યા નથી",
     "this_teacher_is_not_assigned_to_any_cour": "આ શિક્ષક હજી કોઈ કોર્સમાં નિર્ધારિત નથી.",
-    "iconlogo": "iconLogo",
+    "iconlogo": "આઇકોનલોગો",
     "adding_to_course": "કોર્સમાં ઉમેરાઈ રહ્યું છે...",
     "select_a_resource_from_the_left": "ડાબી બાજુથી એક રિસોર્સ પસંદ કરો",
     "no_ecml_source_provided": "ECML સોર્સ આપવામાં આવ્યો નથી",
@@ -1346,7 +1346,7 @@
     "no_video_available_for_this_lesson": "આ પાઠ માટે કોઈ વિડિયો ઉપલબ્ધ નથી.",
     "search_nptel_content": "NPTEL કન્ટેન્ટ શોધો...",
     "no_content_found": "કોઈ કન્ટેન્ટ મળ્યું નથી",
-    "magicmarks": "magicmarks",
+    "magicmarks": "મેજિકમાર્ક્સ",
     "download": "ડાઉનલોડ",
     "no_activity": "કોઈ પ્રવૃત્તિ નથી..."
   },
